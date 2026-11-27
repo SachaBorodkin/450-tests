@@ -4,13 +4,13 @@
 
 ### Mercredi 25.11.2026
 
-| Tâche | Statut | Durée | Artefact | Résultat | HS |
-|---|---|---|---|---|---|
-| Introduction au projet | Terminé | 30 min |  | Succès |  |
-| Initialisation du code, vréation de repo | Terminé | 10 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/7621d4bac95c4b2033716a1e13048fdaaa37d440) | Succès |  |
-| Lancement du code | Terminé | 5 min |  | Échec |  |
-| Résolution du problème avec backend | Terminé | 15 min |  | Succès |  |
-| Analyse du code | Terminé | 2h50 |  | Succès |  |
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| Introduction au projet | Analyse | Terminé | 30 min |  | Succès |  |
+| Initialisation du code, création de repo | Implémentation | Terminé | 10 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/7621d4bac95c4b2033716a1e13048fdaaa37d440) | Succès |  |
+| Lancement du code | Implémentation | Terminé | 5 min |  | Échec |  |
+| Résolution du problème avec backend | Implémentation | Terminé | 15 min |  | Succès |  |
+| Analyse du code | Analyse | Terminé | 2h50 |  | Succès |  |
 
 - **Lancement du code** (5 min) : backend ne lance pas
 - **Résolution du problème avec backend** (15 min) : Lancement d'un container docker avec MongoDB
@@ -18,8 +18,22 @@
 
 **Total du jour : 3h50**
 
-**Total de la semaine : 3h50**
+### Vendredi 27.11.2026
+
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| Observation sur les anomailes en production | Analyse | Terminé | 1h00 | [commit](https://github.com/SachaBorodkin/450-tests/commit/1efba396f706271499024923ada06a1e0a9c0e04) | Succès |  |
+| Ecriture du rapport | Documentation | Terminé | 1h00 | [commit](https://github.com/SachaBorodkin/450-tests/commit/1efba396f706271499024923ada06a1e0a9c0e04) | Succès |  |
+| Développement de la stratégie de test | Analyse | Terminé | 1h10 | [commit](https://github.com/SachaBorodkin/450-tests/commit/1efba396f706271499024923ada06a1e0a9c0e04) | Succès |  |
+
+- **Observation sur les anomailes en production** (1h00) : Exécution de chaque fonctionnalité et parcours de l'UI
+- **Ecriture du rapport** (1h00) : Création des premiers chapitres et du dossier des anomalies
+- **Développement de la stratégie de test** (1h10) : Environnement, Concept et stratégie
+
+**Total du jour : 3h10**
+
+**Total de la semaine : 7h00**
 
 ---
 
-## Total du projet : 3h50
+## Total du projet : 7h00
