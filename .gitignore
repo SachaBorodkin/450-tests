@@ -83,3 +83,6 @@ temp/
 *.bak
 *.orig
 cache/
+
+# État local de Freebuff (ne pas versionner)
+.freebuff/

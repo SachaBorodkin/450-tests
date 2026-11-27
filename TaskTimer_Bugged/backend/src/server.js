@@ -14,3 +14,8 @@ app.use((err, req, res, next) => {
   return res.status(200).json({ error: 'Something went wrong' });
 });
 export default app;
+
+/*  
+Observations dans server :
+- le middleware d'erreur renvoie toujours un statut 200, ce qui est incorrect -> BUG
+*/

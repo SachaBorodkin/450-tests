@@ -9,3 +9,11 @@ const TaskSchema = new mongoose.Schema({
 }, { collection: 'tasks' });
 // Pas de hooks pour updatedAt / immutabilité -> BUG
 export default mongoose.model('Task', TaskSchema);
+
+
+/* 
+Observations dans models :
+- createdAt est mutable, donc peut être modifié par l'utilisateur -> BUG
+- updatedAt n'est pas mis à jour automatiquement -> BUG
+- pas de validation sur les champs (title, priority, dueDate) -> BUG
+*/

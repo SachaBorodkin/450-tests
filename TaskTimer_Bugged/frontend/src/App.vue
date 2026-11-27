@@ -86,3 +86,8 @@ async function deleteTaskBuggy(idx){ const removed = tasks.value.splice(idx,1); 
 .title{ font-weight:600 } .actions{ display:flex; gap:8px } .empty{ color:var(--muted); font-style:italic }
 .desc { margin: 6px 0 0; color:#495057; font-size: 0.95em; }
 </style>
+/* 
+Observations dans le frontend :
+- le composant App ne gère pas les erreurs de manière appropriée -> BUG
+- les messages d'erreur ne sont pas affichés de manière claire -> BUG
+*/

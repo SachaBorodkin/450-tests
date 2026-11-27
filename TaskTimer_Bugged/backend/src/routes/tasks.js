@@ -9,3 +9,13 @@ router.post('/', async (req,res,next)=>{ try{ const result = validateTaskPayload
 router.put('/:id', async (req,res,next)=>{ try{ if (!mongoose.isValidObjectId(req.params.id)) return res.status(400).json({ error:'invalid task id' }); const updated = await service.updateTask(req.params.id, req.body); res.json(updated);}catch(e){ return res.status(500).json({ error:'update failed' }); } });
 router.delete('/:id', async (req,res,next)=>{ try{ if (!mongoose.isValidObjectId(req.params.id)) return res.status(400).json({ error:'invalid task id' }); await service.deleteTask(req.params.id); res.status(204).send(); }catch(e){ return res.status(204).send(); } });
 export default router;
+
+
+/*
+Observations dans routes : 
+route post : validateTaskPayload renvoie toujours true, donc la validation ne fonctionne pas
+
+
+
+
+*/
