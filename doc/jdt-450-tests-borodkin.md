@@ -34,6 +34,31 @@
 
 **Total de la semaine : 7h00**
 
+## Semaine 2
+
+### Mercredi 02.12.2026
+
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| Correction après le feedback | Implémentation | Terminé | 1h00 | [commit](https://github.com/SachaBorodkin/450-tests) | Succès |  |
+| Mise en place des outils de test | Implémentation | Terminé | 20 min |  | Succès |  |
+| Écriture des tests unitaires (TC-01 → TC-08) | Implémentation | Terminé | 30 min |  | Succès |  |
+| Scénarios end-to-end et captures | Implémentation | Terminé | 30 min |  | Succès |  |
+
+- **Correction après le feedback** (1h00) : Correction du rapport
+
+**Total du jour : 2h20**
+
+### Vendredi 04.12.2026
+
+**Événements :**
+
+- Activité ETML : Préparation aux portes ouvertes (−3h10)
+
+**Total du jour : 0 min**
+
+**Total de la semaine : 2h20**
+
 ---
 
-## Total du projet : 7h00
+## Total du projet : 9h20
