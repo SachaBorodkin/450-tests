@@ -86,3 +86,9 @@ cache/
 
 # État local de Freebuff (ne pas versionner)
 .freebuff/
+
+# Documents de travail (gardés en local, non versionnés)
+foundbugs.md
+doc/foundbugs.md
+doc/analyse.md
+doc/PLANIFICATION_TaskTimer.md
