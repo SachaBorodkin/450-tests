@@ -12,8 +12,8 @@
 |---|---|
 | **Titre** | Rapport de test — TaskTimer |
 | **Nom(s)** | Borodkin Oleksandr |
-| **Classe** | _[Classe]_ |
-| **Enseignant** | _[Enseignant]_ |
+| **Classe** | Grp3D |
+| **Enseignant** | Dimitrios Lymberis |
 | **Date** | 2 décembre 2026 |
 | **Version du document** | v1.0 — rapport complet, sections 1 à 10 |
 
