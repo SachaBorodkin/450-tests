@@ -1,0 +1,50 @@
+Node v24.18.0 | mongoose 8.24.11
+base isolée : mongodb://127.0.0.1:49208/tasktimer_test
+
+[0mPOST /api/tasks [32m201[0m 8.272 ms - 150[0m
+P-03 POST sans corps | POST /api/tasks -> 201 | {"description":"","priority":1,"_id":"6b0fc3fc2db2f8674e06559d","createdAt":"2026-12-02T07:08:44.595Z","updatedAt":"2026-12-02T07:08:44.595Z","__v":0} | docs=1
+[0mPOST /api/tasks [31m500[0m 4.648 ms - 25[0m
+B-02 POST titre vide, priorité texte | POST /api/tasks -> 500 | {"error":"create failed"} | docs=0
+[0mPOST /api/tasks [31m500[0m 0.754 ms - 25[0m
+B-01 POST valide, priorité texte | POST /api/tasks -> 500 | {"error":"create failed"} | docs=0
+[0mPOST /api/tasks [32m201[0m 1.548 ms - 167[0m
+[0mPOST /api/tasks [32m201[0m 1.094 ms - 166[0m
+B-15 POST titre numérique (isolement) | POST /api/tasks -> 201 | {"title":"12345","description":"","priority":2,"_id":"6b0fc3fc2db2f8674e0655ab","createdAt":"2026-12-02T07:08:44.665Z","updatedAt":"2026-12-02T07:08:44.665Z","__v":0} | docs=1
+[0mPOST /api/tasks [32m201[0m 1.077 ms - 182[0m
+B-03 POST priorité 999 | POST /api/tasks -> 201 | {"title":"Priorité illégale","description":"","priority":999,"_id":"6b0fc3fc2db2f8674e0655af","createdAt":"2026-12-02T07:08:44.673Z","updatedAt":"2026-12-02T07:08:44.673Z","__v":0} | docs=1
+[0mPOST /api/tasks [32m201[0m 1.272 ms - 172[0m
+B-04 POST createdAt client | POST /api/tasks -> 201 | {"title":"Date client","description":"","priority":2,"createdAt":"2000-01-01T00:00:00.000Z","_id":"6b0fc3fc2db2f8674e0655b3","updatedAt":"2026-12-02T07:08:44.689Z","__v":0} | docs=1
+[BUG-ERROR] Unexpected end of JSON input
+B-13 JSON mal formé | POST /api/tasks -> 200 | {"error":"Something went wrong"} | docs=0
+[0mPOST /api/tasks [32m201[0m 1.481 ms - 176[0m
+création de référence | POST /api/tasks -> 201 | {"title":"Acheter du pain","description":"","priority":2,"_id":"6b0fc3fc2db2f8674e0655b9","createdAt":"2026-12-02T07:08:44.721Z","updatedAt":"2026-12-02T07:08:44.721Z","__v":0} | docs=1
+  id de référence : 6b0fc3fc2db2f8674e0655b9
+[0mPUT /api/tasks/6b0fc3fc2db2f8674e0655b9 [31m500[0m 3.826 ms - 25[0m
+B-07 PUT valide, priorité texte | PUT /api/tasks/6b0fc3fc2db2f8674e0655b9 -> 500 | {"error":"update failed"} | docs=1
+[0mPUT /api/tasks/6b0fc3fc2db2f8674e0655b9 [32m200[0m 1.987 ms - 176[0m
+[0mGET /api/tasks [32m200[0m 1.812 ms - 178[0m
+B-05/B-06 relecture après PUT | GET /api/tasks -> 200 | [{"_id":"6b0fc3fc2db2f8674e0655b9","title":"Acheter du lait","description":"","priority":3,"createdAt":"2026-12-02T07:08:44.753Z","updatedAt":"2026-12-02T07:08:44.721Z","__v":0}] | docs=1
+[0mPUT /api/tasks/6b0fc3fc2db2f8674e0655b9 [32m200[0m 1.336 ms - 161[0m
+B-08 PUT titre vide | PUT /api/tasks/6b0fc3fc2db2f8674e0655b9 -> 200 | {"_id":"6b0fc3fc2db2f8674e0655b9","title":"","description":"","priority":3,"createdAt":"2026-12-02T07:08:44.783Z","updatedAt":"2026-12-02T07:08:44.721Z","__v":0} | docs=1
+[0mPUT /api/tasks/0123456789abcdef01234567 [32m200[0m 0.826 ms - 4[0m
+B-09 PUT id inconnu (priorité numérique) | PUT /api/tasks/0123456789abcdef01234567 -> 200 | null | docs=1
+[0mDELETE /api/tasks/0123456789abcdef01234567 [32m204[0m 1.068 ms - -[0m
+B-11 DELETE id inconnu | DELETE /api/tasks/0123456789abcdef01234567 -> 204 | (corps vide) | docs=1
+[0mDELETE /api/tasks/6b0fc3fc2db2f8674e0655b9 [32m204[0m 0.829 ms - -[0m
+  documents avant/après suppression : 1 / 0
+[0mGET /api/inconnue [33m404[0m 1.274 ms - 151[0m
+B-14 route inconnue | GET /api/inconnue -> 404 | <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/inconnue</pre>
+</body>
+</html>
+ | docs=0
+[0mGET /api/tasks/0123456789abcdef01234567 [32m200[0m 2.977 ms - 4[0m
+B-17 GET /:id valide | GET /api/tasks/0123456789abcdef01234567 -> 200 | null | docs=0
+
+base isolée arrêtée
