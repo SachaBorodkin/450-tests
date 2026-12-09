@@ -1,0 +1,8 @@
+ÉCHEC TC-22 — liste affichée au chargement, sans clic :: 0 ligne(s) affichée(s) pour 1 document(s) en base
+ÉCHEC TC-23 — création visible, persistée en base et après F5 :: ligne affichée 1, documents 1→1, après F5 0 (lignes UI avant 1)
+ÉCHEC TC-24 — titre vide : message d’erreur, aucune ligne, aucun document :: erreur visible false, lignes 1→2, documents 1→1
+ÉCHEC TC-25 — modification enregistrée en base et affichée après F5 :: titre en base « E2E à modifier », ligne après F5 0
+ÉCHEC TC-26 — suppression effective en base et après F5 :: document encore en base true, ligne après F5 1
+ÉCHEC TC-27 — charte : famille Arial/Roboto 14 px, bouton #007BFF :: police "Times New Roman", serif 12px, fond bouton rgb(46, 204, 113), libellés ["Create task","Create","Edit","Delete","Edit","Delete","Edit","Delete"]
+
+E2E : 0/6 réussi(s) — captures dans doc/e2e/
