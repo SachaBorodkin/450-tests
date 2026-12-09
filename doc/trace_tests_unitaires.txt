@@ -1,16 +1,16 @@
 ▶ Validation du corps de requête
-  ✖ TC-01 — refuse un corps sans titre (0.9924ms)
-  ✖ TC-02 — refuse une priorité hors low/medium/high (0.176ms)
-  ✖ TC-06 — refuse un titre non textuel (0.1212ms)
-  ✖ TC-08 — le message d’erreur nomme title et priority (0.1023ms)
-  ✔ TC-03 (contrôle) — un corps conforme est accepté (0.1205ms)
-✖ Validation du corps de requête (2.2127ms)
+  ✖ TC-01 — refuse un corps sans titre (1.0376ms)
+  ✖ TC-02 — refuse une priorité hors low/medium/high (0.1924ms)
+  ✖ TC-06 — refuse un titre non textuel (0.1303ms)
+  ✖ TC-08 — le message d’erreur nomme title et priority (0.111ms)
+  ✔ TC-03 (contrôle) — un corps conforme est accepté (0.1278ms)
+✖ Validation du corps de requête (2.3264ms)
 ▶ Schéma et modèle
-  ✖ TC-03 — la priorité texte du contrat survit à la conversion du schéma (2.5366ms)
-  ✖ TC-04 — createdAt fourni par le client est ignoré (2.588ms)
-  ✖ TC-05 — le modèle met à jour updatedAt à chaque modification (0.176ms)
-  ✔ TC-07 — description par défaut vide (0.2458ms)
-✖ Schéma et modèle (5.7178ms)
+  ✖ TC-03 — la priorité texte du contrat survit à la conversion du schéma (3.3749ms)
+  ✖ TC-04 — createdAt fourni par le client est ignoré (2.8313ms)
+  ✖ TC-05 — le modèle met à jour updatedAt à chaque modification (0.1969ms)
+  ✔ TC-07 — description par défaut vide (0.2874ms)
+✖ Schéma et modèle (6.8791ms)
 ℹ tests 9
 ℹ suites 2
 ℹ pass 2
@@ -18,19 +18,19 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 331.4395
+ℹ duration_ms 312.0103
 
 ✖ failing tests:
 
 test at tests\unit\validation.test.js:27:3
-✖ TC-01 — refuse un corps sans titre (0.9924ms)
+✖ TC-01 — refuse un corps sans titre (1.0376ms)
   AssertionError [ERR_ASSERTION]: le corps sans titre doit être refusé (ok:false)
   + actual - expected
   
   + undefined
   - false
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:29:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:29:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Test.start (node:internal/test_runner/test:1191:17)
@@ -49,14 +49,14 @@ test at tests\unit\validation.test.js:27:3
   }
 
 test at tests\unit\validation.test.js:32:3
-✖ TC-02 — refuse une priorité hors low/medium/high (0.176ms)
+✖ TC-02 — refuse une priorité hors low/medium/high (0.1924ms)
   AssertionError [ERR_ASSERTION]: la priorité « urgent » doit être refusée
   + actual - expected
   
   + undefined
   - false
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:34:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:34:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Suite.processPendingSubtests (node:internal/test_runner/test:911:18)
@@ -74,14 +74,14 @@ test at tests\unit\validation.test.js:32:3
   }
 
 test at tests\unit\validation.test.js:37:3
-✖ TC-06 — refuse un titre non textuel (0.1212ms)
+✖ TC-06 — refuse un titre non textuel (0.1303ms)
   AssertionError [ERR_ASSERTION]: un titre numérique doit être refusé
   + actual - expected
   
   + undefined
   - false
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:39:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:39:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Suite.processPendingSubtests (node:internal/test_runner/test:911:18)
@@ -97,14 +97,14 @@ test at tests\unit\validation.test.js:37:3
   }
 
 test at tests\unit\validation.test.js:42:3
-✖ TC-08 — le message d’erreur nomme title et priority (0.1023ms)
+✖ TC-08 — le message d’erreur nomme title et priority (0.111ms)
   AssertionError [ERR_ASSERTION]: le corps doit être refusé
   + actual - expected
   
   + undefined
   - false
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:44:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:44:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Suite.processPendingSubtests (node:internal/test_runner/test:911:18)
@@ -120,10 +120,10 @@ test at tests\unit\validation.test.js:42:3
   }
 
 test at tests\unit\validation.test.js:57:3
-✖ TC-03 — la priorité texte du contrat survit à la conversion du schéma (2.5366ms)
+✖ TC-03 — la priorité texte du contrat survit à la conversion du schéma (3.3749ms)
   Error [CastError]: Cast to Number failed for value "medium" (type string) at path "priority"
-      at SchemaNumber.cast (C:\Users\pi41dcg\.freebuff\worktrees\d300fef9\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\schema\number.js:401:11)
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:59:52)
+      at SchemaNumber.cast (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\schema\number.js:401:11)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:59:52)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Test.start (node:internal/test_runner/test:1191:17)
@@ -141,9 +141,9 @@ test at tests\unit\validation.test.js:57:3
     
       assert.ok(!isNaN(val))
     
-        at castNumber (C:\Users\pi41dcg\.freebuff\worktrees\d300fef9\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\cast\number.js:27:10)
-        at SchemaNumber.cast (C:\Users\pi41dcg\.freebuff\worktrees\d300fef9\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\schema\number.js:399:12)
-        at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:59:52)
+        at castNumber (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\cast\number.js:27:10)
+        at SchemaNumber.cast (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\mongoose\lib\schema\number.js:399:12)
+        at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:59:52)
         at Test.runInAsyncScope (node:async_hooks:227:14)
         at Test.run (node:internal/test_runner/test:1325:25)
         at Test.start (node:internal/test_runner/test:1191:17)
@@ -155,9 +155,9 @@ test at tests\unit\validation.test.js:57:3
   }
 
 test at tests\unit\validation.test.js:66:3
-✖ TC-04 — createdAt fourni par le client est ignoré (2.588ms)
+✖ TC-04 — createdAt fourni par le client est ignoré (2.8313ms)
   AssertionError [ERR_ASSERTION]: la date du serveur doit primer sur createdAt envoyé par le client
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:68:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:68:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Suite.processPendingSubtests (node:internal/test_runner/test:911:18)
@@ -175,9 +175,9 @@ test at tests\unit\validation.test.js:66:3
   }
 
 test at tests\unit\validation.test.js:75:3
-✖ TC-05 — le modèle met à jour updatedAt à chaque modification (0.176ms)
+✖ TC-05 — le modèle met à jour updatedAt à chaque modification (0.1969ms)
   AssertionError [ERR_ASSERTION]: aucun hook ne réécrit updatedAt (save / findOneAndUpdate)
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:77:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/unit/validation.test.js:77:12)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1325:25)
       at Suite.processPendingSubtests (node:internal/test_runner/test:911:18)

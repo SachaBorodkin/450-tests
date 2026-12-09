@@ -1,4 +1,4 @@
-// Tests end-to-end TaskTimer — TC-22 à TC-27 (cf. rapport §5.5 et §6.5).
+// Tests end-to-end TaskTimer — TC-22 à TC-27, TC-35 et TC-36 (cf. rapport §5.5 et §6.5).
 // Exécution : node tests/e2e/e2e.mjs   (depuis backend/)
 // Préconditions : pile démarrée comme au §2.2 — base sur 27017, API sur 3000, interface Vite sur 5173.
 // Navigateur : Chrome installé sur le poste, piloté par playwright-core (aucun téléchargement).
@@ -176,6 +176,50 @@ try {
     'charte : famille Arial/Roboto 14 px, bouton #007BFF',
     fondConforme && policeConforme,
     `police ${mesures.police} ${mesures.taille}, fond bouton ${mesures.fondBouton}, libellés ${JSON.stringify(mesures.libelles)}`
+  );
+  // --- TC-35 : une erreur de chargement ne doit pas devenir la liste ---
+  await creer(`${PREFIXE}chargement`);
+  await page.goto(BASE, { waitUntil: 'networkidle' });
+  await ouvrirListe(); // chargement réussi : la liste est peuplée
+  const lignesChargees = await page.locator('.item').count();
+  await page.route(/\/api\/tasks$/, (route) =>
+    route.request().method() === 'GET'
+      ? route.fulfill({
+          status: 500,
+          contentType: 'application/json',
+          body: JSON.stringify({ error: 'base indisponible' }),
+        })
+      : route.continue()
+  );
+  await ouvrirListe(); // chargement en erreur (500)
+  const lignesApresErreur = await page.locator('.item').count();
+  const erreurChargee = await page.locator('#errors').isVisible().catch(() => false);
+  await page.screenshot({ path: path.join(CAPTURES, 'TC-35_erreur_chargement.png') });
+  await page.unroute(/\/api\/tasks$/);
+  verifier(
+    'TC-35',
+    'erreur de chargement : message visible, liste conservée',
+    lignesChargees > 0 && lignesApresErreur === lignesChargees && erreurChargee,
+    `lignes ${lignesChargees}→${lignesApresErreur}, message d’erreur visible ${erreurChargee}`
+  );
+
+  // --- TC-36 : le message d’erreur doit disparaître après une action réussie ---
+  await page.route(/\/api\/tasks$/, (route) =>
+    route.request().method() === 'GET' ? route.abort('failed') : route.continue()
+  );
+  await page.getByRole('button', { name: 'Create task' }).click(); // échec réseau simulé
+  await pause(600);
+  const erreurReseau = await page.locator('#errors').isVisible().catch(() => false);
+  const texteErreur = await page.locator('#errors').innerText().catch(() => '');
+  await page.unroute(/\/api\/tasks$/);
+  await ouvrirListe(); // chargement réussi
+  const erreurApresSucces = await page.locator('#errors').isVisible().catch(() => false);
+  await page.screenshot({ path: path.join(CAPTURES, 'TC-36_erreur_persistante.png') });
+  verifier(
+    'TC-36',
+    'message d’erreur effacé après un chargement réussi',
+    erreurReseau && !erreurApresSucces,
+    `message après échec « ${texteErreur.trim()} », encore visible après succès ${erreurApresSucces}`
   );
 } finally {
   await page.close();

@@ -1,4 +1,4 @@
-// Tests d'intégration TaskTimer — TC-09 à TC-21 et TC-30 à TC-33 (cf. rapport §5.5).
+// Tests d'intégration TaskTimer — TC-09 à TC-21, TC-30 à TC-34 (cf. rapport §5.5).
 // Exécution : node --test tests/integration   (depuis backend/)
 // Base MongoDB jetable (mongodb-memory-server), application importée depuis server.js :
 // on teste l'application réelle, sans ouvrir de port ni toucher à une donnée existante.
@@ -165,6 +165,18 @@ describe('Suppression — DELETE /api/tasks/:id', () => {
   test('TC-14b — suppression d’un id mal formé : 400', async () => {
     const res = await request(app).delete('/api/tasks/abc');
     assert.equal(res.status, 400, `attendu 400, obtenu ${res.status}`);
+  });
+
+  test('TC-34 — une erreur de suppression renvoie 500, pas un faux succès', async (t) => {
+    const cree = await creerReference({ title: 'Panne' });
+    // Panne simulée de la couche d’accès : la seule façon de forcer le chemin d’erreur.
+    t.mock.method(Task, 'findByIdAndDelete', async () => {
+      throw new Error('panne simulée');
+    });
+    const res = await request(app).delete(`/api/tasks/${cree._id}`);
+    assert.equal(res.status, 500, `attendu 500, obtenu ${res.status} — succès mensonger`);
+    assert.ok(res.body.error, 'la réponse doit contenir error');
+    assert.equal(await compter(), 1, 'la tâche doit toujours exister : rien n’a été supprimé');
   });
 });
 

@@ -1,78 +1,81 @@
-[0mPOST /api/tasks [31m500[0m 7.632 ms - 25[0m
+[0mPOST /api/tasks [31m500[0m 7.866 ms - 25[0m
 ▶ Création — POST /api/tasks
-  ✖ TC-09 — création nominale avec la priorité du contrat (34.4563ms)
-[0mPOST /api/tasks [32m201[0m 3.254 ms - 150[0m
-  ✖ TC-10 — un corps absent est refusé (400) sans écriture (7.9605ms)
-[0mPOST /api/tasks [31m500[0m 0.643 ms - 25[0m
-  ✖ TC-20 — un titre composé d’espaces est refusé (400) (4.4083ms)
-[0mPOST /api/tasks [32m201[0m 1.235 ms - 164[0m
-  ✖ TC-11 — une priorité hors liste est refusée (400) (4.6672ms)
-[0mPOST /api/tasks [32m201[0m 1.217 ms - 172[0m
-[0mGET /api/tasks [32m200[0m 2.528 ms - 174[0m
-  ✖ TC-19 — createdAt fourni par le client est ignoré (9.376ms)
-✖ Création — POST /api/tasks (564.6811ms)
-[0mPOST /api/tasks [32m201[0m 0.945 ms - 162[0m
-[0mPOST /api/tasks [32m201[0m 1.011 ms - 162[0m
-[0mPOST /api/tasks [32m201[0m 0.926 ms - 162[0m
-[0mGET /api/tasks [32m200[0m 1.174 ms - 490[0m
+  ✖ TC-09 — création nominale avec la priorité du contrat (33.5639ms)
+[0mPOST /api/tasks [32m201[0m 3.134 ms - 150[0m
+  ✖ TC-10 — un corps absent est refusé (400) sans écriture (7.7429ms)
+[0mPOST /api/tasks [31m500[0m 0.733 ms - 25[0m
+  ✖ TC-20 — un titre composé d’espaces est refusé (400) (4.1254ms)
+[0mPOST /api/tasks [32m201[0m 1.367 ms - 164[0m
+  ✖ TC-11 — une priorité hors liste est refusée (400) (4.8257ms)
+[0mPOST /api/tasks [32m201[0m 1.126 ms - 172[0m
+[0mGET /api/tasks [32m200[0m 2.550 ms - 174[0m
+  ✖ TC-19 — createdAt fourni par le client est ignoré (8.7461ms)
+✖ Création — POST /api/tasks (1079.2149ms)
+[0mPOST /api/tasks [32m201[0m 1.061 ms - 162[0m
+[0mPOST /api/tasks [32m201[0m 0.908 ms - 162[0m
+[0mPOST /api/tasks [32m201[0m 0.777 ms - 162[0m
+[0mGET /api/tasks [32m200[0m 0.978 ms - 490[0m
 ▶ Lecture — GET /api/tasks
-  ✔ TC-18 — la liste renvoie exactement les tâches existantes (14.2826ms)
-✔ Lecture — GET /api/tasks (14.4532ms)
-[0mPOST /api/tasks [32m201[0m 0.881 ms - 176[0m
-[0mPUT /api/tasks/6b0fd38e76f3a8b8aa1a9ab3 [31m500[0m 1.754 ms - 25[0m
+  ✔ TC-18 — la liste renvoie exactement les tâches existantes (12.6523ms)
+✔ Lecture — GET /api/tasks (12.8123ms)
+[0mPOST /api/tasks [32m201[0m 0.939 ms - 176[0m
+[0mPUT /api/tasks/6b19038c8a09977e3f3b8e17 [31m500[0m 1.812 ms - 25[0m
 ▶ Modification — PUT /api/tasks/:id
-  ✖ TC-12 — mise à jour valide : titre modifié, createdAt stable, updatedAt actualisé (28.9042ms)
-[0mPOST /api/tasks [32m201[0m 0.866 ms - 167[0m
-[0mPUT /api/tasks/6b0fd38e76f3a8b8aa1a9ab7 [31m500[0m 0.421 ms - 25[0m
-  ✖ TC-13 — un titre vide est refusé (400) et le document reste intact (5.6912ms)
-[0mPUT /api/tasks/0123456789abcdef01234567 [32m200[0m 1.314 ms - 4[0m
-  ✖ TC-14 — un id valide mais inconnu renvoie 404 (3.9363ms)
-[0mPUT /api/tasks/abc [33m400[0m 0.081 ms - 27[0m
-  ✔ TC-21 — un id mal formé renvoie 400 en JSON (2.8225ms)
-✖ Modification — PUT /api/tasks/:id (41.6572ms)
-[0mPOST /api/tasks [32m201[0m 0.997 ms - 172[0m
-[0mDELETE /api/tasks/6b0fd38e76f3a8b8aa1a9abd [32m204[0m 1.007 ms - -[0m
+  ✖ TC-12 — mise à jour valide : titre modifié, createdAt stable, updatedAt actualisé (37.6901ms)
+[0mPOST /api/tasks [32m201[0m 0.869 ms - 167[0m
+[0mPUT /api/tasks/6b19038c8a09977e3f3b8e1b [31m500[0m 0.390 ms - 25[0m
+  ✖ TC-13 — un titre vide est refusé (400) et le document reste intact (5.4515ms)
+[0mPUT /api/tasks/0123456789abcdef01234567 [32m200[0m 1.359 ms - 4[0m
+  ✖ TC-14 — un id valide mais inconnu renvoie 404 (3.7711ms)
+[0mPUT /api/tasks/abc [33m400[0m 0.072 ms - 27[0m
+  ✔ TC-21 — un id mal formé renvoie 400 en JSON (2.4997ms)
+✖ Modification — PUT /api/tasks/:id (49.6826ms)
+[0mPOST /api/tasks [32m201[0m 0.783 ms - 172[0m
+[0mDELETE /api/tasks/6b19038c8a09977e3f3b8e21 [32m204[0m 1.116 ms - -[0m
 ▶ Suppression — DELETE /api/tasks/:id
-  ✔ TC-15 — suppression d’une tâche connue : 204, plus aucun document (8.0279ms)
-[0mPOST /api/tasks [32m201[0m 0.778 ms - 172[0m
-[0mDELETE /api/tasks/0123456789abcdef01234567 [32m204[0m 0.587 ms - -[0m
-  ✖ TC-33 — suppression d’un id inconnu : 404 et aucune suppression (6.3705ms)
-[0mDELETE /api/tasks/abc [33m400[0m 0.076 ms - 27[0m
-  ✔ TC-14b — suppression d’un id mal formé : 400 (2.5683ms)
-✖ Suppression — DELETE /api/tasks/:id (17.1386ms)
+  ✔ TC-15 — suppression d’une tâche connue : 204, plus aucun document (8.0302ms)
+[0mPOST /api/tasks [32m201[0m 0.866 ms - 172[0m
+[0mDELETE /api/tasks/0123456789abcdef01234567 [32m204[0m 0.575 ms - -[0m
+  ✖ TC-33 — suppression d’un id inconnu : 404 et aucune suppression (5.915ms)
+[0mDELETE /api/tasks/abc [33m400[0m 0.085 ms - 27[0m
+  ✔ TC-14b — suppression d’un id mal formé : 400 (4.2883ms)
+[0mPOST /api/tasks [32m201[0m 0.802 ms - 166[0m
+[0mDELETE /api/tasks/6b19038c8a09977e3f3b8e2c [32m204[0m 0.196 ms - -[0m
+  ✖ TC-34 — une erreur de suppression renvoie 500, pas un faux succès (4.6458ms)
+✖ Suppression — DELETE /api/tasks/:id (23.3516ms)
 [BUG-ERROR] Unexpected end of JSON input
 ▶ Erreurs et robustesse
-  ✖ TC-16 — un JSON tronqué renvoie 400 en JSON sans écriture (3.1688ms)
-[0mGET /api/route-inconnue [33m404[0m 0.527 ms - 157[0m
-  ✖ TC-17 — une route inconnue renvoie 404 en JSON (2.8824ms)
+  ✖ TC-16 — un JSON tronqué renvoie 400 en JSON sans écriture (3.1159ms)
+[0mGET /api/route-inconnue [33m404[0m 0.505 ms - 157[0m
+  ✖ TC-17 — une route inconnue renvoie 404 en JSON (2.8752ms)
 [BUG-ERROR] request entity too large
-  ✖ TC-32 — un corps de 200 ko est refusé sans tuer le processus (3.4434ms)
-✖ Erreurs et robustesse (9.7109ms)
-[0mPOST /api/tasks [31m500[0m 0.634 ms - 25[0m
+  ✖ TC-32 — un corps de 200 ko est refusé sans tuer le processus (3.3764ms)
+✖ Erreurs et robustesse (9.5878ms)
+[0mPOST /api/tasks [31m500[0m 0.608 ms - 25[0m
 ▶ Sécurité — entrées hostiles
-  ✖ TC-30 — injection NoSQL dans title : 400 et aucune écriture (3.5301ms)
-[0mPOST /api/tasks [32m201[0m 0.851 ms - 186[0m
-[0mGET /api/tasks [32m200[0m 0.826 ms - 188[0m
-  ✔ TC-31 — un titre HTML est stocké tel quel, sans interprétation côté API (6.1556ms)
-✖ Sécurité — entrées hostiles (9.8229ms)
-ℹ tests 18
+  ✖ TC-30 — injection NoSQL dans title : 400 et aucune écriture (3.1995ms)
+[0mPOST /api/tasks [32m201[0m 0.756 ms - 186[0m
+[0mGET /api/tasks [32m200[0m 0.726 ms - 188[0m
+  ✔ TC-31 — un titre HTML est stocké tel quel, sans interprétation côté API (4.884ms)
+✖ Sécurité — entrées hostiles (8.2172ms)
+ℹ tests 19
 ℹ suites 6
 ℹ pass 5
-ℹ fail 13
+ℹ fail 14
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 1242.1835
+ℹ duration_ms 1747.7555
 
 ✖ failing tests:
 
 test at tests\integration\api.test.js:43:3
-✖ TC-09 — création nominale avec la priorité du contrat (34.4563ms)
+✖ TC-09 — création nominale avec la priorité du contrat (33.5639ms)
   AssertionError [ERR_ASSERTION]: attendu 201, obtenu 500 — {"error":"create failed"}
   
   500 !== 201
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:45:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:45:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Promise.all (index 0)
@@ -87,12 +90,12 @@ test at tests\integration\api.test.js:43:3
   }
 
 test at tests\integration\api.test.js:51:3
-✖ TC-10 — un corps absent est refusé (400) sans écriture (7.9605ms)
+✖ TC-10 — un corps absent est refusé (400) sans écriture (7.7429ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 201
   
   201 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:53:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:53:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -105,12 +108,12 @@ test at tests\integration\api.test.js:51:3
   }
 
 test at tests\integration\api.test.js:58:3
-✖ TC-20 — un titre composé d’espaces est refusé (400) (4.4083ms)
+✖ TC-20 — un titre composé d’espaces est refusé (400) (4.1254ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 500
   
   500 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:60:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:60:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -123,12 +126,12 @@ test at tests\integration\api.test.js:58:3
   }
 
 test at tests\integration\api.test.js:64:3
-✖ TC-11 — une priorité hors liste est refusée (400) (4.6672ms)
+✖ TC-11 — une priorité hors liste est refusée (400) (4.8257ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 201
   
   201 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:66:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:66:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -141,9 +144,9 @@ test at tests\integration\api.test.js:64:3
   }
 
 test at tests\integration\api.test.js:70:3
-✖ TC-19 — createdAt fourni par le client est ignoré (9.376ms)
+✖ TC-19 — createdAt fourni par le client est ignoré (8.7461ms)
   AssertionError [ERR_ASSERTION]: la date du serveur doit primer sur createdAt envoyé par le client
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:78:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:78:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -156,12 +159,12 @@ test at tests\integration\api.test.js:70:3
   }
 
 test at tests\integration\api.test.js:105:3
-✖ TC-12 — mise à jour valide : titre modifié, createdAt stable, updatedAt actualisé (28.9042ms)
+✖ TC-12 — mise à jour valide : titre modifié, createdAt stable, updatedAt actualisé (37.6901ms)
   AssertionError [ERR_ASSERTION]: attendu 200, obtenu 500
   
   500 !== 200
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:113:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:113:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Promise.all (index 0)
@@ -176,12 +179,12 @@ test at tests\integration\api.test.js:105:3
   }
 
 test at tests\integration\api.test.js:128:3
-✖ TC-13 — un titre vide est refusé (400) et le document reste intact (5.6912ms)
+✖ TC-13 — un titre vide est refusé (400) et le document reste intact (5.4515ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 500
   
   500 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:131:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:131:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -194,12 +197,12 @@ test at tests\integration\api.test.js:128:3
   }
 
 test at tests\integration\api.test.js:136:3
-✖ TC-14 — un id valide mais inconnu renvoie 404 (3.9363ms)
+✖ TC-14 — un id valide mais inconnu renvoie 404 (3.7711ms)
   AssertionError [ERR_ASSERTION]: attendu 404, obtenu 200
   
   200 !== 404
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:138:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:138:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -212,12 +215,12 @@ test at tests\integration\api.test.js:136:3
   }
 
 test at tests\integration\api.test.js:157:3
-✖ TC-33 — suppression d’un id inconnu : 404 et aucune suppression (6.3705ms)
+✖ TC-33 — suppression d’un id inconnu : 404 et aucune suppression (5.915ms)
   AssertionError [ERR_ASSERTION]: attendu 404, obtenu 204
   
   204 !== 404
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:161:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:161:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -229,13 +232,27 @@ test at tests\integration\api.test.js:157:3
     diff: 'simple'
   }
 
-test at tests\integration\api.test.js:172:3
-✖ TC-16 — un JSON tronqué renvoie 400 en JSON sans écriture (3.1688ms)
+test at tests\integration\api.test.js:170:3
+✖ TC-34 — une erreur de suppression renvoie 500, pas un faux succès (4.6458ms)
+  Error: panne simulée
+      at model.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:174:13)
+      at Object.apply (node:internal/test_runner/mock/mock:763:20)
+      at Module.deleteTask (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/src/services/taskService.js:6:51)
+      at file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/src/routes/tasks.js:10:170
+      at Layer.handle [as handle_request] (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\layer.js:95:5)
+      at next (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\route.js:149:13)
+      at Route.dispatch (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\route.js:119:3)
+      at Layer.handle [as handle_request] (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\layer.js:95:5)
+      at C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\index.js:284:15
+      at param (C:\Users\pi41dcg\Documents\GitHub\450-tests\TaskTimer_Bugged\backend\node_modules\express\lib\router\index.js:365:14)
+
+test at tests\integration\api.test.js:184:3
+✖ TC-16 — un JSON tronqué renvoie 400 en JSON sans écriture (3.1159ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 200 — {"error":"Something went wrong"}
   
   200 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:177:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:189:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Promise.all (index 0)
@@ -249,10 +266,10 @@ test at tests\integration\api.test.js:172:3
     diff: 'simple'
   }
 
-test at tests\integration\api.test.js:182:3
-✖ TC-17 — une route inconnue renvoie 404 en JSON (2.8824ms)
+test at tests\integration\api.test.js:194:3
+✖ TC-17 — une route inconnue renvoie 404 en JSON (2.8752ms)
   AssertionError [ERR_ASSERTION]: réponse JSON attendue, pas du HTML
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:185:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:197:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -264,10 +281,10 @@ test at tests\integration\api.test.js:182:3
     diff: 'simple'
   }
 
-test at tests\integration\api.test.js:189:3
-✖ TC-32 — un corps de 200 ko est refusé sans tuer le processus (3.4434ms)
+test at tests\integration\api.test.js:201:3
+✖ TC-32 — un corps de 200 ko est refusé sans tuer le processus (3.3764ms)
   AssertionError [ERR_ASSERTION]: attendu 413 ou 400, obtenu 200
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:192:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:204:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Suite.processPendingSubtests (node:internal/test_runner/test:911:7) {
@@ -279,13 +296,13 @@ test at tests\integration\api.test.js:189:3
     diff: 'simple'
   }
 
-test at tests\integration\api.test.js:200:3
-✖ TC-30 — injection NoSQL dans title : 400 et aucune écriture (3.5301ms)
+test at tests\integration\api.test.js:212:3
+✖ TC-30 — injection NoSQL dans title : 400 et aucune écriture (3.1995ms)
   AssertionError [ERR_ASSERTION]: attendu 400, obtenu 500
   
   500 !== 400
   
-      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/.freebuff/worktrees/d300fef9/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:205:12)
+      at TestContext.<anonymous> (file:///C:/Users/pi41dcg/Documents/GitHub/450-tests/TaskTimer_Bugged/backend/tests/integration/api.test.js:217:12)
       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
       at async Test.run (node:internal/test_runner/test:1332:7)
       at async Promise.all (index 0)
