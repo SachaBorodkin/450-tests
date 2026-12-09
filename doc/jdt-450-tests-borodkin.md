@@ -59,6 +59,29 @@
 
 **Total de la semaine : 2h20**
 
+## Semaine 3
+
+### Mercredi 09.12.2026
+
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| Mesure de performance avec autocannon | Analyse | Terminé | 10 min |  | Échec |  |
+| Remplacement par une mesure des latences | Implémentation | Terminé | 10 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/c1a4166a55db3cdce1a0e2707fdd823f0f907f28) | Succès |  |
+| Rédaction des sections 6 à 10 | Documentation | Terminé | 40 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/b0045a5465154effc782795e03cc48114b2d55a0) | Succès |  |
+| Cas TC-34 : erreur de suppression (B-11) | Implémentation | Terminé | 20 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/b7ae04077a6bee483c8c5cd1cadbca94e70ee2a7) | Succès |  |
+| Installation des outils de test manquants | Implémentation | Terminé | 10 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/b7ae04077a6bee483c8c5cd1cadbca94e70ee2a7) | Succès |  |
+| Ré-exécution des tests unitaires et d'intégration | Analyse | Terminé | 10 min |  | Échec |  |
+| Cas E2E TC-35 et TC-36 (B-32, B-33) | Implémentation | Terminé | 30 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/b7ae04077a6bee483c8c5cd1cadbca94e70ee2a7) | Succès |  |
+| Démarrage de la pile et exécution E2E | Implémentation | Terminé | 20 min |  | Échec |  |
+| Documentation | Documentation | Terminé | 1h15 |  | Succès |  |
+
+- **Mesure de performance avec autocannon** (10 min) : pas de percentile 95 dans l'histogramme, seuil non mesurable
+- **Documentation** (1h15) : màj du rapport, registre d'anomalies, TESTING.md
+
+**Total du jour : 3h45**
+
+**Total de la semaine : 3h45**
+
 ---
 
-## Total du projet : 9h20
+## Total du projet : 13h05
