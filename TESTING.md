@@ -44,8 +44,8 @@ Détail complet, preuves et registre d'anomalies : `doc/rapport.md`.
 | `node --test` | unitaire, intégration | runner natif Node 24, sans framework |
 | supertest | appels HTTP sans port | `server.js` exporte `app` : l'application réelle est testée |
 | mongodb-memory-server 11.4.0 | base jetable | MongoDB absent du poste ; aucune donnée réelle touchée |
-| Playwright (Chromium) | E2E | réseau, rendu et styles calculés observables |
-| autocannon | performance | percentiles p50/p95/p99 |
+| playwright-core + Chrome du poste | E2E | réseau, rendu et styles calculés observables, sans téléchargement de navigateur |
+| script `scripts/perf.mjs` (fetch) | performance | 200 requêtes, 10 simultanées, p50/p95/p99 exacts |
 | `scripts/probe-api.mjs` | preuves API | déjà exécuté (P-02 à P-09) |
 | `getComputedStyle` | charte | mesure objective couleurs / police |
 
@@ -103,7 +103,7 @@ Aucun blocage en cascade : les données peuvent être préparées (priorité num
 | S8 | Performance | TC-28, TC-29 |
 | S9 | Sécurité | TC-30 → TC-33 |
 
-Les 33 cas détaillés (préconditions, données, étapes, attendu, statut) figurent au §5.5 du rapport. Statut actuel : **Non exécuté — preuve à produire** pour l'ensemble ; les preuves API P-02 à P-09 et interface P-10 à P-15 documentent l'état initial.
+Les 33 cas détaillés (préconditions, données, étapes, attendu) figurent au §5.5 du rapport ; leurs résultats sont au §6.3 à §6.7. Exécution du 2 décembre 2026 : **35 exécutions, 9 réussies, 26 échouées** (unitaires 2/9, intégration 5/18, E2E 0/6, performance 2/2).
 
 ## 10. Seuils de performance
 
