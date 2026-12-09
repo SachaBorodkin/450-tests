@@ -32,8 +32,8 @@ Détail complet, preuves et registre d'anomalies : `doc/rapport.md`.
 | Niveau | Persistance | Ce qu'il prouve | Cas |
 |---|---|---|---|
 | Unitaire | sans base | règle isolée (validation, conversion, dates par défaut) | TC-01 → TC-08 |
-| Intégration API | avec base jetable | code HTTP + corps + état en base | TC-09 → TC-21 |
-| End-to-end | avec base | l'interface reflète la base | TC-22 → TC-27 |
+| Intégration API | avec base jetable | code HTTP + corps + état en base | TC-09 → TC-21, TC-34 |
+| End-to-end | avec base | l'interface reflète la base | TC-22 → TC-27, TC-35, TC-36 |
 | Performance | avec base | latence p95 sous seuil justifié | TC-28 → TC-29 |
 | Sécurité | avec base | refus sans écriture ni exécution | TC-30 → TC-33 |
 
@@ -74,7 +74,7 @@ Bases séparées : `tasktimer` (démonstration) et `tasktimer_test` (tests, dét
 
 **Entrée** : dépendances installées, base de test vide et accessible, 4 routes répondantes, preuves initiales disponibles.
 
-**Sortie** : 33/33 cas exécutés (ou écart justifié) ; chaque cas lié à exigence, anomalie et preuve ; 33/33 en réussite après correction et 0 régression ; p95 mesuré contre le seuil annoncé ; tout défaut résiduel documenté, justifié et daté.
+**Sortie** : 36/36 cas exécutés (ou écart justifié) ; chaque cas lié à exigence, anomalie et preuve ; 36/36 en réussite après correction et 0 régression ; p95 mesuré contre le seuil annoncé ; tout défaut résiduel documenté, justifié et daté.
 
 ## 8. Priorités et ordre d'exécution
 
@@ -98,12 +98,12 @@ Aucun blocage en cascade : les données peuvent être préparées (priorité num
 | S3 | Erreurs et statuts | TC-14, TC-16, TC-17, TC-21 |
 | S4 | Dates serveur | TC-04, TC-05, TC-12, TC-19 |
 | S5 | Charte et libellés | TC-27 |
-| S6 | Cohérence interface / base | TC-22 → TC-26 |
+| S6 | Cohérence interface / base | TC-22 → TC-26, TC-35, TC-36 |
 | S7 | Limites | TC-07, TC-08, TC-18, TC-28 |
 | S8 | Performance | TC-28, TC-29 |
 | S9 | Sécurité | TC-30 → TC-33 |
 
-Les 33 cas détaillés (préconditions, données, étapes, attendu) figurent au §5.5 du rapport ; leurs résultats sont au §6.3 à §6.7. Exécution du 2 décembre 2026 : **35 exécutions, 9 réussies, 26 échouées** (unitaires 2/9, intégration 5/18, E2E 0/6, performance 2/2).
+Les 36 cas détaillés (préconditions, données, étapes, attendu) figurent au §5.5 du rapport ; leurs résultats sont au §6.3 à §6.7. Exécution du 2 décembre 2026 : **38 exécutions, 9 réussies, 29 échouées** (unitaires 2/9, intégration 5/19, E2E 0/8, performance 2/2). Les échecs sont attendus : les cas décrivent le contrat, que l'application buguée ne respecte pas.
 
 ## 10. Seuils de performance
 
