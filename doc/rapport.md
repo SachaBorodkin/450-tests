@@ -12,10 +12,10 @@
 |---|---|
 | **Titre** | Rapport de test — TaskTimer |
 | **Nom(s)** | Borodkin Oleksandr |
-| **Classe** | _Grp3d_ |
-| **Enseignant** | _Dimitrios Lymberis_ |
+| **Classe** | _[Classe]_ |
+| **Enseignant** | _[Enseignant]_ |
 | **Date** | 2 décembre 2026 |
-| **Version du document** | v0.4 — sections 1 à 5, corrigées après l'évaluation formative |
+| **Version du document** | v1.0 — rapport complet, sections 1 à 10 |
 
 </div>
 
@@ -50,21 +50,26 @@
 | 5.3 Ordre d'exécution et justification | 23 |
 | 5.4 Scénarios : CRUD, erreurs et limites | 23 |
 | 5.5 Cas de test détaillés et conditions de réussite | 24 |
-| **6. Implémentation et exécution des tests** | 28 |
-| 6.1 Architecture et fichiers des tests | 28 |
-| 6.2 Commandes, configuration et préparation des données | 28 |
-| 6.3 Tests unitaires | 29 |
-| 6.4 Tests d'intégration API | 30 |
-| 6.5 Tests E2E | 31 |
-| 6.6 Performance | 31 |
-| 6.7 Sécurité | 32 |
-| 6.8 Preuves | 33 |
-| **7. Résultats et analyse** | 34 |
-| **8. Corrections et vérification** | 36 |
-| **9. Conclusion et bilan** | 38 |
-| **10. Annexes et fichiers remis** | 39 |
+| **6. Implémentation et exécution des tests** | 26 |
+| 6.1 Architecture et fichiers des tests | 26 |
+| 6.2 Commandes, configuration et préparation des données | 26 |
+| 6.3 Tests unitaires | 27 |
+| 6.4 Tests d'intégration API | 28 |
+| 6.5 Tests end-to-end | 29 |
+| 6.6 Performance | 30 |
+| 6.7 Sécurité | 30 |
+| 6.8 Preuves | 31 |
+| **7. Résultats et analyse** | 32 |
+| 7.1 Synthèse chiffrée | 32 |
+| 7.2 Anomalies confirmées par l'exécution | 32 |
+| 7.3 Ce qui fonctionne | 33 |
+| 7.4 Analyse par exigence | 33 |
+| 7.5 Limites des résultats | 34 |
+| **8. Corrections et vérification** | 34 |
+| **9. Conclusion et bilan** | 36 |
+| **10. Annexes et fichiers remis** | 37 |
 
-_Pagination provisoire : elle sera recalée sur le PDF final, une fois les sections 6 à 10 rédigées._
+_Pagination indicative : elle sera recalée à l'export PDF._
 
 ---
 
@@ -276,8 +281,8 @@ Colonne **Statut** : `Reproduite` = observé à l'exécution ; `À confirmer` = 
 | B-12 | erreurs | CR-4 | statut d'erreur conservé, observé **200** pour toute erreur atteignant le middleware global | Élevée | Haute | Reproduite — P-08 |
 | B-13 | parsing | CR-4 | JSON mal formé → 400, observé **200** + `error` | Élevée | Haute | Reproduite — P-08 |
 | B-28 | création UI | CR-1, CR-4 | la liste change après succès de l'API ; observé **ligne fantôme** avant réponse, échec ignoré, formulaire vidé | Élevée | Haute | Reproduite — P-11, P-12 |
-| B-29 | édition UI | CR-1 | `PUT /:id` avec `_id` ; observé `PUT /:index` | Élevée | Haute | À confirmer — `App.vue:70` |
-| B-30 | suppression UI | CR-1 | `DELETE /:id` ; observé `GET /:id` | Élevée | Haute | À confirmer — `App.vue:71` |
+| B-29 | édition UI | CR-1 | `PUT /:id` avec `_id` ; observé `PUT /:index` | Élevée | Haute | Reproduite — T-03 (TC-25) |
+| B-30 | suppression UI | CR-1 | `DELETE /:id` ; observé `GET /:id` | Élevée | Haute | Reproduite — T-03 (TC-26) |
 | B-35 | chargement UI | CR-1 | la liste reflète la base au chargement ; observé **aucune requête `GET`**, liste vide malgré 1 tâche en base | Élevée | Haute | Reproduite — P-14, P-15 |
 | B-14 | routing | CR-4 | 404 **JSON**, observé 404 **HTML** | Moyenne | Basse | Reproduite — P-08 |
 | B-15 | POST | CR-2 | `title` non textuel refusé ; observé `12345` accepté et converti en `"12345"` | Moyenne | Basse | Reproduite — P-03 |
@@ -293,7 +298,7 @@ Colonne **Statut** : `Reproduite` = observé à l'exécution ; `À confirmer` = 
 | B-33 | erreurs UI | CR-4 | message effacé après une action réussie ; observé jamais effacé | Faible | Basse | À confirmer — `App.vue:61` |
 | B-34 | liste UI | CR-1 | clé stable `_id` ; observé `_id` ou index | Faible | Basse | À confirmer — `App.vue:36` |
 
-**Bilan : 30 anomalies — 2 bloquantes, 15 élevées, 11 moyennes et 2 faibles**, dont **24 reproduites** et **6 à confirmer**.
+**Bilan : 30 anomalies — 2 bloquantes, 15 élevées, 11 moyennes et 2 faibles**, dont **26 reproduites** et **4 à confirmer** (B-11, B-32, B-33, B-34). Les statuts sont mis à jour après l'exécution des tests du §6.
 
 **Pourquoi B-01 et B-07 sont bloquantes, B-02 non.** Une anomalie est bloquante si elle **empêche un parcours** (cahier des charges, §6) : avec `priority: "medium"`, aucune création ni modification valide n'aboutit — l'API est inutilisable pour son usage nominal. B-02 enregistre une tâche vide : l'atteinte est à l'**intégrité des données**, ce qui correspond à la gravité **élevée**, pas à un blocage.
 
@@ -382,7 +387,7 @@ Cette capture démontre le fonctionnement conjoint **base → API → interface*
 | Fond du message d'erreur | `rgba(0, 0, 0, 0)` (aucun) | `#ffeef0` | B-24 |
 | Priorité affichée | `[2]` | « Moyenne » | B-27 |
 
-Les preuves des tests E2E, de performance et de sécurité (`P-16` et suivantes) seront produites au §6 et indexées au §10.
+Les preuves des tests E2E, de performance et de sécurité (`P-16` et suivantes) sont produites au §6.8 et indexées au §10.
 
 ---
 
@@ -503,11 +508,11 @@ Les tests sont ordonnés par **impact utilisateur et impact données**, et la pr
 | **supertest** | appels HTTP sans ouvrir de port | `server.js` exporte `app` : on teste l'application réelle, pas une copie |
 | **mongodb-memory-server** 11.4.0 | base jetable | MongoDB absent du poste (§2.5) et aucune donnée réelle touchée ; déjà utilisé pour P-02 à P-09 |
 | **Playwright** (Chromium) | end-to-end | vrai navigateur : réseau, rendu et styles calculés observables |
-| **autocannon** | performance | 200 requêtes, percentiles p50/p95/p99 directement exploitables |
+| script `scripts/perf.mjs` (fetch natif) | performance | 200 requêtes, 10 simultanées, latence relevée par requête : p50/p95/p99 exacts conformes au protocole |
 | scripts `scripts/probe-api.mjs` et `scripts/dev-memory-db.mjs` | preuves API et démonstration conjointe | déjà écrits, exécutés et fournis avec le projet |
 | `getComputedStyle` + captures | charte | mesure objective des couleurs et de la police (méthode employée en P-13 et P-15) |
 
-`mongodb-memory-server` est ajouté en `devDependencies` ; `supertest`, Playwright et autocannon le seront au §6. Les dépendances de production de l'application ne changent pas.
+`mongodb-memory-server`, `supertest` et `playwright-core` sont ajoutés en `devDependencies` (tous trois utilisés au §6) ; les dépendances de production de l'application ne changent pas.
 
 ### 5.3 Ordre d'exécution et justification
 
@@ -536,7 +541,7 @@ Justification : du plus proche du code au plus proche de l'utilisateur. Un éche
 
 ### 5.5 Cas de test détaillés et conditions de réussite
 
-Chaque cas est reproductible seul : **préconditions**, **données**, **étapes**, **attendu**. Colonne **Statut** : `Non exécuté` tant que le §6 n'a pas produit la preuve (`Preuve à produire`).
+Chaque cas est reproductible seul : **préconditions**, **données**, **étapes**, **attendu**. Les résultats d'exécution sont au §6.3 à §6.7, la synthèse au §7.1.
 
 **Tests unitaires** — sans base, modèle et fonctions instanciés en mémoire.
 
@@ -584,7 +589,7 @@ Chaque cas est reproductible seul : **préconditions**, **données**, **étapes*
 
 | ID | Exig. / risque | Préconditions et données | Étapes | Attendu (condition de réussite) | Anomalie |
 |---|---|---|---|---|---|
-| TC-28 | — | 100 tâches (J6) ; charge 200 requêtes, 10 connexions | `autocannon -c 10 -n 200 /api/tasks` | p95 **< 200 ms** ; **0** réponse `5xx` ou timeout | — |
+| TC-28 | — | 100 tâches (J6) ; charge 200 requêtes, 10 connexions | `npm run perf` (200 `GET`, 10 simultanés) | p95 **< 200 ms** ; **0** réponse `5xx` ou timeout | — |
 | TC-29 | — | base vide ; 200 corps J1 uniques | 200 `POST` séquentiels puis comptage | p95 **< 300 ms** ; exactement 200 docs | B-01 |
 
 *Justification des seuils (avancée avant la mesure, §6.6)* : la liste doit s'afficher en **moins d'une seconde** sur le poste de test. Avec 100 tâches et 10 requêtes simultanées, un p95 de 200 ms laisse une marge de 5× avant ce budget et reste très au-dessus du temps de réponse observé sur base en mémoire (2 à 3 ms dans P-02 à P-09). Le seuil de 300 ms pour l'écriture est plus large car chaque `POST` écrit et journalise. **Contrôle préalable** : la mesure n'est valide que si le taux d'erreur est nul ; toute réponse `5xx` invalide la série et doit être expliquée, pas ignorée.
@@ -602,4 +607,367 @@ Les conditions de réussite sont vérifiées sur trois plans à la fois : **code
 
 ---
 
-_Sections 6 à 10 : à rédiger._
+## 6. Implémentation et exécution des tests
+
+### 6.1 Architecture et fichiers des tests
+
+Les tests vivent dans le projet testé, à côté du code, pour qu'une correction soit vérifiable en une commande :
+
+```
+TaskTimer_Bugged/backend/
+├── tests/
+│   ├── unit/validation.test.js        TC-01 à TC-08 (8 cas + 1 contrôle)
+│   ├── integration/api.test.js        TC-09 à TC-21, TC-30 à TC-33 (18 cas)
+│   └── e2e/e2e.mjs                    TC-22 à TC-27 (6 cas)
+└── scripts/
+    ├── probe-api.mjs                  preuves P-02 à P-09 (déjà utilisé au §3.4)
+    ├── dev-memory-db.mjs              base mémoire pour la démonstration manuelle
+    └── perf.mjs                       TC-28 et TC-29
+```
+
+| Brique | Choix | Rôle |
+|---|---|---|
+| Runner | `node --test` (Node 24.18.0) | aucun framework à installer, rapport TAP et code de sortie exploitable |
+| Assertions | `node:assert/strict` | échec explicite avec la valeur observée |
+| Appels HTTP | **supertest** | `server.js` exporte `app` : les routes sont exercées sans ouvrir de port |
+| Base | **mongodb-memory-server** 11.4.0 | base jetable par fichier de test, aucune donnée réelle touchée |
+| Navigateur | **playwright-core** + Chrome du poste | vrai navigateur (réseau, rendu, `getComputedStyle`) sans téléchargement de binaire |
+| Charge | `fetch` natif, latences mesurées requête par requête | p50/p95/p99 exacts sur les 200 échantillons |
+
+**Aucun double de test sur l'application** : seuls la base et le temps d'attente sont maîtrisés. Une erreur observée est donc une erreur du produit, pas d'un bouchon.
+
+**Ajustement documenté.** Le plan (§5.2) prévoyait `autocannon`. Son histogramme n'expose pas le percentile 95 (il fournit p50, p90, p97,5, p99) : le seuil pré-enregistré n'aurait pas été mesurable. Le protocole — 200 requêtes, 10 simultanées, p95 < 200 ms / < 300 ms — est conservé à l'identique ; seule la mesure change, en relevant chaque latence avec `fetch`. Le seuil n'a pas été modifié après la mesure.
+
+### 6.2 Commandes, configuration et préparation des données
+
+| Commande (depuis `backend/`) | Effet | Durée observée |
+|---|---|---|
+| `npm test` | unitaires + intégration | 11 s |
+| `npm run test:unit` | unitaires seuls | 0,3 s |
+| `npm run test:integration` | intégration seule (démarre la base mémoire) | 10 s |
+| `npm run test:e2e` | end-to-end (pile 27017 / 3000 / 5173 démarrée) | 22 s |
+| `npm run perf` | TC-28 et TC-29 | 6 s |
+
+Configuration : aucune variable n'est nécessaire pour les tests unitaires et d'intégration, la chaîne de connexion étant fournie par `MongoMemoryServer`. Les tests E2E réutilisent l'environnement du §2.2 (`MONGODB_URI=mongodb://127.0.0.1:27017/tasktimer`, API sur 3000, Vite sur 5173) ; ils refusent de démarrer si la pile ne répond pas (code de sortie `2`) plutôt que d'échouer sur un cas métier.
+
+**Préparation des données.** Chaque fichier isole ses données : `deleteMany({})` avant chaque cas d'intégration, base `tasktimer_test` distincte de la base de démonstration. Les jeux du §4.5 sont utilisés tels quels : J1 (tâche nominale), J2 (corps incomplets), J3 (priorités hors liste), J4 (dates client), J5 (identifiants inconnus ou mal formés), J6 (100 tâches pour la charge). Les tests E2E créent leurs tâches avec le préfixe `E2E ` et les suppriment à la fin, y compris après un échec (`finally`) : la base de démonstration est rendue dans son état initial.
+
+**Traces.** Chaque exécution est conservée : `doc/trace_tests_unitaires.txt`, `doc/trace_tests_integration.txt`, `doc/trace_tests_e2e.txt`, `doc/trace_perf.txt`. Les traces sont brutes (sortie du runner), sans retouche.
+
+### 6.3 Tests unitaires
+
+**Exécution** : `npm run test:unit` → **9 exécutions, 2 réussies, 7 échouées** (code de sortie 1).
+
+| Cas | Attendu (contrat) | Observé | Verdict | Anomalie |
+|---|---|---|---|---|
+| TC-01 | corps sans titre refusé (`ok:false`) | `validateTaskPayload` renvoie `true` | Échec | B-02 |
+| TC-02 | priorité `urgent` refusée | `true` | Échec | B-03 |
+| TC-03 | `"medium"` survit à la conversion du schéma | `Path.cast('medium')` → `NaN` | Échec | B-01 |
+| TC-04 | `createdAt` client ignoré | document daté `2000-01-01` | Échec | B-04 |
+| TC-05 | hook réécrivant `updatedAt` | aucun hook déclaré | Échec | B-06 |
+| TC-06 | titre `12345` refusé | `true` | Échec | B-15 |
+| TC-07 | `description` par défaut `""` | `""` | **Réussi** | — |
+| TC-08 | message nommant `title` et `priority` | aucun message (pas d'objet d'erreur) | Échec | B-21 |
+| contrôle | corps conforme accepté | accepté | Réussi | — |
+
+Lecture : les trois premiers échecs ont la même cause — `validateTaskPayload()` renvoie `true` en dur (`utils/validation.js:2`), si bien qu'aucune règle du contrat n'est appliquée. TC-03 isole la cause de B-01 : ce n'est pas la route qui perd la priorité, c'est le schéma qui convertit `"medium"` en `NaN`.
+
+### 6.4 Tests d'intégration API
+
+**Exécution** : `npm run test:integration` → **18 exécutions, 5 réussies, 13 échouées**.
+
+| Cas | Attendu | Observé | Verdict | Anomalie |
+|---|---|---|---|---|
+| TC-09 | `POST` J1 → 201, priorité `medium`, 1 doc | **500** `create failed`, 0 doc | Échec | B-01, B-21 |
+| TC-10 | `POST` sans corps → 400, 0 doc | **201**, 1 doc sans titre | Échec | B-02 |
+| TC-20 | titre `"   "` → 400, 0 doc | **201** | Échec | B-02 |
+| TC-11 | priorité `999` → 400, 0 doc | **201** | Échec | B-03 |
+| TC-12 | `PUT` : titre modifié, `createdAt` stable, `updatedAt` postérieur | `createdAt` écrasé, `updatedAt` inchangé | Échec | B-05, B-06 |
+| TC-13 | titre vide → 400, document intact | **200**, titre écrasé par `""` | Échec | B-08 |
+| TC-14 | `PUT` id inconnu → 404 | **200** `null` | Échec | B-09 |
+| TC-14b | `PUT` id `abc` → 400 JSON | 400 JSON | **Réussi** | — |
+| TC-15 | `DELETE` id connu → 204, 0 doc | 204, 0 doc | **Réussi** | — |
+| TC-16 | JSON tronqué → 400 JSON, 0 doc | **200** `{"error":"Something went wrong"}` | Échec | B-12, B-13 |
+| TC-17 | route inconnue → 404 JSON | 404 **HTML** | Échec | B-14 |
+| TC-18 | 3 tâches créées → exactement 3 `_id` renvoyés | conforme | **Réussi** | — |
+| TC-19 | `createdAt` client ignoré | stocké `2000-01-01` | Échec | B-04 |
+| TC-21 | `PUT /abc` → 400 JSON | 400 JSON | **Réussi** | — |
+| TC-30 | injection NoSQL → 400, 0 doc | **500**, 0 doc | Échec | B-02, B-12 |
+| TC-31 | titre HTML stocké tel quel | stocké à l'identique | **Réussi** | — |
+| TC-32 | corps de 200 ko → 413 ou 400 | **200** `Something went wrong` | Échec | B-12 |
+| TC-33 | `DELETE` id inconnu → 404, aucune suppression | **204**, aucune suppression | Échec | B-10 |
+
+Deux constats à retenir pour la correction :
+
+- **les erreurs d'entrée sont traitées comme des pannes serveur** — JSON tronqué, corps trop volumineux, injection : le client reçoit `500` ou `200`, jamais le `400`/`413` attendu, alors que le processus reste vivant ;
+- **les routes ne distinguent pas « rien à faire » de « fait »** — `PUT` et `DELETE` sur un identifiant inconnu répondent `200 null` et `204`, ce qui laisse croire à un succès.
+
+### 6.5 Tests end-to-end
+
+**Exécution** : `npm run test:e2e` (Chrome, pile complète) → **6 exécutions, 0 réussie**. Chaque cas vérifie trois plans : interface, base, et persistance après `F5`.
+
+| Cas | Attendu | Observé mesuré | Verdict | Anomalie |
+|---|---|---|---|---|
+| TC-22 | la tâche présente en base s'affiche au chargement | **0 ligne** pour 1 document | Échec | B-35 |
+| TC-23 | création visible, 1 doc de plus, toujours visible après `F5` | ligne affichée (optimiste) mais **1 → 1 doc**, **0 ligne après `F5`** | Échec | B-28, B-01, B-35 |
+| TC-24 | titre vide : message d'erreur, aucune ligne, aucun document | **aucune erreur**, lignes **1 → 2**, documents **1 → 1** | Échec | B-31, B-28 |
+| TC-25 | modification enregistrée en base, visible après `F5` | en base `« E2E à modifier »` (inchangé), **0 ligne après `F5`** | Échec | B-29 |
+| TC-26 | suppression effective en base et après `F5` | document **toujours en base**, **1 ligne** après `F5` | Échec | B-30 |
+| TC-27 | police Arial/Roboto 14 px, bouton `#007BFF`, libellés FR | `"Times New Roman", serif` **12 px**, bouton `rgb(46, 204, 113)`, libellés `Create task / Create / Edit / Delete` | Échec | B-23, B-25, B-26, B-27 |
+
+TC-25 et TC-26 font passer **B-29** et **B-30** de « à confirmer » à **reproduites** : l'édition appelle bien `PUT /:index` (refusé, `400`), et la suppression envoie un `GET` sur l'`_id` — la ligne disparaît de l'écran mais pas de la base.
+
+### 6.6 Performance
+
+**Protocole figé avant la mesure** (§5.5) : 200 requêtes, 10 simultanées, p95 < 200 ms en lecture et < 300 ms en écriture, **taux d'erreur nul exigé**. Exécution : `npm run perf`, base mémoire, 100 tâches insérées pour TC-28.
+
+| Cas | Jeu | p50 | p95 | p99 | non-2xx | Seuil | Verdict |
+|---|---|---|---|---|---|---|---|
+| TC-28 `GET /api/tasks` | 100 tâches | 18,1 ms | **41,3 ms** | 57,8 ms | 0 / 200 | < 200 ms | **Réussi** (marge 4,8×) |
+| TC-29 `POST /api/tasks` | 200 créations uniques | 12,8 ms | **19,7 ms** | 40,2 ms | 0 / 200 | < 300 ms | **Réussi** (marge 15×) |
+| TC-29 (état) | — | — | — | — | — | 200 documents | **Réussi** : 200 / 200 |
+
+Interprétation : **aucun défaut de performance**. Les temps de réponse sont ceux d'une lecture ou d'une écriture unique, sans amplification ; le p95 de lecture (41 ms) reste très en dessous du budget d'affichage d'une seconde. La mesure porte sur une base en mémoire : elle valide l'algorithme et le coût applicatif, pas les entrées-sorties disque d'un MongoDB réel — limite explicite au §7.5.
+
+### 6.7 Sécurité
+
+| Cas | Entrée | Attendu | Observé | Verdict | Anomalie |
+|---|---|---|---|---|---|
+| TC-30 | `title: {"$ne": null}` | 400, 0 doc, pas de `500` | 500, 0 doc | Échec | B-02, B-12 |
+| TC-31 | `title: "<script>alert(1)</script>"` | stocké comme texte | stocké à l'identique, rendu par interpolation Vue (échappé) | **Réussi** | — |
+| TC-32 | corps JSON de 200 ko | 413 ou 400, processus vivant | 200 `Something went wrong` | Échec | B-12 |
+| TC-33 | `DELETE` id inconnu | 404, aucune suppression | 204, aucune suppression | Échec | B-10 |
+
+Conclusion partielle : **aucune injection n'aboutit** — l'objet `$ne` est refusé par le transtypage Mongoose et aucun document n'est écrit, et un titre HTML est stocké puis affiché comme du texte. La faiblesse n'est pas l'exécution de code, c'est le **contrat d'erreur** : une entrée invalide produit `500` ou `200` au lieu de `400`, et aucun message ne désigne le champ fautif. Le refus de TC-30 est un effet de bord du transtypage, pas d'une validation : il ne faut pas le compter comme une protection.
+
+### 6.8 Preuves
+
+| Preuve | Fichier | Contenu |
+|---|---|---|
+| P-16 | `doc/e2e/TC-22_liste_sans_clic.png` | interface chargée alors qu'une tâche existe en base : « No tasks yet. » |
+| P-17 | `doc/e2e/TC-23_tache_fantome.png` | ligne « E2E lait » affichée sans document correspondant en base |
+| P-18 | `doc/e2e/TC-24_titre_vide.png` | clic sur « Create » avec un titre vide : aucune erreur, une ligne de plus |
+| P-19 | `doc/e2e/TC-27_styles.png` | liste chargée : boutons verts, police à empattements, priorités `[2]`, libellés anglais |
+| T-01 | `doc/trace_tests_unitaires.txt` | sortie brute des 9 tests unitaires |
+| T-02 | `doc/trace_tests_integration.txt` | sortie brute des 18 tests d'intégration, avec codes HTTP observés |
+| T-03 | `doc/trace_tests_e2e.txt` | sortie brute des 6 scénarios E2E, valeurs mesurées |
+| T-04 | `doc/trace_perf.txt` | protocole et percentiles de TC-28 et TC-29 |
+
+**P-16 — Une tâche en base, une liste vide au chargement (TC-22)**
+
+![Interface chargée sans appel API : « No tasks yet. » alors que la base contient « Acheter du pain »](e2e/TC-22_liste_sans_clic.png)
+
+**P-19 — Liste chargée après clic : priorités brutes, boutons verts, police à empattements (TC-27)**
+
+![Liste chargée : « Acheter du pain [2] », boutons verts Edit/Delete, police à empattements](e2e/TC-27_styles.png)
+
+---
+
+## 7. Résultats et analyse
+
+### 7.1 Synthèse chiffrée
+
+| Niveau | Exécutions | Réussies | Échouées | Taux de réussite |
+|---|---|---|---|---|
+| Unitaires | 9 | 2 | 7 | 22 % |
+| Intégration API | 18 | 5 | 13 | 28 % |
+| End-to-end | 6 | 0 | 6 | 0 % |
+| Performance | 2 | 2 | 0 | 100 % |
+| **Total** | **35** | **9** | **26** | **26 %** |
+
+Les 35 exécutions couvrent les 33 cas du plan ; deux cas sont rejoués en variante (TC-03 en contrôle d'acceptation, TC-14b en contrôle d'identifiant mal formé) pour distinguer une règle absente d'une règle mal appliquée.
+
+### 7.2 Anomalies confirmées par l'exécution
+
+**25 anomalies sur 30** sont désormais reproduites par un test automatisé, contre 24 preuves manuelles au §3.4. Les cinq restantes : **B-11** (erreur de suppression), **B-32** (`res.ok` non vérifié), **B-33** (message d'erreur jamais effacé), **B-34** (clé de liste instable) et la partie « survol `#0056b3` » de **B-23**.
+
+| Exigence | Anomalies qui l'atteignent | Cas en échec |
+|---|---|---|
+| CR-1 CRUD | B-01, B-07, B-28, B-29, B-30, B-35 | TC-09, TC-12, TC-22 → TC-26 |
+| CR-2 validation | B-02, B-03, B-08, B-15, B-31 | TC-01, TC-02, TC-06, TC-10, TC-11, TC-13, TC-20, TC-24, TC-30 |
+| CR-3 libellés | B-26, B-27 | TC-27 |
+| CR-4 erreurs et statuts | B-05, B-09, B-10, B-11, B-12, B-13, B-14, B-21, B-32 | TC-12, TC-14, TC-16, TC-17, TC-30, TC-32, TC-33 |
+| CR-5 dates serveur | B-04, B-05, B-06 | TC-04, TC-12, TC-19 |
+| CR-6 charte | B-22 → B-27 | TC-27 |
+
+### 7.3 Ce qui fonctionne
+
+Quatre comportements résistent aux tests et ne demandent aucune correction :
+
+1. **la lecture** — `GET /api/tasks` renvoie exactement les documents présents, quel que soit l'ordre (TC-18), avec un p95 de 41 ms sur 100 tâches ;
+2. **la suppression nominale** — `DELETE` sur un identifiant existant renvoie `204` et retire réellement le document (TC-15) ;
+3. **le refus d'un identifiant mal formé** — `PUT`/`DELETE /abc` répondent `400` en JSON, sans erreur serveur (TC-14b, TC-21) ;
+4. **le stockage d'un titre HTML** — le contenu est conservé comme texte et rendu échappé par Vue : pas de XSS stockée (TC-31).
+
+### 7.4 Analyse par exigence
+
+| Exigence | Verdict | Justification mesurée |
+|---|---|---|
+| CR-1 — CRUD complet | **Non satisfaite** | aucune création avec les données du contrat (TC-09 : 500) ; la liste ne se charge pas sans clic (TC-22) |
+| CR-2 — validation | **Non satisfaite** | 4 cas d'entrées invalides acceptées (TC-10, TC-11, TC-13, TC-20), validation inopérante (TC-01) |
+| CR-3 — interface en français | **Non satisfaite** | libellés anglais mesurés, priorité affichée `[2]` (TC-27) |
+| CR-4 — erreurs et statuts | **Non satisfaite** | `200` sur JSON cassé, `404` HTML, `200 null` et `204` sur identifiant inconnu (TC-16, TC-17, TC-14, TC-33) |
+| CR-5 — dates serveur | **Non satisfaite** | `createdAt` accepté du client puis écrasé au `PUT`, `updatedAt` jamais actualisé (TC-19, TC-12) |
+| CR-6 — charte | **Non satisfaite** | police 12 px à empattements, boutons `#2ecc71`, erreurs sans fond (TC-27, P-13) |
+
+Le produit **n'est pas livrable** : aucune exigence du cahier des charges n'est satisfaite dans son ensemble. Trois d'entre elles (CR-1, CR-2, CR-5) le sont pourtant presque : il manque une validation, un schéma cohérent et un service qui respecte les dates — c'est l'objet du §8.
+
+### 7.5 Limites des résultats
+
+- **Base en mémoire** : les mesures de performance valident le coût applicatif, pas les entrées-sorties disque d'un MongoDB réel ; un test sur volume réel resterait à faire.
+- **Navigateur unique** : les cas E2E ont été exécutés sur Chrome du poste, en 1100 × 800 ; aucun test multi-navigateur ni mobile.
+- **Quatre anomalies non exécutées** (B-11, B-32, B-33, B-34) restent « à confirmer » : elles ne sont pas contestées, seulement non prouvées.
+- **Pas de non-régression possible** : tant que les corrections du §8 ne sont pas appliquées, la suite est rouge par construction ; elle ne peut donc pas encore servir de garde-fou.
+- **Pas d'intégration continue** : les commandes sont manuelles, la reproductibilité repose sur le poste de test.
+
+---
+
+## 8. Corrections et vérification
+
+### 8.1 Principe
+
+Les corrections sont **proposées, non appliquées** : l'application livrée doit rester dans l'état défectueux décrit au §3 pour l'évaluation. Chaque correction est néanmoins écrite au niveau du fichier et de la ligne, et la suite du §6 constitue son **dispositif de vérification** : une correction est acceptée quand ses cas passent au vert sans en faire échouer d'autres.
+
+### 8.2 Corrections proposées
+
+**Lot 1 — données et contrat (débloque CR-1, CR-2, CR-5)**
+
+| # | Fichier | Correction | Cas vérifiés |
+|---|---|---|---|
+| C-01 | `utils/validation.js` | retourner `{ok:false, errors:[{field,message}]}` : `title` texte non vide après `trim`, `priority` ∈ `low/medium/high`, refus des types non textuels | TC-01, TC-02, TC-06, TC-08 |
+| C-02 | `models/task.js` | `title: {type:String, required:true, trim:true}`, `priority: {type:String, enum:['low','medium','high'], default:'medium'}`, `createdAt: {immutable:true}` | TC-03, TC-04, TC-09, TC-19 |
+| C-03 | `models/task.js` | hook `pre('save')` et `pre('findOneAndUpdate')` posant `updatedAt = new Date()` | TC-05, TC-12 |
+| C-04 | `services/taskService.js` | retirer `data.createdAt = new Date()` ; laisser `createdAt` immuable | TC-12 |
+| C-05 | `routes/tasks.js` | tester le résultat de la validation et répondre `400` avec les champs fautifs ; `PUT`/`DELETE` sur identifiant inconnu → `404` | TC-09 → TC-11, TC-13, TC-14, TC-20, TC-33 |
+
+**Lot 2 — contrat d'erreur (débloque CR-4)**
+
+| # | Fichier | Correction | Cas vérifiés |
+|---|---|---|---|
+| C-06 | `server.js` | middleware d'erreurs : `res.status(err.status \|\| 500)` au lieu de `200`, `message` générique côté client, détail en journal | TC-16, TC-30, TC-32 |
+| C-07 | `server.js` | `express.json({limit:'100kb'})` conservé + handler `entity.too.large → 413` | TC-32 |
+| C-08 | `server.js` | `app.use((req,res) => res.status(404).json({error:'route inconnue'}))` après le routeur | TC-17 |
+| C-09 | `routes/tasks.js` | supprimer les `try/catch` locaux qui masquent la cause et laisser remonter au middleware (`next(e)`) | TC-09, TC-12, TC-16 |
+
+**Lot 3 — interface (débloque CR-1, CR-3, CR-6)**
+
+| # | Fichier | Correction | Cas vérifiés |
+|---|---|---|---|
+| C-10 | `App.vue` | `onMounted(loadTasks)` ; vérifier `res.ok` avant d'affecter `tasks.value` | TC-22, B-32 |
+| C-11 | `App.vue` | création non optimiste : attendre le `201`, puis insérer la tâche renvoyée ; en cas d'échec, afficher l'erreur et conserver la saisie | TC-23, TC-24 |
+| C-12 | `App.vue` | `PUT /:id` et `DELETE /:id` avec `t._id` (méthode `DELETE`), rafraîchir depuis l'API après succès | TC-25, TC-26 |
+| C-13 | `App.vue` | libellés FR (« + Ajouter une tâche », « Afficher les tâches », « Modifier », « Supprimer », « Enregistrer », « Annuler », « Aucune tâche pour le moment. ») et priorité en toutes lettres | TC-27 |
+| C-14 | `App.vue` | `font-family: Arial, Roboto, sans-serif; font-size:14px`, boutons `#007BFF` (survol `#0056b3`), erreurs `#c1121f` sur `#ffeef0` | TC-27, P-13 |
+
+**Exemples de code** (les deux corrections qui expliquent la moitié des échecs) :
+
+```js
+// utils/validation.js — C-01
+export function validateTaskPayload(payload = {}) {
+  const errors = [];
+  if (typeof payload.title !== 'string' || payload.title.trim() === '')
+    errors.push({ field: 'title', message: 'titre obligatoire (texte non vide)' });
+  if (!['low', 'medium', 'high'].includes(payload.priority))
+    errors.push({ field: 'priority', message: 'priorité attendue : low, medium ou high' });
+  return errors.length ? { ok: false, errors } : { ok: true };
+}
+```
+
+```js
+// models/task.js — C-02 et C-03
+const TaskSchema = new mongoose.Schema({
+  title: { type: String, required: true, trim: true },
+  description: { type: String, default: '' },
+  priority: { type: String, enum: ['low', 'medium', 'high'], default: 'medium' },
+  createdAt: { type: Date, default: Date.now, immutable: true },
+  updatedAt: { type: Date, default: Date.now },
+}, { collection: 'tasks', timestamps: { createdAt: 'createdAt', updatedAt: 'updatedAt' } });
+```
+
+### 8.3 Protocole de vérification
+
+1. appliquer les lots dans l'ordre (1 → 2 → 3) ; après chaque lot, relancer la suite complète ;
+2. critère d'acceptation d'un lot : **aucun cas ne passe de réussi à échoué**, et les cas listés dans sa colonne « Cas vérifiés » passent au vert ;
+3. à la fin : `npm test` → **26/26** (18 intégration + 8 unitaires), `npm run test:e2e` → **6/6**, `npm run perf` → **2/2**, soit **35/35** exécutions ;
+4. vérification manuelle de la charte sur capture (police, couleurs) en complément de TC-27, pour couvrir le survol `#0056b3` non mesurable en headless ;
+5. conserver les traces avant/après : elles constituent la preuve de non-régression.
+
+Estimation : lot 1 = 1 h, lot 2 = 30 min, lot 3 = 1 h 30, vérification = 30 min.
+
+---
+
+## 9. Conclusion et bilan
+
+L'application TaskTimer **n'est pas livrable en l'état**. Sur 30 anomalies, 2 sont bloquantes : avec les données du contrat (priorité `low/medium/high`), **aucune création ni modification n'aboutit** (`500`). Autour de ces deux blocages, la validation est inopérante, les dates serveur ne sont pas respectées, les statuts d'erreur sont faux et l'interface ne reflète ni la base ni la charte.
+
+Les tests automatisés écrits au §6 confirment **25 anomalies sur 30** et laissent 4 pistes non exécutées, explicitement listées : le bilan n'est pas exhaustif, il est **traçable** — chaque verdict renvoie à un cas, une trace et un fichier.
+
+Ce qui fonctionne mérite d'être dit : la lecture de la liste est correcte et rapide (p95 41 ms sur 100 tâches), la suppression nominale est effective, les identifiants mal formés sont refusés en `400`, et aucun test n'a produit d'injection ni de XSS. Les défauts sont **concentrés** : un schéma, une fonction de validation, un service et une poignée de gestionnaires d'erreur expliquent la majorité des échecs.
+
+Trois enseignements de la démarche :
+
+1. **la preuve avant le verdict** — plusieurs hypothèses de lecture (B-29, B-30) ne sont devenues des anomalies qu'après exécution, et deux formulations ont dû être corrigées par la mesure (B-12, B-15) ;
+2. **un test qui échoue doit échouer pour la bonne raison** — TC-30 a d'abord échoué à cause de B-01 ; la priorité numérique a été nécessaire pour isoler l'injection ;
+3. **un seuil se fixe avant la mesure** — le protocole de performance n'a pas bougé après les résultats, même quand l'outil prévu a dû être remplacé.
+
+Perspectives : appliquer les trois lots du §8 puis brancher la suite dans une intégration continue (GitHub Actions, `npm test` sur chaque commit), compléter les quatre anomalies non exécutées et ajouter un test de charge sur MongoDB réel.
+
+---
+
+## 10. Annexes et fichiers remis
+
+### 10.1 Livrables
+
+| Fichier | Contenu |
+|---|---|
+| `doc/rapport.md` | ce rapport (sections 1 à 10) |
+| `TESTING.md` | concept, stratégie et plan de test condensés (étape 3) |
+| `doc/trace_api_P-02_P-09.txt` | trace brute des appels API des preuves P-02 à P-09 |
+| `doc/trace_tests_unitaires.txt` | sortie brute `node --test` — 9 tests |
+| `doc/trace_tests_integration.txt` | sortie brute `node --test` — 18 tests |
+| `doc/trace_tests_e2e.txt` | sortie brute du scénario E2E — 6 cas |
+| `doc/trace_perf.txt` | protocole et percentiles de performance |
+| `doc/interface_fixed.png` | interface attendue (P-01) |
+| `doc/P-10…P-15*.png` | captures de l'interface buguée (P-10 à P-15) |
+| `doc/e2e/TC-*.png` | captures E2E (P-16 à P-19) |
+| `TaskTimer_Bugged/backend/tests/` | suite de tests (unitaires, intégration, E2E) |
+| `TaskTimer_Bugged/backend/scripts/` | `probe-api.mjs`, `dev-memory-db.mjs`, `perf.mjs` |
+
+### 10.2 Commandes de reproduction
+
+```bash
+cd TaskTimer_Bugged/backend
+npm install                 # dépendances + outils de test
+npm run test:unit           # 9 tests, sans base
+npm run test:integration    # 18 tests, base mémoire
+node scripts/probe-api.mjs  # preuves API P-02 à P-09
+
+# pile complète (3 terminaux) : base, API, interface
+node scripts/dev-memory-db.mjs
+PORT=3000 node src/index.js
+cd ../frontend && npm run dev -- --host 127.0.0.1
+
+cd ../backend
+npm run test:e2e            # 6 cas dans Chrome
+npm run perf                # TC-28 et TC-29
+```
+
+### 10.3 Environnement de référence
+
+| Élément | Version |
+|---|---|
+| Node.js | 24.18.0 |
+| mongoose | 8.24.11 |
+| Express | 4.19.2 |
+| mongodb-memory-server | 11.4.0 |
+| supertest / playwright-core | 7.3.2 / 1.65.2 |
+| Navigateur | Chrome du poste, 1100 × 800 |
+| Système | Windows 11, Git Bash |
+
+### 10.4 Journal de travail
+
+Le détail des séances (dates, durées, tâches, difficultés) est tenu dans le journal de travail du module ; ce rapport n'en reprend que les résultats.
+
+---
+
+*Fin du rapport — version v1.0, 2 décembre 2026.*
