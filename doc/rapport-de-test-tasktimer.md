@@ -695,36 +695,13 @@ Estimation : lot 1 = 1 h, lot 2 = 30 min, lot 3 = 1 h 30, vérification = 30 min
 
 ## 9. Conclusion et bilan
 
-TaskTimer **n'est pas livrable en l'état**. Sur 30 anomalies, 2 sont bloquantes : avec les données du contrat, **aucune création ni modification n'aboutit** (`500`). Autour, la validation est inopérante, les dates serveur ne sont pas respectées, les statuts d'erreur sont faux et l'interface ne reflète ni la base ni la charte.
-
-Les tests du §6 confirment **29 anomalies sur 30** ; une seule reste à confirmer. Le bilan n'est pas exhaustif, il est **traçable** : chaque verdict renvoie à un cas, une trace et un fichier.
-
-Ce qui fonctionne : la lecture est correcte et rapide (p95 41 ms sur 100 tâches), la suppression nominale est effective, les identifiants mal formés sont refusés en `400`, aucune injection ni XSS n'a abouti. Les défauts sont **concentrés** : un schéma, une fonction de validation, un service et quelques gestionnaires d'erreur expliquent la majorité des échecs.
-
-Trois enseignements : **la preuve avant le verdict** (B-29 et B-30 ne sont devenues des anomalies qu'après exécution ; B-12 et B-15 ont dû être reformulées par la mesure) ; **un test qui échoue doit échouer pour la bonne raison** (TC-30 a d'abord échoué à cause de B-01) ; **un seuil se fixe avant la mesure** (le protocole de performance n'a pas bougé malgré le remplacement de l'outil).
-
-Perspectives : appliquer les trois lots du §8, brancher la suite dans une intégration continue, trancher B-34 par un test de liste sans `_id`, ajouter un test de charge sur MongoDB réel.
+pas encore
 
 ---
 
 ## 10. Annexes et fichiers remis
 
-### 10.1 Livrables
-
-| Fichier | Contenu |
-|---|---|
-| `doc/rapport.md` | ce rapport (sections 1 à 10) |
-| `TESTING.md` | concept, stratégie et plan condensés |
-| `doc/trace_api_P-02_P-09.txt` | trace brute des appels API P-02 à P-09 |
-| `doc/trace_tests_unitaires.txt` | sortie brute — 9 tests |
-| `doc/trace_tests_integration.txt` | sortie brute — 19 tests |
-| `doc/trace_tests_e2e.txt` | sortie brute — 8 cas E2E |
-| `doc/trace_perf.txt` | protocole et percentiles |
-| `doc/interface_fixed.png`, `doc/P-10…P-15*.png` | captures P-01 et P-10 à P-15 |
-| `doc/e2e/TC-*.png` | captures E2E (P-16 à P-21) |
-| `TaskTimer_Bugged/backend/tests/`, `scripts/` | suite de tests et scripts (`probe-api.mjs`, `dev-memory-db.mjs`, `perf.mjs`) |
-
-### 10.2 Commandes de reproduction
+### 10.1 Commandes de reproduction
 
 ```bash
 cd TaskTimer_Bugged/backend && npm install
@@ -741,14 +718,14 @@ cd ../backend && npm run test:e2e   # 8 cas dans Chrome
 npm run perf                        # TC-28 et TC-29
 ```
 
-### 10.3 Environnement de référence
+### 10.2 Environnement de référence
 
 Node.js 24.18.0, mongoose 8.24.11, Express 4.22.3, `mongodb-memory-server` 11.4.0, supertest 7.3.2, `playwright-core` 1.65.2 ; Chrome du poste 1100 × 800 sous Windows 11, Git Bash.
 
-### 10.4 Journal de travail
+### 10.3 Journal de travail
 
 Le détail des séances (dates, durées, tâches, difficultés) est tenu dans le journal de travail du module ; ce rapport n'en reprend que les résultats.
 
 ---
 
-*Fin du rapport — version v1.3, 2 décembre 2026.*
+*Fin du rapport — version v1.4, 11 décembre 2026.*
