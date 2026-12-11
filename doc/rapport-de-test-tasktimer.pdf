@@ -66,7 +66,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Length 19182
+/Length 19183
 >>
 stream
 0.200025 w
@@ -202,7 +202,7 @@ BT
 12.0749999999999993 TL
 0. g
 533.5049999999999955 646.8899999999999864 Td
-(5) Tj
+(4) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -349,7 +349,7 @@ BT
 12.0749999999999993 TL
 0. g
 533.5049999999999955 541.8899999999999864 Td
-(7) Tj
+(6) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -412,7 +412,7 @@ BT
 12.0749999999999993 TL
 0. g
 533.5049999999999955 496.8899999999999864 Td
-(8) Tj
+(7) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -426,14 +426,14 @@ BT
 10.3499999999999996 TL
 0.588 0.608 0.647 rg
 149.6500000000000057 481.8899999999999864 Td
-(...................................................................................................................................................) Tj
+(.....................................................................................................................................................) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-527.7300000000000182 481.8899999999999864 Td
-(10) Tj
+533.5049999999999955 481.8899999999999864 Td
+(9) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -517,7 +517,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 421.8899999999999864 Td
-(12) Tj
+(11) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -580,7 +580,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 376.8899999999999864 Td
-(13) Tj
+(12) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -664,7 +664,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 316.8899999999999864 Td
-(14) Tj
+(13) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -769,7 +769,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 241.8899999999999864 Td
-(17) Tj
+(16) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -811,7 +811,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 211.8899999999999864 Td
-(18) Tj
+(17) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -853,7 +853,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 181.8899999999999864 Td
-(19) Tj
+(18) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -916,7 +916,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 136.8899999999999864 Td
-(20) Tj
+(19) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -937,7 +937,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 121.8899999999999864 Td
-(20) Tj
+(19) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -979,7 +979,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 91.8899999999999864 Td
-(21) Tj
+(20) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1000,7 +1000,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 76.8899999999999864 Td
-(21) Tj
+(20) Tj
 ET
 endstream
 endobj
@@ -1014,7 +1014,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 4950
+/Length 4504
 >>
 stream
 0.200025 w
@@ -1066,7 +1066,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 730.8899999999999864 Td
-(22) Tj
+(21) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1087,7 +1087,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 715.8899999999999864 Td
-(22) Tj
+(21) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1108,7 +1108,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 700.8899999999999864 Td
-(22) Tj
+(21) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1129,7 +1129,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 685.8899999999999864 Td
-(23) Tj
+(22) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1150,7 +1150,7 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 670.8899999999999864 Td
-(23) Tj
+(22) Tj
 ET
 BT
 /F1 10.5 Tf
@@ -1171,91 +1171,70 @@ BT
 12.0749999999999993 TL
 0. g
 527.7300000000000182 655.8899999999999864 Td
-(24) Tj
+(22) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
 88. 640.8899999999999864 Td
-(10.1 Livrables) Tj
+(10.1 Commandes de reproduction) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.588 0.608 0.647 rg
-158.8899999999999864 640.8899999999999864 Td
-(...............................................................................................................................................) Tj
-ET
-BT
-/F1 10.5 Tf
-12.0749999999999993 TL
-0. g
-527.7300000000000182 640.8899999999999864 Td
-(24) Tj
-ET
-BT
-/F1 10.5 Tf
-12.0749999999999993 TL
-0. g
-88. 625.8899999999999864 Td
-(10.2 Commandes de reproduction) Tj
-ET
-BT
-/F1 9 Tf
-10.3499999999999996 TL
-0.588 0.608 0.647 rg
-251.6050000000000466 625.8899999999999864 Td
+251.6050000000000466 640.8899999999999864 Td
 (...........................................................................................................) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-527.7300000000000182 625.8899999999999864 Td
-(24) Tj
+527.7300000000000182 640.8899999999999864 Td
+(22) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-88. 610.8899999999999864 Td
-(10.3 Environnement de référence) Tj
+88. 625.8899999999999864 Td
+(10.2 Environnement de référence) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.588 0.608 0.647 rg
-248.6650000000000205 610.8899999999999864 Td
+248.6650000000000205 625.8899999999999864 Td
 (............................................................................................................) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-527.7300000000000182 610.8899999999999864 Td
-(24) Tj
+527.7300000000000182 625.8899999999999864 Td
+(23) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-88. 595.8899999999999864 Td
-(10.4 Journal de travail) Tj
+88. 610.8899999999999864 Td
+(10.3 Journal de travail) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.588 0.608 0.647 rg
-196.585000000000008 595.8899999999999864 Td
+196.585000000000008 610.8899999999999864 Td
 (.................................................................................................................................) Tj
 ET
 BT
 /F1 10.5 Tf
 12.0749999999999993 TL
 0. g
-527.7300000000000182 595.8899999999999864 Td
-(25) Tj
+527.7300000000000182 610.8899999999999864 Td
+(23) Tj
 ET
 endstream
 endobj
@@ -1269,7 +1248,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Length 4736
+/Length 4639
 >>
 stream
 0.200025 w
@@ -1379,121 +1358,121 @@ BT
 56. 498.089999999999975 Td
 (10. Annexes et fichiers remis) Tj
 ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 472.589999999999975 Td
-(Pagination fixée à l'export PDF.) Tj
-ET
 0.75 G
-56. 453.6399999999999864 m
-539.2799999999999727 453.6399999999999864 l
+56. 479.589999999999975 m
+539.2799999999999727 479.589999999999975 l
 S
 BT
 /F2 14 Tf
 16.0999999999999979 TL
 0. g
-56. 412.6399999999999864 Td
+56. 438.589999999999975 Td
 (1. Introduction et contexte) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 378.839999999999975 Td
+56. 404.7899999999999636 Td
 (1.1 L'application) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 353.214999999999975 Td
+56. 379.1649999999999636 Td
 (TaskTimer est une application web de gestion de tâches : titre, priorité \(faible, moyenne, élevée\),) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 337.2649999999999864 Td
+56. 363.214999999999975 Td
 (description facultative. Trois éléments : un backend Node/Express + MongoDB \(quatre routes) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 321.3149999999999409 Td
+56. 347.2649999999999864 Td
 (/api/tasks\), un frontend Vue 3 + Vite \(proxy /api\) et une base tasktimer.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 287.8650000000000091 Td
+56. 313.8149999999999409 Td
 (1.2 Le mandat) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 262.2400000000000091 Td
+56. 288.1899999999999409 Td
 (Rôle d'ingénieur QA sur une application livrée avec des défauts volontaires, non documentés.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 246.2899999999999636 Td
-(Objectif : les trouver, les prouver, les corriger, puis montrer que la correction tient. Quatre travaux :) Tj
+56. 272.2399999999998954 Td
+(Quatre travaux : analyser, concevoir les tests, implémenter et exécuter cinq types de tests, corriger) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 230.3399999999999181 Td
-(analyser, concevoir les tests, implémenter et exécuter cinq types de tests, corriger et documenter) Tj
+56. 256.2899999999998499 Td
+(et documenter avec preuve avant/après.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 214.3899999999998727 Td
-(avec preuve avant/après.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 188.4399999999998272 Td
+56. 230.3399999999998045 Td
 (Règle appliquée : comprendre avant de tester, tester avant de corriger. Une anomalie sans) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 172.4899999999997817 Td
+56. 214.389999999999759 Td
 (reproduction ni preuve n'est pas retenue.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 139.0399999999997362 Td
+56. 180.9399999999997135 Td
 (1.3 Objectifs du rapport) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 113.4149999999997362 Td
+56. 155.3149999999997135 Td
 (Permettre à un lecteur extérieur de refaire le travail : retrouver chaque anomalie, rejouer chaque) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 97.4649999999996908 Td
+56. 139.364999999999668 Td
 (test, vérifier chaque correction. Le rapport garde donc les traces, les limites et les écarts assumés.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 105.9149999999996226 Td
+(1.4 Périmètre général) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 81.2899999999996226 Td
+(Inclus   ·   Exclu) Tj
 ET
 BT
 /F1 8 Tf
@@ -1526,7 +1505,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(4 / 25) Tj
+(4 / 23) Tj
 ET
 endstream
 endobj
@@ -1540,259 +1519,238 @@ endobj
 endobj
 12 0 obj
 <<
-/Length 5243
+/Length 4881
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 767.3899999999999864 Td
-(1.4 Périmètre général) Tj
-ET
-BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 742.7649999999999864 Td
-(Inclus   ·   Exclu) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 723.2649999999999864 Td
+56. 775.8899999999999864 Td
 (Les quatre routes CRUD /api/tasks   ·   Authentification \(non demandée\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 703.7649999999999864 Td
+56. 756.3899999999999864 Td
 (Validation des données, API et interface   ·   GET /api/tasks/:id \(hors cahier des charges\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 684.2649999999999864 Td
+56. 736.8899999999999864 Td
 (Dates createdAt / updatedAt   ·   Champ dueDate) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 664.7649999999999864 Td
+56. 717.3899999999999864 Td
 (Messages d'erreur et leur affichage   ·   Déploiement en production) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 645.2649999999999864 Td
+56. 697.8899999999999864 Td
 (Charte graphique \(couleurs, police, libellés\)   ·   Mobile et accessibilité avancée) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 619.7649999999999864 Td
+56. 672.3899999999999864 Td
 (Exigences de référence : CR-1 CRUD fiable, CR-2 validation, CR-3 libellés français, CR-4 erreurs) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 603.8150000000000546 Td
+56. 656.4400000000000546 Td
 (visibles, CR-5 dates serveur, CR-6 charte UI. Le projet court sur 32 périodes en 7 séquences ; la) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 587.8650000000000091 Td
+56. 640.4900000000000091 Td
 (grille porte sur 43 critères \(86 points\).) Tj
 ET
 0.75 G
-56. 568.9149999999999636 m
-539.2799999999999727 568.9149999999999636 l
+56. 621.5399999999999636 m
+539.2799999999999727 621.5399999999999636 l
 S
 BT
 /F2 14 Tf
 16.0999999999999979 TL
 0. g
-56. 527.9149999999999636 Td
+56. 580.5399999999999636 Td
 (2. Mise en place de l'environnement) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 494.1150000000000091 Td
+56. 546.7400000000000091 Td
 (2.1 Matériel, système, versions et outils) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 469.4900000000000091 Td
+56. 522.1150000000000091 Td
 (Élément   ·   Valeur) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 449.9900000000000091 Td
+56. 502.6150000000000091 Td
 (Poste   ·   Windows 11 Éducation 10.0.26200, Core i5-13500, 31,7 Go) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 430.4900000000000091 Td
+56. 483.1150000000000091 Td
 (Node.js / npm   ·   24.18.0 \(une seule version pour toutes les mesures\) / 11.16.0) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 410.9900000000000091 Td
+56. 463.6150000000000091 Td
 (Express / Mongoose   ·   4.22.3 / 8.24.11) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 391.4900000000000091 Td
+56. 444.1150000000000091 Td
 (Vue / Vite   ·   3.5.46 / 5.4.21) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 371.9900000000000091 Td
-(mongodb-memory-server   ·   11.4.0 \(base en mémoire, ajouté en devDependencies\)) Tj
+56. 424.6150000000000091 Td
+(MongoDB   ·   non installé — remplacé par mongodb-memory-server 11.4.0 \(§2.5\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 352.4900000000000091 Td
-(MongoDB   ·   non installé — remplacé par la base en mémoire \(§2.2, §2.5\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 332.9900000000000091 Td
+56. 405.1150000000000091 Td
 (Docker   ·   CLI présente, démon arrêté) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 313.4900000000000091 Td
+56. 385.6150000000000091 Td
 (Navigateur   ·   Chromium \(P-10 à P-15\), Chrome du poste \(E2E\)) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 287.9900000000000091 Td
+56. 360.1150000000000091 Td
 (Toutes les commandes passent par Git Bash.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 254.5399999999999636 Td
+56. 326.6650000000000773 Td
 (2.2 Installation et lancement \(base, backend, frontend\)) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 228.9149999999999636 Td
+56. 301.0400000000000773 Td
 ( O r d r e   i m p o s é   :   b a s e  !’   A P I  !’   i n t e r f a c e .   L e   b a c k e n d   s e   c o n n e c t e   a v a n t   d ' é c o u t e r   \( a w a i t) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 212.9649999999999181 Td
+56. 285.0900000000000318 Td
 (connectMongo\(\) dans src/index.js\) : sans base, il s'arrête.) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 183.0149999999998727 Td
+56. 255.1399999999999864 Td
 (# 1. base \(terminal 1\) — MongoDB absent, base en mémoire sur 27017) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 170.8649999999998954 Td
+56. 242.9900000000000091 Td
 (cd TaskTimer_Bugged/backend && node scripts/dev-memory-db.mjs) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 158.7149999999999181 Td
-( #  !’   [ M o n g o D B   m é m o i r e ]   p r ê t   s u r   m o n g o d b : / / 1 2 7 . 0 . 0 . 1 : 2 7 0 1 7 / t a s k t i m e r) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 146.5649999999999409 Td
+56. 230.8400000000000318 Td
 (# 2. API \(terminal 2\)) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 134.4149999999999636 Td
-(cd TaskTimer_Bugged/backend) Tj
+56. 218.6900000000000546 Td
+(cd TaskTimer_Bugged/backend && cp .env.example .env && npm install) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 122.2649999999999864 Td
-(cp .env.example .env && npm install) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 110.1150000000000091 Td
+56. 206.5400000000000773 Td
 (PORT=3000 node src/index.js) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 97.9650000000000318 Td
-( #  !’   [ M o n g o D B ]   c o n n e c t e d   /   [ T a s k T i m e r   B U G ]   A P I   h t t p : / / l o c a l h o s t : 3 0 0 0) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 85.8150000000000546 Td
+56. 194.3900000000001 Td
 (# 3. interface \(terminal 3\)) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 73.6650000000000773 Td
+56. 182.2400000000001228 Td
 (cd TaskTimer_Bugged/frontend && npm install) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 170.0900000000001455 Td
+(npm run dev -- --host 127.0.0.1 --port 5173 --strictPort) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 144.9400000000001683 Td
+(Ports : 27017 \(base\), 3000 \(API\), 5173 \(interface\). Les journaux attendus sont dans) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 128.9900000000001228 Td
+(doc/traceapiP-02_P-09.txt. À l'arrêt, la base et son contenu disparaissent.) Tj
 ET
 BT
 /F1 8 Tf
@@ -1825,7 +1783,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(5 / 25) Tj
+(5 / 23) Tj
 ET
 endstream
 endobj
@@ -1839,248 +1797,224 @@ endobj
 endobj
 14 0 obj
 <<
-/Length 5230
+/Length 4827
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 776.8899999999999864 Td
-(npm run dev -- --host 127.0.0.1 --port 5173 --strictPort) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 764.7400000000000091 Td
-( #  !’   V I T E   v 5 . 4 . 2 1   r e a d y   /   h t t p : / / 1 2 7 . 0 . 0 . 1 : 5 1 7 3 /) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 739.5899999999999181 Td
-(Ports : 27017 \(base\), 3000 \(API\), 5173 \(interface\). Le script de base écoute exactement l'URI de) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 723.6399999999999864 Td
-(.env ; à l'arrêt, la base et son contenu disparaissent.) Tj
-ET
-BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 690.1899999999999409 Td
+56. 767.3899999999999864 Td
 (2.3 Variables d'environnement et base de test) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 664.5649999999999409 Td
+56. 741.7649999999999864 Td
 (Deux variables seulement, décrites dans backend/.env.example — aucun secret versionné :) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 639.6150000000000091 Td
-(Variable   ·   Valeur   ·   Rôle) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 620.1150000000000091 Td
-(MONGODB_URI   ·   mongodb://127.0.0.1:27017/tasktimer   ·   base de l'application) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 600.6150000000000091 Td
-(PORT   ·   3000   ·   port de l'API) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 575.1150000000000091 Td
+56. 725.8149999999999409 Td
+(MONGODB_URI=mongodb://127.0.0.1:27017/tasktimer et PORT=3000.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 699.8650000000000091 Td
 (Isolation : les tests n'utilisent jamais .env. Ils imposent leur propre URI \(…/tasktimer_test\) avant) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 559.1649999999999636 Td
+56. 683.9149999999999636 Td
 (d'utiliser l'application, puis suppriment la base. La sonde probe-api.mjs fait de même sur un port) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 543.2149999999999181 Td
+56. 667.9650000000000318 Td
 (aléatoire : aucune trace ne subsiste.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 517.2649999999999864 Td
+56. 642.0149999999999864 Td
 (Priorité des variables : dotenv n'écrase pas une variable déjà exportée. D'où PORT=3000 écrit) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 501.3149999999999977 Td
+56. 626.0650000000000546 Td
 (explicitement dans les commandes.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 467.8650000000000091 Td
+56. 592.6150000000000091 Td
 (2.4 Vérification du démarrage de l'API et de l'interface) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 443.2400000000000091 Td
+56. 567.9900000000000091 Td
 (Vérification   ·   Résultat   ·   Preuve) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 423.7400000000000091 Td
-(mongod sur le poste   ·   non — rien n'écoute sur 27017   ·   §2.5) Tj
+56. 548.4900000000000091 Td
+(mongod sur le poste / démon Docker   ·   non / arrêté   ·   §2.5) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 404.2400000000000091 Td
-(Démon Docker   ·   arrêté   ·   §2.5) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 384.7400000000000091 Td
+56. 528.9900000000000091 Td
 (Base en mémoire   ·   OK   ·   §2.2) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 365.2400000000000091 Td
+56. 509.4900000000000091 Td
 ( B a c k e n d       ·       O K   —   G E T   / a p i / t a s k s  !’   2 0 0   [ ]       ·       § 2 . 2) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 345.7400000000000091 Td
+56. 489.9900000000000091 Td
 ( F r o n t e n d       ·       O K   —   G E T   /  !’   2 0 0       ·       P - 1 0) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 326.2400000000000091 Td
+56. 470.4900000000000091 Td
 (Fonctionnement conjoint   ·   OK — une tâche créée par l'API apparaît après clic sur « Create task »   ·   P-14,) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 311.7400000000000091 Td
+56. 455.9900000000000091 Td
 (P-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 292.2400000000000091 Td
+56. 436.4900000000000091 Td
 (Base après création   ·   1 document, relu par Task.find\({}\)   ·   P-15) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 266.7400000000000091 Td
+56. 410.9900000000000091 Td
 ( L a   d é m o n s t r a t i o n   b a s e  !’   A P I  !’   i n t e r f a c e   e s t   f a i t e .   E l l e   r é v è l e   a u s s i   u n   d é f a u t   :   l ' i n t e r f a c e   n ' e n v o i e) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 250.7899999999999636 Td
+56. 395.0400000000000205 Td
 (aucun GET au chargement, la liste reste vide malgré une tâche en base \(B-35\).) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 217.3399999999999181 Td
+56. 361.5900000000000318 Td
 (2.5 Difficultés et solutions) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 192.7149999999999181 Td
+56. 336.9650000000000318 Td
 (Difficulté   ·   Symptôme   ·   Cause   ·   Solution) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 173.2149999999999181 Td
+56. 317.4650000000000318 Td
 (MongoDB absent   ·   ECONNREFUSED 127.0.0.1:27017   ·   mongod introuvable   ·   base en mémoire sur) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 158.7149999999999181 Td
+56. 302.9650000000000318 Td
 (27017) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 139.2149999999999181 Td
+56. 283.4650000000000318 Td
 (Docker arrêté   ·   open //./pipe/docker_engine introuvable   ·   Docker Desktop non démarré   ·   solution) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 124.7149999999999181 Td
+56. 268.9650000000000318 Td
 (écartée, base mémoire préférée) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 105.2149999999999181 Td
-(Démarrage en cascade   ·   l'API s'arrête avant d'écouter   ·   await connectMongo\(\) avant listen\(\)   ·   ordre) Tj
+56. 249.4650000000000318 Td
+(PORT prioritaire sur .env   ·   API http://localhost:0   ·   variable PORT déjà exportée   ·   PORT=3000 explicite) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 90.7149999999999181 Td
-( b a s e  !’   A P I  !’   i n t e r f a c e) Tj
+56. 229.9650000000000318 Td
+(Port 5173 occupé   ·   Vite refuse le port   ·   autre projet sur 5173   ·   port 5174 pour P-10 à P-13) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 204.4650000000000318 Td
+(Ces incidents font partie du travail \(critère ENV5\) : chacun a une cause et une solution) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 188.5149999999999864 Td
+(reproductible.) Tj
+ET
+0.75 G
+56. 169.5649999999999409 m
+539.2799999999999727 169.5649999999999409 l
+S
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0. g
+56. 128.5649999999999409 Td
+(3. Analyse initiale de l'application) Tj
 ET
 BT
 /F1 8 Tf
@@ -2113,7 +2047,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(6 / 25) Tj
+(6 / 23) Tj
 ET
 endstream
 endobj
@@ -2127,245 +2061,255 @@ endobj
 endobj
 16 0 obj
 <<
-/Length 5373
+/Length 6090
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 775.8899999999999864 Td
-(PORT prioritaire sur .env   ·   API http://localhost:0   ·   variable PORT déjà exportée   ·   PORT=3000 explicite) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(Port 5173 occupé   ·   Vite refuse le port   ·   autre projet sur 5173   ·   port 5174 pour P-10 à P-13, 5173) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 741.8899999999999864 Td
-(rétabli) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 722.3899999999999864 Td
-(node_modules frontend absent   ·   'vite' n'est pas reconnu   ·   dépendances non installées   ·   npm install) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 696.8899999999999864 Td
-(Ces incidents font partie du travail \(critère ENV5\) : chacun a une cause et une solution) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 680.9400000000000546 Td
-(reproductible.) Tj
-ET
-0.75 G
-56. 661.9900000000000091 m
-539.2799999999999727 661.9900000000000091 l
-S
-BT
-/F2 14 Tf
-16.0999999999999979 TL
-0. g
-56. 620.9900000000000091 Td
-(3. Analyse initiale de l'application) Tj
-ET
-BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 587.1900000000000546 Td
+56. 767.3899999999999864 Td
 (3.1 Description des composants et exploration de l'UI et de l'API) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 561.5650000000000546 Td
+56. 741.7649999999999864 Td
 (L'application a deux faces : un backend Express + Mongoose \(port 3000, quatre routes\) et un) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 545.6150000000000091 Td
+56. 725.8149999999999409 Td
 (frontend Vue 3 + Vite \(port 5173, formulaire et liste\), avec MongoDB comme base.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 519.6649999999999636 Td
+56. 699.8650000000000091 Td
 (L'exploration couvre les deux : l'interface, comparée à l'interface de référence \(P-01\) et capturée en) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 503.7150000000000318 Td
+56. 683.9149999999999636 Td
 (marche \(P-10 à P-15\) ; l'API, ses quatre routes appelées avec données valides, invalides,) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 487.7650000000000432 Td
+56. 667.9650000000000318 Td
 (identifiant inconnu ou mal formé et JSON cassé. Chaque appel est comparé au code HTTP, au) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 471.8150000000000546 Td
-(corps et à l'état réel de la base. Tout est rejouable par node scripts/probe-api.mjs ; la trace est dans) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 455.8650000000000659 Td
-(doc/traceapiP-02_P-09.txt.) Tj
+56. 652.0149999999999864 Td
+(corps et à l'état réel de la base. Tout est rejouable par node scripts/probe-api.mjs.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 422.4150000000000773 Td
+56. 618.5650000000000546 Td
 (3.2 Hypothèses issues de la lecture de code) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 396.7900000000000773 Td
+56. 592.9400000000000546 Td
 (Une hypothèse est une piste de lecture, pas une anomalie : elle n'entre dans le registre B-xx qu'une) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 380.8400000000000887 Td
+56. 576.9900000000000091 Td
 (fois reproduite et prouvée.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 355.8900000000001 Td
+56. 552.0399999999999636 Td
 (ID   ·   Hypothèse   ·   Fichier) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 336.3900000000001 Td
+56. 532.5399999999999636 Td
 (A-01   ·   validateTaskPayload\(\) retourne true en dur : aucune validation   ·   utils/validation.js:2) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 316.8900000000001 Td
+56. 513.0399999999999636 Td
 (A-02   ·   Le résultat de la validation n'est jamais testé dans la route   ·   routes/tasks.js:8) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 297.3900000000001 Td
+56. 493.5400000000000205 Td
 (A-03   ·   title n'est pas obligatoire \(required: false\)   ·   models/task.js:3) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 277.8900000000001 Td
+56. 474.0400000000000205 Td
 (A-04   ·   priority est un Number alors que le contrat impose low/medium/high   ·   models/task.js:5) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 258.3900000000001 Td
+56. 454.5400000000000205 Td
 (A-05   ·   Le handler d'erreurs répond 200 au lieu de 500   ·   server.js:14) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 238.8900000000001 Td
+56. 435.0400000000000205 Td
 (A-06   ·   DELETE renvoie 204 même quand l'opération échoue   ·   routes/tasks.js:10) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 219.3900000000001 Td
+56. 415.5400000000000205 Td
 (A-07   ·   createdAt est réécrit à chaque PUT   ·   services/taskService.js:5) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 199.8900000000001 Td
+56. 396.0400000000000205 Td
 (A-08   ·   Aucun hook ne met à jour updatedAt   ·   models/task.js:7) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 180.3900000000001 Td
+56. 376.5400000000000205 Td
 (A-09   ·   Création optimiste : la liste change avant la réponse   ·   App.vue:67) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 160.8900000000001 Td
+56. 357.0400000000000205 Td
 (A-10   ·   L'édition utilise l'index au lieu de _id   ·   App.vue:70) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 141.3900000000001 Td
+56. 337.5400000000000205 Td
 (A-11   ·   La suppression envoie GET au lieu de DELETE   ·   App.vue:71) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 121.8900000000001 Td
+56. 318.0400000000000773 Td
 (A-12   ·   Priorité affichée en valeur brute, pas en français   ·   App.vue:44) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 102.3900000000001 Td
+56. 298.5400000000000773 Td
 (A-13   ·   loadTasks\(\) n'est jamais appelé au montage   ·   App.vue:61) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 76.8900000000001 Td
+56. 273.0400000000000773 Td
 (Vocabulaire : hypothèse \(A-xx\) = lecture non confrontée à l'exécution ; anomalie reproduite \(B-xx\) =) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 257.0900000000000318 Td
+(écart constaté avec preuve ; à confirmer = écart certain à la lecture, non observé ; piste hors) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 241.1399999999999864 Td
+(contrat = observation sans exigence identifiable ; gravité = bloquante / élevée / moyenne / faible ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 225.1899999999999409 Td
+(priorité = urgence de correction, distincte de la gravité.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 191.7399999999998954 Td
+(3.3 Anomalies reproduites) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 166.1149999999998954 Td
+(Reproduite = observé à l'exécution ; À confirmer = certain à la lecture. P-xx renvoie au §3.4.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 141.1649999999998499 Td
+( I D       ·       C o m p o s a n t       ·       E x i g e n c e       ·       A t t e n d u  !’   O b s e r v é       ·       G r a v i t é       ·       P r i o r i t é       ·       S t a t u t   /   p r e u v e) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 121.6649999999998499 Td
+( B - 0 1       ·       P O S T       ·       C R - 1 ,   C R - 2       ·       2 0 1  !’   5 0 0   c r e a t e   f a i l e d   d è s   q u e   p r i o r i t y   v a u t   l o w / m e d i u m / h i g h   :   a u c u n e) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 107.1649999999998499 Td
+(création possible avec les données du contrat   ·   Bloquante   ·   Haute   ·   Reproduite — P-02) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 87.6649999999998499 Td
+( B - 0 7       ·       P U T       ·       C R - 1       ·       2 0 0  !’   5 0 0   u p d a t e   f a i l e d ,   m ê m e   c a u s e       ·       B l o q u a n t e       ·       H a u t e       ·       R e p r o d u i t e   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 73.1649999999998499 Td
+(P-04) Tj
 ET
 BT
 /F1 8 Tf
@@ -2398,7 +2342,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(7 / 25) Tj
+(7 / 23) Tj
 ET
 endstream
 endobj
@@ -2412,283 +2356,297 @@ endobj
 endobj
 18 0 obj
 <<
-/Length 7211
+/Length 7036
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 774.8899999999999864 Td
-(écart constaté avec preuve ; à confirmer = écart certain à la lecture, non observé ; piste hors) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 758.9399999999999409 Td
-(contrat = observation sans exigence identifiable ; gravité = bloquante / élevée / moyenne / faible) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 742.9900000000000091 Td
-(\(échelle du cahier des charges\) ; priorité = urgence de correction, distincte de la gravité.) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 709.5399999999999636 Td
-(3.3 Anomalies reproduites) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 683.9149999999999636 Td
-(Reproduite = observé à l'exécution ; À confirmer = certain à la lecture. P-xx renvoie au §3.4.) Tj
-ET
-BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 658.9649999999999181 Td
-( I D       ·       C o m p o s a n t       ·       E x i g e n c e       ·       A t t e n d u  !’   O b s e r v é       ·       G r a v i t é       ·       P r i o r i t é       ·       S t a t u t   /   p r e u v e) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 639.4649999999999181 Td
-( B - 0 1       ·       P O S T       ·       C R - 1 ,   C R - 2       ·       2 0 1  !’   5 0 0   c r e a t e   f a i l e d   d è s   q u e   p r i o r i t y   v a u t   l o w / m e d i u m / h i g h   :   a u c u n e) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 624.9649999999999181 Td
-(création possible avec les données du contrat   ·   Bloquante   ·   Haute   ·   Reproduite — P-02) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 605.4649999999999181 Td
-( B - 0 7       ·       P U T       ·       C R - 1       ·       2 0 0  !’   5 0 0   u p d a t e   f a i l e d ,   m ê m e   c a u s e       ·       B l o q u a n t e       ·       H a u t e       ·       R e p r o d u i t e   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 590.9649999999999181 Td
-(P-04) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 571.4649999999999181 Td
+56. 775.8899999999999864 Td
 ( B - 0 2       ·       P O S T       ·       C R - 2       ·       4 0 0  !’   2 0 1   a v e c   u n e   t â c h e   s a n s   t i t r e   \( m ê m e   s a n s   c o r p s \)       ·       É l e v é e       ·       H a u t e       ·) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 556.9649999999999181 Td
+56. 761.3899999999999864 Td
 (  Reproduite — P-03) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 537.4649999999999181 Td
+56. 741.8899999999999864 Td
 ( B - 0 3       ·       P O S T       ·       C R - 2       ·       p r i o r i t é   9 9 9  !’   4 0 0 ,   o b s e r v é   2 0 1       ·       É l e v é e       ·       H a u t e       ·       R e p r o d u i t e   —   P - 0 6) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 517.9649999999999181 Td
+56. 722.3899999999999864 Td
 (B-04   ·   POST   ·   CR-5   ·   createdAt client ignoré, observé stocké \(2000-01-01\)   ·   Élevée   ·   Moyenne   ·) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 503.464999999999975 Td
+56. 707.8899999999999864 Td
 (  Reproduite — P-07) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 483.964999999999975 Td
+56. 688.3899999999999864 Td
 (B-05   ·   PUT   ·   CR-5   ·   createdAt stable, observé écrasé   ·   Élevée   ·   Haute   ·   Reproduite — P-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 464.464999999999975 Td
+56. 668.8899999999999864 Td
 (B-06   ·   PUT   ·   CR-5   ·   updatedAt actualisé, observé inchangé   ·   Élevée   ·   Haute   ·   Reproduite —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 449.964999999999975 Td
+56. 654.3899999999999864 Td
 (P-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 430.464999999999975 Td
+56. 634.8899999999999864 Td
 ( B - 0 8       ·       P U T       ·       C R - 2       ·       t i t r e   v i d e  !’   4 0 0 ,   o b s e r v é   2 0 0       ·       É l e v é e       ·       M o y e n n e       ·       R e p r o d u i t e   —   P - 0 4) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 410.964999999999975 Td
+56. 615.3899999999999864 Td
 ( B - 0 9       ·       P U T       ·       C R - 4       ·       i d   i n c o n n u  !’   4 0 4 ,   o b s e r v é   2 0 0   n u l l       ·       É l e v é e       ·       M o y e n n e       ·       R e p r o d u i t e   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 396.464999999999975 Td
+56. 600.8899999999999864 Td
 (P-09) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 376.964999999999975 Td
+56. 581.3899999999999864 Td
 ( B - 1 0       ·       D E L E T E       ·       C R - 4       ·       i d   i n c o n n u  !’   4 0 4 ,   o b s e r v é   2 0 4       ·       É l e v é e       ·       M o y e n n e       ·       R e p r o d u i t e   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 362.464999999999975 Td
+56. 566.8899999999999864 Td
 (P-05) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 342.964999999999975 Td
+56. 547.3899999999999864 Td
 ( B - 1 1       ·       D E L E T E       ·       C R - 4       ·       e r r e u r  !’   5 0 0 ,   o b s e r v é   2 0 4   \( s u c c è s   m e n s o n g e r \)       ·       É l e v é e       ·       M o y e n n e       ·    ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 328.4650000000000318 Td
+56. 532.8899999999999864 Td
 (Reproduite — TC-34) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 308.9650000000000318 Td
+56. 513.3899999999999864 Td
 (B-12   ·   erreurs   ·   CR-4   ·   statut conservé, observé 200 pour toute erreur du middleware global   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 294.4650000000000318 Td
+56. 498.8899999999999864 Td
 (Élevée   ·   Haute   ·   Reproduite — P-08) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 274.9650000000000318 Td
+56. 479.3899999999999864 Td
 ( B - 1 3       ·       p a r s i n g       ·       C R - 4       ·       J S O N   m a l   f o r m é  !’   4 0 0 ,   o b s e r v é   2 0 0   +   e r r o r       ·       É l e v é e       ·       H a u t e       ·    ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 260.4650000000000318 Td
+56. 464.8899999999999864 Td
 (Reproduite — P-08) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 240.9650000000000318 Td
+56. 445.3899999999999864 Td
 (B-28   ·   création UI   ·   CR-1, CR-4   ·   liste changée après succès ; observé ligne fantôme avant réponse,) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 226.4650000000000318 Td
+56. 430.8899999999999864 Td
 (échec ignoré, formulaire vidé   ·   Élevée   ·   Haute   ·   Reproduite — P-11, P-12) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 206.9650000000000318 Td
+56. 411.3899999999999864 Td
 (B-29   ·   édition UI   ·   CR-1   ·   PUT /:id avec _id ; observé PUT /:index   ·   Élevée   ·   Haute   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 192.4650000000000318 Td
+56. 396.8899999999999864 Td
 (Reproduite — TC-25) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 172.9650000000000318 Td
+56. 377.3899999999999864 Td
 (B-30   ·   suppression UI   ·   CR-1   ·   DELETE /:id ; observé GET /:id   ·   Élevée   ·   Haute   ·   Reproduite) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 158.4650000000000318 Td
+56. 362.8899999999999864 Td
 (— TC-26) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 138.9650000000000318 Td
+56. 343.3899999999999864 Td
 (B-35   ·   chargement UI   ·   CR-1   ·   liste reflétant la base ; observé aucun GET, liste vide malgré 1 tâche   · ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 124.4650000000000318 Td
+56. 328.8899999999999864 Td
 ( Élevée   ·   Haute   ·   Reproduite — P-14, P-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 104.9650000000000318 Td
+56. 309.3899999999999864 Td
 (B-14   ·   routing   ·   CR-4   ·   404 JSON, observé 404 HTML   ·   Moyenne   ·   Basse   ·   Reproduite — P-08) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 85.4650000000000318 Td
+56. 289.8899999999999864 Td
 (B-15   ·   POST   ·   CR-2   ·   titre non textuel refusé ; observé 12345 accepté et converti   ·   Moyenne   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 275.3899999999999864 Td
+(Basse   ·   Reproduite — P-03) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 255.8899999999999864 Td
+(B-21   ·   erreurs   ·   CR-4   ·   message désignant le champ fautif ; observé create failed / update failed   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 241.3899999999999864 Td
+(Moyenne   ·   Moyenne   ·   Reproduite — P-02, P-04) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 221.8899999999999864 Td
+(B-22   ·   boutons   ·   CR-6   ·   « Afficher les tâches », « + Ajouter une tâche » ; observé « Create task », «) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 207.3899999999999864 Td
+(Create »   ·   Moyenne   ·   Moyenne   ·   Reproduite — P-10) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 187.8899999999999864 Td
+(B-23   ·   charte   ·   CR-6   ·   fond #007BFF, survol #0056b3 ; mesuré rgb\(46,204,113\)   ·   Moyenne   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 173.3899999999999864 Td
+(Moyenne   ·   Reproduite — P-10, P-15) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 153.8899999999999864 Td
+(B-24   ·   erreurs UI   ·   CR-4, CR-6   ·   #c1121f sur #ffeef0 ; mesuré #333 sur fond transparent   ·   Moyenne ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 139.3899999999999864 Td
+( ·   Moyenne   ·   Reproduite — P-13) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 119.8899999999999864 Td
+(B-25   ·   typographie   ·   CR-6   ·   Arial ou Roboto 14 px ; mesuré "Times New Roman", serif, 12 px   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 105.3899999999999864 Td
+(Moyenne   ·   Moyenne   ·   Reproduite — P-10, P-15) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 85.8899999999999864 Td
+(B-26   ·   libellés   ·   CR-3, CR-6   ·   libellés français ; observé Create task, Create, Edit, Delete, Save,) Tj
 ET
 BT
 /F1 8 Tf
@@ -2721,7 +2679,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(8 / 25) Tj
+(8 / 23) Tj
 ET
 endstream
 endobj
@@ -2735,7 +2693,7 @@ endobj
 endobj
 20 0 obj
 <<
-/Length 5974
+/Length 5828
 >>
 stream
 0.200025 w
@@ -2745,266 +2703,252 @@ BT
 11.5 TL
 0. g
 56. 775.8899999999999864 Td
-(Basse   ·   Reproduite — P-03) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(B-21   ·   erreurs   ·   CR-4   ·   message désignant le champ fautif ; observé create failed / update failed   ·  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 741.8899999999999864 Td
-(Moyenne   ·   Moyenne   ·   Reproduite — P-02, P-04) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 722.3899999999999864 Td
-(B-22   ·   boutons   ·   CR-6   ·   « Afficher les tâches », « + Ajouter une tâche » ; observé « Create task », «) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 707.8899999999999864 Td
-(Create »   ·   Moyenne   ·   Moyenne   ·   Reproduite — P-10) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 688.3899999999999864 Td
-(B-23   ·   charte   ·   CR-6   ·   fond #007BFF, survol #0056b3 ; mesuré rgb\(46,204,113\)   ·   Moyenne   ·  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 673.8899999999999864 Td
-(Moyenne   ·   Reproduite — P-10, P-15) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 654.3899999999999864 Td
-(B-24   ·   erreurs UI   ·   CR-4, CR-6   ·   #c1121f sur #ffeef0 ; mesuré #333 sur fond transparent   ·   Moyenne ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 639.8899999999999864 Td
-( ·   Moyenne   ·   Reproduite — P-13) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 620.3899999999999864 Td
-(B-25   ·   typographie   ·   CR-6   ·   Arial ou Roboto 14 px ; mesuré "Times New Roman", serif, 12 px   ·  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 605.8899999999999864 Td
-(Moyenne   ·   Moyenne   ·   Reproduite — P-10, P-15) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 586.3899999999999864 Td
-(B-26   ·   libellés   ·   CR-3, CR-6   ·   libellés français ; observé Create task, Create, Edit, Delete, Save,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 571.8899999999999864 Td
 (Cancel, No tasks yet.   ·   Moyenne   ·   Moyenne   ·   Reproduite — P-10) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 552.3899999999999864 Td
+56. 756.3899999999999864 Td
 (B-27   ·   affichage   ·   CR-3   ·   « Faible / Moyenne / Élevée » ; observé [2] ou [medium]   ·   Moyenne   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 537.8899999999999864 Td
+56. 741.8899999999999864 Td
 (Moyenne   ·   Reproduite — P-11, P-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 518.3899999999999864 Td
+56. 722.3899999999999864 Td
 (B-31   ·   formulaire UI   ·   CR-2   ·   titre obligatoire ; observé aucune validation, clic accepté   ·   Moyenne   · ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 503.8899999999999864 Td
+56. 707.8899999999999864 Td
 ( Haute   ·   Reproduite — P-11) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 484.3899999999999864 Td
+56. 688.3899999999999864 Td
 (B-32   ·   chargement   ·   CR-4   ·   res.ok vérifié ; observé non vérifié : une erreur devient la liste   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 469.8899999999999864 Td
+56. 673.8899999999999864 Td
 (Moyenne   ·   Moyenne   ·   Reproduite — TC-35) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 450.3899999999999864 Td
+56. 654.3899999999999864 Td
 (B-33   ·   erreurs UI   ·   CR-4   ·   message effacé après succès ; observé jamais effacé   ·   Faible   ·   Basse  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 435.8899999999999864 Td
+56. 639.8899999999999864 Td
 (·   Reproduite — TC-36) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 416.3899999999999864 Td
+56. 620.3899999999999864 Td
 (B-34   ·   liste UI   ·   CR-1   ·   clé stable id ; observé id ou index   ·   Faible   ·   Basse   ·   À confirmer —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 401.8899999999999864 Td
+56. 605.8899999999999864 Td
 (App.vue:36) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 376.3899999999999864 Td
+56. 580.3899999999999864 Td
 (Bilan : 30 anomalies — 2 bloquantes, 15 élevées, 11 moyennes, 2 faibles ; 29 reproduites, 1 à) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 360.4399999999999977 Td
+56. 564.4400000000000546 Td
 (confirmer.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 334.4900000000000091 Td
-(B-34 reste non reproduite : la clé t.id || idx n'utilise l'index qu'en l'absence d'id, or toute ligne porte) Tj
+56. 538.4900000000000091 Td
+(Deux précisions. B-34 : la clé t.id || idx n'utilise l'index qu'en l'absence d'id ; toute ligne porte un _id) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 318.5399999999999636 Td
-(un _id \(base ou création optimiste\). Le repli n'est jamais atteint : défaut réel, effet non démontrable.) Tj
+56. 522.5399999999999636 Td
+(\(base ou création optimiste\), le repli n'est jamais atteint — défaut réel, effet non démontrable. B-01) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 292.5899999999999181 Td
-(B-01 et B-07 sont bloquantes, B-02 non : une anomalie est bloquante si elle empêche un parcours.) Tj
+56. 506.5900000000000318 Td
+(et B-07 sont bloquantes, B-02 non : une anomalie est bloquante si elle empêche un parcours ; B-02) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 276.6399999999998727 Td
-(Avec priority: "medium", aucune création ni modification n'aboutit. B-02 enregistre une tâche vide :) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 260.6899999999998272 Td
-(l'atteinte est à l'intégrité des données, donc élevée.) Tj
+56. 490.6400000000000432 Td
+(enregistre une tâche vide, l'atteinte est à l'intégrité des données, donc élevée.) Tj
 ET
 BT
 /F2 11.5 Tf
 13.2249999999999996 TL
 0. g
-56. 228.2399999999997817 Td
+56. 458.1900000000000546 Td
 (Observations hors contrat \(pistes d'amélioration\)) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 203.0649999999998272 Td
+56. 433.0150000000000432 Td
 (Ces constats ne sont pas des anomalies : le cahier des charges ne fixe ni CORS, ni ordre de tri, ni) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 187.1149999999997817 Td
+56. 417.0650000000000546 Td
 (format de sérialisation, et exclut GET /api/tasks/:id.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 162.1649999999997362 Td
+56. 392.1150000000000659 Td
 (ID   ·   Observation   ·   Pourquoi hors contrat) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 142.6649999999997362 Td
+56. 372.6150000000000659 Td
 (B-16   ·   Access-Control-Allow-Origin: *   ·   aucune restriction d'origine exigée) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 123.1649999999997362 Td
+56. 353.1150000000000659 Td
 ( B - 1 7       ·       G E T   / a p i / t a s k s / : i d  !’   2 0 0   n u l l       ·       r o u t e   h o r s   p é r i m è t r e) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 103.6649999999997362 Td
+56. 333.6150000000000659 Td
 (B-18   ·   champ dueDate dans le modèle   ·   ni interdit, ni demandé) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 84.1649999999997362 Td
+56. 314.1150000000001228 Td
 (B-19   ·   champ v exposé   ·   liste des champs non fixée) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 294.6150000000001228 Td
+(B-20   ·   aucun tri garanti sur GET /api/tasks   ·   aucun ordre imposé) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 261.6150000000001228 Td
+(3.4 Preuves) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 235.9900000000001228 Td
+(P-01 — interface attendue \(référence des anomalies B-22 à B-27\) : libellés français, « + Ajouter une) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 220.0400000000000773 Td
+(tâche » sur #007BFF, « Afficher les tâches », priorité en toutes lettres, Arial/Roboto 14 px, état vide) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 204.0900000000000318 Td
+(rédigé.) Tj
+ET
+BT
+/F3 9.5 Tf
+10.9249999999999989 TL
+0.353 0.376 0.42 rg
+60.9000000000001478 173.6399999999999864 Td
+(Figure 1 – Interface attendue : bandeau bleu « TaskTimer », bouton « Afficher les tâches », formulaire « Nouvelle) Tj
+ET
+BT
+/F3 9.5 Tf
+10.9249999999999989 TL
+0.353 0.376 0.42 rg
+129.8224999999999341 159.8650000000000091 Td
+(tâche », bouton bleu « + Ajouter une tâche », « Aucune tâche pour le moment. ») Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 129.5900000000000318 Td
+(P-02 à P-09 — appels réels sur base isolée. Node 24.18.0, mongoose 8.24.11,) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 113.6399999999999864 Td
+(mongodb-memory-server 11.4.0, base tasktimertest sur port aléatoire, aucune tâche avant chaque) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 97.6899999999999409 Td
+(scénario. Commande : node scripts/probe-api.mjs ; trace : doc/traceapiP-02P-09.txt.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 72.7399999999998954 Td
+(Preuve   ·   Requête   ·   Attendu   ·   Observé   ·   Anomalies) Tj
 ET
 BT
 /F1 8 Tf
@@ -3037,7 +2981,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 519.3600000000000136 34. Td
-(9 / 25) Tj
+(9 / 23) Tj
 ET
 endstream
 endobj
@@ -3051,7 +2995,7 @@ endobj
 endobj
 22 0 obj
 <<
-/Length 5889
+/Length 6055
 >>
 stream
 0.200025 w
@@ -3061,245 +3005,245 @@ BT
 11.5 TL
 0. g
 56. 775.8899999999999864 Td
-(B-20   ·   aucun tri garanti sur GET /api/tasks   ·   aucun ordre imposé) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 742.8899999999999864 Td
-(3.4 Preuves) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 717.2649999999999864 Td
-(P-01 — interface attendue \(référence des anomalies B-22 à B-27\) : libellés français, « + Ajouter une) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 701.3150000000000546 Td
-(tâche » sur #007BFF, « Afficher les tâches », priorité en toutes lettres, Arial/Roboto 14 px, état vide) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 685.3650000000000091 Td
-(rédigé.) Tj
-ET
-BT
-/F3 9.5 Tf
-10.9249999999999989 TL
-0.353 0.376 0.42 rg
-60.9000000000001478 654.9149999999999636 Td
-(Figure 1 – Interface attendue : bandeau bleu « TaskTimer », bouton « Afficher les tâches », formulaire « Nouvelle) Tj
-ET
-BT
-/F3 9.5 Tf
-10.9249999999999989 TL
-0.353 0.376 0.42 rg
-129.8224999999999341 641.1399999999999864 Td
-(tâche », bouton bleu « + Ajouter une tâche », « Aucune tâche pour le moment. ») Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 610.8650000000000091 Td
-(P-02 à P-09 — appels réels sur base isolée. Node 24.18.0, mongoose 8.24.11,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 594.9149999999999636 Td
-(mongodb-memory-server 11.4.0, base tasktimertest sur port aléatoire, aucune tâche avant chaque) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 578.9650000000000318 Td
-(scénario. Commande : node scripts/probe-api.mjs ; trace : doc/traceapiP-02P-09.txt.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 554.0150000000001 Td
-(Preuve   ·   Requête   ·   Attendu   ·   Observé   ·   Anomalies) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 534.5150000000001 Td
 (P-02   ·   POST {"title":"Acheter du pain","priority":"medium"}   ·   201, 1 doc   ·   500 create failed, 0 doc   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 520.0150000000001 Td
+56. 761.3899999999999864 Td
 (B-01, B-21) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 500.5150000000000432 Td
+56. 741.8899999999999864 Td
 (P-02b   ·   POST {"title":"Pommes","priority":2}   ·   201   ·   201, 1 doc   ·   \(la priorité numérique passe\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 481.0150000000000432 Td
+56. 722.3899999999999864 Td
 (P-03   ·   POST sans corps   ·   400, 0 doc   ·   201, 1 doc sans title   ·   B-02, B-19) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 461.5150000000000432 Td
+56. 702.8899999999999864 Td
 (P-03b   ·   POST {"title":12345,"priority":2}   ·   400   ·   201 title:"12345"   ·   B-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 442.0150000000000432 Td
+56. 683.3899999999999864 Td
 (P-04   ·   PUT /:id {"title":"Acheter du lait","priority":"high"}   ·   200, dates cohérentes   ·   500 update failed   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 427.5150000000000432 Td
+56. 668.8899999999999864 Td
 (B-07, B-21) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 408.0150000000000432 Td
+56. 649.3899999999999864 Td
 (P-04b   ·   PUT /:id {"title":"Acheter du lait","priority":3}   ·   createdAt stable, updatedAt actualisé   ·   200 ;) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 393.5150000000000432 Td
+56. 634.8899999999999864 Td
 (createdAt écrasé, updatedAt inchangé   ·   B-05, B-06) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 374.0150000000000432 Td
+56. 615.3899999999999864 Td
 (P-04c   ·   PUT /:id {"title":"","priority":3}   ·   400   ·   200 avec title:""   ·   B-08) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 354.5150000000000432 Td
+56. 595.8899999999999864 Td
 (P-05   ·   DELETE id inconnu puis id existant   ·   404 puis 204   ·   204 puis 204   ·   B-10) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 335.0150000000000432 Td
+56. 576.3899999999999864 Td
 (P-06   ·   POST {"priority":999}   ·   400   ·   201, priority:999 en base   ·   B-03) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 315.5149999999999864 Td
+56. 556.8899999999999864 Td
 (P-07   ·   POST {"createdAt":"2000-01-01"}   ·   date serveur   ·   201, date client stockée   ·   B-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 296.0149999999999864 Td
+56. 537.3899999999999864 Td
 (P-08   ·   POST corps tronqué {"title":   ·   400 JSON   ·   200 Something went wrong   ·   B-12, B-13) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 276.5149999999999864 Td
+56. 517.8899999999999864 Td
 (P-08b   ·   GET /api/inconnue   ·   404 JSON   ·   404 HTML   ·   B-14) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 257.0149999999999864 Td
+56. 498.3899999999999864 Td
 (P-09   ·   PUT /0123…4567   ·   404   ·   200 null   ·   B-09) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 231.5149999999999864 Td
-(Deux précisions : B-12 ne vaut que pour le middleware global \(les routes POST/PUT répondent) Tj
+56. 472.8899999999999864 Td
+(B-12 ne vaut que pour le middleware global \(les routes POST/PUT répondent bien 500 à leurs) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 215.5649999999999409 Td
-(bien 500 à leurs propres erreurs\) ; B-15 n'était pas démontrée par le corps vide, d'où le rejeu avec) Tj
+56. 456.9399999999999977 Td
+(propres erreurs\). B-15 n'était pas démontrée par le corps vide, d'où le rejeu avec title:12345.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 199.6149999999998954 Td
-(title:12345.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 173.6649999999998499 Td
+56. 430.9900000000000091 Td
 (P-10 à P-15 — captures de l'interface \(frontend Vite, en-tête TaskTimer \(Bug\)\). P-10 à P-13 :) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 157.7149999999998045 Td
+56. 415.0400000000000205 Td
 (backend arrêté. P-14 et P-15 : pile complète \(27017, 3000, 5173\).) Tj
 ET
 BT
 /F3 9.5 Tf
 10.9249999999999989 TL
 0.353 0.376 0.42 rg
-57.1950000000000216 127.264999999999759 Td
+57.1950000000000216 384.5900000000000318 Td
 (Figure 2 – Interface buguée : boutons verts « Create task » et « Create », police à empattements, « No tasks yet. ») Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 96.9899999999997817 Td
-(P-11 — clic sur « Create » sans titre : une ligne fantôme apparaît avec la priorité brute, aucune) Tj
+56. 354.3150000000000546 Td
+(Les captures montrent, dans l'ordre : les libellés anglais et la police à empattements \(P-10\) ; une) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 81.0399999999997362 Td
-(erreur, formulaire vidé \(P-11tachefantome.png\). P-12 : après rechargement, la ligne a disparu) Tj
+56. 338.3650000000000659 Td
+(ligne fantôme créée sans titre, sans erreur, formulaire vidé \(P-11, P-11tachefantome.png\) ; la) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 322.4150000000000773 Td
+(disparition de cette ligne après rechargement \(P-12, P-12apresrechargement.png\) ; un message «) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 306.4650000000000318 Td
+(Erreur : Load failed » en gris, sans fond \(P-13, P-13erreurgrise.png\).) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 280.5149999999999864 Td
+(P-14 — 1 tâche en base, interface affichant « No tasks yet. ») Tj
+ET
+BT
+/F3 9.5 Tf
+10.9249999999999989 TL
+0.353 0.376 0.42 rg
+91.9649999999999181 250.0649999999999409 Td
+(Figure 3 – Interface chargée alors que la base contient une tâche : la liste affiche « No tasks yet. ») Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 219.7899999999999636 Td
+(Trace réseau : main.js, App.vue, vue.js, @vite/client — aucun appel /api/tasks. Un fetch\('/api/tasks'\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 203.8399999999999181 Td
+(manuel renvoie bien la tâche. Après clic sur « Create task » \(P-15,) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 187.8899999999998727 Td
+(P-15stackcompletlistechargee.png\), la tâche apparaît avec sa priorité brute. Cette capture) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 171.9399999999998272 Td
+( d é m o n t r e   b a s e  !’   A P I  !’   i n t e r f a c e   e t   d o n n e   l e s   m e s u r e s   s u i v a n t e s   :) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 146.9899999999997817 Td
+(Élément   ·   Mesuré \(getComputedStyle\)   ·   Attendu   ·   Anomalie) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 127.4899999999997817 Td
+(Police   ·   "Times New Roman", serif, 12 px   ·   Arial/Roboto 14 px   ·   B-25) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 107.9899999999997817 Td
+(Fond des boutons   ·   rgb\(46, 204, 113\)   ·   #007BFF   ·   B-23) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 88.4899999999997817 Td
+(Couleur / fond d'erreur   ·   rgb\(51, 51, 51\) / transparent   ·   #c1121f / #ffeef0   ·   B-24) Tj
 ET
 BT
 /F1 8 Tf
@@ -3332,7 +3276,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(10 / 25) Tj
+(10 / 23) Tj
 ET
 endstream
 endobj
@@ -3346,224 +3290,238 @@ endobj
 endobj
 24 0 obj
 <<
-/Length 4985
+/Length 5217
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 774.8899999999999864 Td
-(\(P-12apresrechargement.png\). P-13 : message « Erreur : Load failed » en gris, sans fond) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 758.9399999999999409 Td
-(\(P-13erreurgrise.png\).) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 732.9900000000000091 Td
-(P-14 — 1 tâche en base, interface affichant « No tasks yet. ») Tj
-ET
-BT
-/F3 9.5 Tf
-10.9249999999999989 TL
-0.353 0.376 0.42 rg
-91.9649999999999181 702.5399999999999636 Td
-(Figure 3 – Interface chargée alors que la base contient une tâche : la liste affiche « No tasks yet. ») Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 672.2649999999999864 Td
-(Trace réseau : main.js, App.vue, vue.js, @vite/client — aucun appel /api/tasks. Un fetch\('/api/tasks'\)) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 656.3149999999999409 Td
-(manuel renvoie bien la tâche.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 630.3650000000000091 Td
-(P-15 — après clic sur « Create task » : la tâche apparaît avec sa priorité brute [2]) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 614.4149999999999636 Td
-( \( P - 1 5 s t a c k c o m p l e t l i s t e c h a r g e e . p n g \) .   C e t t e   c a p t u r e   d é m o n t r e   b a s e  !’   A P I  !’   i n t e r f a c e   e t   d o n n e   l e s) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 598.4650000000000318 Td
-(mesures suivantes :) Tj
-ET
-BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 573.5149999999999864 Td
-(Élément   ·   Mesuré \(getComputedStyle\)   ·   Attendu   ·   Anomalie) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 554.0149999999999864 Td
-(Police   ·   "Times New Roman", serif, 12 px   ·   Arial/Roboto 14 px   ·   B-25) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 534.5149999999999864 Td
-(Fond des boutons   ·   rgb\(46, 204, 113\)   ·   #007BFF   ·   B-23) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 515.0149999999999864 Td
-(Couleur / fond d'erreur   ·   rgb\(51, 51, 51\) / transparent   ·   #c1121f / #ffeef0   ·   B-24) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 495.5149999999999864 Td
+56. 775.8899999999999864 Td
 (Priorité affichée   ·   [2]   ·   « Moyenne »   ·   B-27) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 470.0149999999999864 Td
+56. 750.3899999999999864 Td
 (Les preuves des tests \(P-16 et suivantes\) sont au §6.8.) Tj
 ET
 0.75 G
-56. 451.0649999999999977 m
-539.2799999999999727 451.0649999999999977 l
+56. 731.4399999999999409 m
+539.2799999999999727 731.4399999999999409 l
 S
 BT
 /F2 14 Tf
 16.0999999999999979 TL
 0. g
-56. 410.0649999999999977 Td
+56. 690.4400000000000546 Td
 (4. Concept de test) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 376.2649999999999864 Td
+56. 656.6399999999999864 Td
 (4.1 Objectifs) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 350.6399999999999864 Td
+70. 631.0149999999999864 Td
 (1.  Prouver la conformité aux six exigences CR-1 à CR-6, parcours nominal compris.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 329.6899999999999409 Td
+70. 610.0650000000000546 Td
 (2.  Confirmer ou infirmer les 30 anomalies, avec une preuve reproductible.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 308.7400000000000091 Td
+70. 589.1150000000000091 Td
 (3.  Révéler les défauts non vus : limites de données \(titre long, caractères spéciaux\) et) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 292.7899999999999636 Td
+70. 573.1649999999999636 Td
 (robustesse \(JSON cassé, identifiants inconnus\).) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 271.8399999999999181 Td
+70. 552.2150000000000318 Td
 (4.  Mesurer le temps de réponse de l'API et l'absence d'écriture quand une requête est refusée.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 245.8899999999998727 Td
+56. 526.2650000000001 Td
 (Un test qui échoue parce qu'il détecte un défaut est un résultat attendu : il alimente le §7.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 212.4399999999998272 Td
+56. 492.8150000000000546 Td
 (4.2 Périmètre et exclusions) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 186.8149999999998272 Td
+56. 467.1900000000000546 Td
 (Testé : les quatre routes CRUD, la validation, les dates, les messages d'erreur, l'interface \(libellés,) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 170.8649999999997817 Td
+56. 451.2400000000000659 Td
 (couleurs, police, états vide et erreur\), la performance et la sécurité de la validation.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 145.9149999999997362 Td
+56. 426.2900000000000773 Td
 (Exclusion   ·   Raison   ·   Conséquence) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 126.4149999999997362 Td
+56. 406.7900000000000773 Td
 (Authentification, GET /:id, dueDate   ·   hors contrat   ·   B-17, B-18 = pistes) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 106.9149999999997362 Td
+56. 387.2900000000000773 Td
 (CORS, tri, champ v   ·   non exigés   ·   B-16, B-19, B-20 = pistes) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 87.4149999999997362 Td
+56. 367.7900000000000773 Td
 (Déploiement, mobile, accessibilité   ·   hors mandat \(§1.4\)   ·   non testés) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 348.2900000000000773 Td
+(Charge > 100 tâches / 200 requêtes   ·   aucun objectif au cahier des charges   ·   seuils du §6.6 limités) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 328.7900000000000773 Td
+(Tests d'intrusion   ·   seule la validation est vérifiée   ·   sécurité restreinte, assumée) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 295.7900000000000773 Td
+(4.3 Types et niveaux de tests) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 271.1650000000000773 Td
+(Niveau   ·   Objet   ·   Persistance   ·   Ce que le test prouve   ·   Cas) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 251.6650000000000773 Td
+(Unitaire   ·   validateTaskPayload, conversion de priorité, dates par défaut   ·   sans base   ·   la règle isolée) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 237.1650000000000773 Td
+( r e s p e c t e   l e   c o n t r a t       ·       T C - 0 1  !’   T C - 0 8   \( 8 \)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 217.6650000000000773 Td
+(Intégration API   ·   4 routes + Mongoose sur base jetable   ·   avec base, état relu   ·   code, corps et base) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 203.1650000000000773 Td
+( c o h é r e n t s       ·       T C - 0 9  !’   T C - 2 1   \( 1 3 \)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 183.6650000000000773 Td
+(End-to-end   ·   UI + API + base dans un vrai navigateur   ·   avec base   ·   ce qui est vu est enregistré   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 169.1650000000000773 Td
+( T C - 2 2  !’   T C - 2 7   \( 6 \)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 149.6650000000000773 Td
+(Performance   ·   GET et POST sous charge modérée   ·   avec base   ·   p95 sous un seuil fixé avant mesure ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 135.1650000000000773 Td
+(   ·       T C - 2 8  !’   T C - 2 9   \( 2 \)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 115.6650000000000773 Td
+(Sécurité   ·   entrées hostiles \(NoSQL, XSS, corps volumineux\)   ·   avec base   ·   refus sans écriture ni) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 101.1650000000000773 Td
+( e x é c u t i o n       ·       T C - 3 0  !’   T C - 3 3   \( 4 \)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 75.6650000000000773 Td
+(36 cas, chacun lié à une exigence \(CR-x\) et à une anomalie. TC-04 et TC-05 vérifient la valeur) Tj
 ET
 BT
 /F1 8 Tf
@@ -3596,7 +3554,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(11 / 25) Tj
+(11 / 23) Tj
 ET
 endstream
 endobj
@@ -3610,270 +3568,246 @@ endobj
 endobj
 26 0 obj
 <<
-/Length 6126
+/Length 5470
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 775.8899999999999864 Td
-(Charge > 100 tâches / 200 requêtes   ·   aucun objectif au cahier des charges   ·   seuils du §6.6 limités) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(Tests d'intrusion   ·   seule la validation est vérifiée   ·   sécurité restreinte, assumée) Tj
+56. 774.8899999999999864 Td
+(produite par le modèle ; TC-12 et TC-19 vérifient ce qui reste en base.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 723.3899999999999864 Td
-(4.3 Types et niveaux de tests) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 698.7649999999999864 Td
-(Niveau   ·   Objet   ·   Persistance   ·   Ce que le test prouve   ·   Cas) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 679.2649999999999864 Td
-(Unitaire   ·   validateTaskPayload, conversion de priorité, dates par défaut   ·   sans base   ·   la règle isolée) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 664.7649999999999864 Td
-( r e s p e c t e   l e   c o n t r a t       ·       T C - 0 1  !’   T C - 0 8   \( 8 \)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 645.2649999999999864 Td
-(Intégration API   ·   4 routes + Mongoose sur base jetable   ·   avec base, état relu   ·   code, corps et base) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 630.7649999999999864 Td
-( c o h é r e n t s       ·       T C - 0 9  !’   T C - 2 1   \( 1 3 \)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 611.2649999999999864 Td
-(End-to-end   ·   UI + API + base dans un vrai navigateur   ·   avec base   ·   ce qui est vu est enregistré   ·  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 596.7649999999999864 Td
-( T C - 2 2  !’   T C - 2 7   \( 6 \)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 577.2649999999999864 Td
-(Performance   ·   GET et POST sous charge modérée   ·   avec base   ·   p95 sous un seuil fixé avant mesure ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 562.7649999999999864 Td
-(   ·       T C - 2 8  !’   T C - 2 9   \( 2 \)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 543.2649999999999864 Td
-(Sécurité   ·   entrées hostiles \(NoSQL, XSS, corps volumineux\)   ·   avec base   ·   refus sans écriture ni) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 528.7649999999999864 Td
-( e x é c u t i o n       ·       T C - 3 0  !’   T C - 3 3   \( 4 \)) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 503.2649999999999864 Td
-(36 cas, chacun lié à une exigence \(CR-x\) et à une anomalie. Les tests de dates unitaires \(TC-04,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 487.3149999999999977 Td
-(TC-05\) vérifient la valeur produite par le modèle ; les tests avec persistance \(TC-12, TC-19\)) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 471.3650000000000091 Td
-(vérifient ce qui reste en base.) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 437.9150000000000205 Td
+56. 741.4399999999999409 Td
 (4.4 Risques, impacts et liens avec les anomalies) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 413.2900000000000205 Td
+56. 716.8149999999999409 Td
 (#   ·   Risque   ·   Impact utilisateur   ·   Impact données   ·   Anomalies   ·   Cas) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 393.7900000000000205 Td
+56. 697.3150000000000546 Td
 (R1   ·   L'interface annonce un succès inexistant   ·   perte de saisie, fausse confiance   ·   rien n'est enregistré) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 379.2900000000000205 Td
+56. 682.8150000000000546 Td
 (     ·       B - 0 1 ,   B - 2 8  !’   B - 3 0 ,   B - 3 5       ·       T C - 2 2 ,   2 3 ,   2 5 ,   2 6) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 359.7900000000000205 Td
+56. 663.3150000000000546 Td
 (R2   ·   Données invalides acceptées   ·   liste inutilisable   ·   base polluée   ·   B-02, B-03, B-08, B-15, B-31   ·) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 345.2900000000000205 Td
+56. 648.8150000000000546 Td
 (  TC-01, 02, 10, 11, 13, 24) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 325.7900000000000773 Td
+56. 629.3150000000000546 Td
 (R3   ·   Dates serveur fausses   ·   tri et historique incohérents   ·   traçabilité perdue   ·   B-04, B-05, B-06   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 311.2900000000000773 Td
+56. 614.8150000000000546 Td
 (TC-04, 05, 12, 19) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 291.7900000000000773 Td
+56. 595.3150000000000546 Td
 (R4   ·   Suppression non effective   ·   la tâche revient au rechargement   ·   données fantômes   ·   B-10, B-11,) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 277.2900000000000773 Td
+56. 580.8150000000000546 Td
 (B-30   ·   TC-14, 15, 26, 33) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 257.7900000000000773 Td
+56. 561.3150000000000546 Td
 (R5   ·   Erreurs masquées par un 200   ·   diagnostic impossible   ·   erreurs silencieuses   ·   B-12, B-13, B-14 ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 243.2900000000000773 Td
+56. 546.8150000000000546 Td
 ( ·   TC-16, 17) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 223.7900000000000773 Td
+56. 527.3150000000000546 Td
 ( R 6       ·       C h a r t e   n o n   r e s p e c t é e       ·       l i v r a b l e   n o n   c o n f o r m e       ·       —       ·       B - 2 2  !’   B - 2 7       ·       T C - 2 7) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 198.2900000000000773 Td
+56. 501.8149999999999977 Td
 (Ces six risques fondent la priorisation du §5.1.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 164.8400000000000318 Td
+56. 468.3650000000000091 Td
 (4.5 Ressources, données et environnement de test) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 139.2150000000000318 Td
+56. 442.7400000000000091 Td
 (Poste et versions : §2.1. Base dédiée et jetable \(tasktimer_test\), jamais tasktimer. Jeux de données) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 123.2649999999999864 Td
+56. 426.7900000000000205 Td
 (: J1 tâche nominale \({"title":"Acheter du pain","priority":"medium"}\) ; J2 corps vides, {}, titre "", " ",) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 107.3149999999999409 Td
+56. 410.8400000000000318 Td
 (12345 ; J3 priorités "urgent", 999, null, "high", 2 ; J4 titre de 500 caractères, accents, caractères) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 91.3649999999998954 Td
+56. 394.8900000000000432 Td
 (spéciaux ; J5 {"$ne":null}, <script>alert\(1\)</script>, corps de 200 ko ; J6 100 tâches générées.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 75.4149999999998499 Td
+56. 378.9400000000000546 Td
 (Chaque exécution recrée la base : résultats reproductibles, sans état résiduel.) Tj
 ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 345.4900000000000659 Td
+(4.6 Critères d'entrée et de sortie mesurables) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 319.8650000000001228 Td
+(Entrée : npm install terminé \(backend et frontend\) ; node scripts/dev-memory-db.mjs démarre ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 303.9150000000000773 Td
+(base de test accessible et vide ; les quatre routes répondent ; les preuves du §3.4 sont disponibles.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 278.9650000000000318 Td
+(Critère de sortie   ·   Seuil) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 259.4650000000000318 Td
+(Cas exécutés   ·   36 / 36, ou écart justifié pour chacun) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 239.9650000000000318 Td
+(Traçabilité   ·   chaque cas lie exigence, anomalie et preuve) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 220.4650000000000318 Td
+(Anomalies   ·   confirmée, infirmée ou non vérifiée, avec preuve) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 200.9650000000000318 Td
+(Après correction   ·   36 / 36 en réussite, 0 régression) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 181.4650000000000318 Td
+(Performance   ·   p95 comparé au seuil du §6.6) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 161.9650000000000318 Td
+(Défaut résiduel   ·   documenté : identifiant, impact, justification, accord, date de réexamen) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 136.4650000000000318 Td
+(Un cas non exécuté est écrit « Non exécuté » avec sa raison, jamais supprimé. Un défaut résiduel) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 120.5149999999999864 Td
+(n'est accepté que par une décision écrite et reste ouvert.) Tj
+ET
+0.75 G
+56. 101.5649999999999409 m
+539.2799999999999727 101.5649999999999409 l
+S
 BT
 /F1 8 Tf
 9.1999999999999993 TL
@@ -3905,7 +3839,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(12 / 25) Tj
+(12 / 23) Tj
 ET
 endstream
 endobj
@@ -3919,238 +3853,220 @@ endobj
 endobj
 28 0 obj
 <<
-/Length 5439
+/Length 5143
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 767.3899999999999864 Td
-(4.6 Critères d'entrée et de sortie mesurables) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 741.7649999999999864 Td
-(Entrée : npm install terminé \(backend et frontend\) ; node scripts/dev-memory-db.mjs démarre ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 725.8149999999999409 Td
-(base de test accessible et vide ; les quatre routes répondent ; les preuves du §3.4 sont disponibles.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 700.8650000000000091 Td
-(Critère de sortie   ·   Seuil) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 681.3650000000000091 Td
-(Cas exécutés   ·   36 / 36, ou écart justifié pour chacun) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 661.8650000000000091 Td
-(Traçabilité   ·   chaque cas lie exigence, anomalie et preuve) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 642.3650000000000091 Td
-(Anomalies   ·   confirmée, infirmée ou non vérifiée, avec preuve) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 622.8650000000000091 Td
-(Après correction   ·   36 / 36 en réussite, 0 régression) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 603.3650000000000091 Td
-(Performance   ·   p95 comparé au seuil du §6.6) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 583.8650000000000091 Td
-(Défaut résiduel   ·   documenté : identifiant, impact, justification, accord, date de réexamen) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 558.3650000000000091 Td
-(Un cas non exécuté est écrit « Non exécuté » avec sa raison, jamais supprimé. Un défaut résiduel) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 542.4149999999999636 Td
-(n'est accepté que par une décision écrite et reste ouvert.) Tj
-ET
-0.75 G
-56. 523.4650000000000318 m
-539.2799999999999727 523.4650000000000318 l
-S
-BT
 /F2 14 Tf
 16.0999999999999979 TL
 0. g
-56. 482.4650000000000318 Td
+56. 761.8899999999999864 Td
 (5. Stratégie et plan de test) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 448.6650000000000205 Td
+56. 728.0900000000000318 Td
 (5.1 Approche basée sur les risques et priorisation justifiée) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 424.0400000000000205 Td
+56. 703.4649999999999181 Td
 (Priorité   ·   Anomalies   ·   Justification) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 404.5400000000000205 Td
+56. 683.9649999999999181 Td
 (P1 — bloquantes   ·   B-01, B-07   ·   aucun parcours nominal ne fonctionne) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 385.0400000000000205 Td
+56. 664.4649999999999181 Td
 ( P 2   —   é l e v é e s ,   d o n n é e s   e t   e r r e u r s       ·       B - 0 2  !’   B - 0 6 ,   B - 0 8  !’   B - 1 3       ·       i n t é g r i t é ,   d a t e s ,   v i s i b i l i t é   d e s   e r r e u r s) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 365.5400000000000205 Td
+56. 644.9649999999999181 Td
 ( P 3   —   é l e v é e s ,   i n t e r f a c e       ·       B - 2 8  !’   B - 3 0 ,   B - 3 5       ·       l ' i n t e r f a c e   d o i t   r e f l é t e r   l a   b a s e) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 346.0400000000000205 Td
+56. 625.4649999999999181 Td
 ( P 4   —   m o y e n n e s       ·       B - 1 4 ,   B - 2 1  !’   B - 2 7 ,   B - 3 1 ,   B - 3 2       ·       c o n t r a t   d e   r é p o n s e   e t   c h a r t e) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 326.5400000000000773 Td
+56. 605.9649999999999181 Td
 (P5 — faibles   ·   B-33, B-34   ·   gêne mineure) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 301.0400000000000773 Td
+56. 580.4649999999999181 Td
 (Pas de blocage en cascade : un échec P1 n'empêche pas les autres cas, les données peuvent être) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 285.0900000000000318 Td
+56. 564.5149999999999864 Td
 (préparées autrement \(priorité numérique, insertion directe\). Seuls les cas qui dépendent d'une) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 269.1399999999999864 Td
+56. 548.5650000000000546 Td
 (création réussie sont marqués « bloqués par B-01 », avec la donnée de contournement.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 235.6899999999999409 Td
+56. 515.1150000000000091 Td
 (5.2 Outils et justification) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 211.0649999999999409 Td
+56. 490.4900000000000091 Td
 (Outil   ·   Usage   ·   Justification) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 191.5649999999999409 Td
+56. 470.9900000000000091 Td
 (node --test \(Node 24\)   ·   unitaire + intégration   ·   aucune dépendance de framework, sortie TAP) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 172.0649999999999409 Td
+56. 451.4900000000000091 Td
 (supertest   ·   appels HTTP sans ouvrir de port   ·   server.js exporte app : on teste l'application réelle) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 152.5649999999999409 Td
+56. 431.9900000000000091 Td
 (mongodb-memory-server 11.4.0   ·   base jetable   ·   MongoDB absent, aucune donnée réelle touchée) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 133.0649999999999409 Td
+56. 412.4900000000000091 Td
 (Playwright \(Chrome\)   ·   end-to-end   ·   réseau, rendu et styles calculés observables) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 113.5649999999999409 Td
+56. 392.9900000000000091 Td
 (scripts/perf.mjs   ·   performance   ·   200 requêtes, 10 simultanées, p50/p95/p99 exacts) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 94.0649999999999409 Td
+56. 373.4900000000000091 Td
 (probe-api.mjs, dev-memory-db.mjs   ·   preuves API et démonstration   ·   déjà écrits, exécutés, fournis) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 74.5649999999999409 Td
-(getComputedStyle + captures   ·   charte   ·   mesure objective des couleurs et de la police) Tj
+56. 347.9900000000000091 Td
+(mongodb-memory-server, supertest et playwright-core sont en devDependencies ; les) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 332.0400000000000205 Td
+(dépendances de production ne changent pas.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 298.5900000000000318 Td
+(5.3 Ordre d'exécution et justification) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 272.9650000000000318 Td
+(1.  Unitaires — rapides, ils isolent la cause avant tout appel réseau.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 252.0149999999999864 Td
+(2.  Intégration API — prouve le contrat \(code, corps, base\) sans l'interface.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 231.0649999999999409 Td
+(3.  Sécurité — même routes, vérifie le refus sans écriture.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 210.1149999999998954 Td
+(4.  End-to-end — l'utilisateur voit-il la vérité ? Dépend de l'étape 2.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 189.1649999999998499 Td
+(5.  Performance — protocole et seuil figés avant la mesure.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 168.2149999999998045 Td
+(6.  Non-régression — les 36 cas rejoués après chaque correction.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 142.264999999999759 Td
+(Justification : du plus proche du code au plus proche de l'utilisateur. Un échec unitaire explique les) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 126.3149999999997135 Td
+(échecs d'intégration ; l'inverse n'est pas vrai.) Tj
 ET
 BT
 /F1 8 Tf
@@ -4183,7 +4099,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(13 / 25) Tj
+(13 / 23) Tj
 ET
 endstream
 endobj
@@ -4197,241 +4113,262 @@ endobj
 endobj
 30 0 obj
 <<
-/Length 5480
+/Length 6098
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 774.8899999999999864 Td
-(mongodb-memory-server, supertest et playwright-core sont en devDependencies ; les) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 758.9399999999999409 Td
-(dépendances de production ne changent pas.) Tj
-ET
-BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 725.4900000000000091 Td
-(5.3 Ordre d'exécution et justification) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 699.8650000000000091 Td
-(1.  Unitaires — rapides, ils isolent la cause avant tout appel réseau.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 678.9149999999999636 Td
-(2.  Intégration API — prouve le contrat \(code, corps, base\) sans l'interface.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 657.9650000000000318 Td
-(3.  Sécurité — même routes, vérifie le refus sans écriture.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 637.0149999999999864 Td
-(4.  End-to-end — l'utilisateur voit-il la vérité ? Dépend de l'étape 2.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 616.0650000000000546 Td
-(5.  Performance — protocole et seuil figés avant la mesure.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 595.1150000000000091 Td
-(6.  Non-régression — les 36 cas rejoués après chaque correction.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 569.1650000000000773 Td
-(Justification : du plus proche du code au plus proche de l'utilisateur. Un échec unitaire explique les) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 553.2150000000001455 Td
-(échecs d'intégration ; l'inverse n'est pas vrai.) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 519.7650000000001 Td
+56. 767.3899999999999864 Td
 (5.4 Scénarios : CRUD, erreurs et limites) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 495.1400000000001 Td
-(#   ·   Scénario   ·   Exigence   ·   Cas) Tj
+56. 741.7649999999999864 Td
+( N e u f   s c é n a r i o s   c o u v r e n t   l e   p é r i m è t r e .   S 1   C R U D   n o m i n a l   \( T C - 0 9 ,   1 5 ,   1 8 ,   2 3  !’   2 6 \)   ;   S 2   v a l i d a t i o n   :) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 475.6400000000001 Td
-( S 1       ·       C R U D   n o m i n a l   c o m p l e t       ·       C R - 1       ·       T C - 0 9 ,   1 5 ,   1 8 ,   2 3  !’   2 6) Tj
+56. 725.8149999999999409 Td
+(titre vide, priorité hors liste, types faux \(TC-01, 02, 06, 10, 11, 13, 20\) ; S3 erreurs et statuts : JSON) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 456.1400000000001 Td
-(S2   ·   Validation : titre vide, priorité hors liste, types faux   ·   CR-2   ·   TC-01, 02, 06, 10, 11, 13, 20) Tj
+56. 709.8650000000000091 Td
+(cassé, id inconnu, route inconnue \(TC-14, 16, 17, 21\) ; S4 dates serveur \(TC-04, 05, 12, 19\) ; S5) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 436.6400000000001 Td
-(S3   ·   Erreurs et statuts : JSON cassé, id inconnu, route inconnue   ·   CR-4   ·   TC-14, 16, 17, 21) Tj
+56. 693.9149999999999636 Td
+( c h a r t e   e t   l i b e l l é s   \( T C - 2 7 \)   ;   S 6   c o h é r e n c e   i n t e r f a c e   /   b a s e   \( T C - 2 2  !’   2 6 \)   ;   S 7   l i m i t e s   :   5 0 0   c a r a c t è r e s ,) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 417.1400000000001 Td
-(S4   ·   Dates serveur : createdAt stable, updatedAt actualisé   ·   CR-5   ·   TC-04, 05, 12, 19) Tj
+56. 677.9650000000000318 Td
+(accents, 0 et 100 tâches \(TC-07, 08, 18, 28\) ; S8 performance \(TC-28, 29\) ; S9 sécurité : NoSQL,) Tj
 ET
 BT
-/F1 10 Tf
-11.5 TL
+/F1 11 Tf
+12.6499999999999986 TL
 0. g
-56. 397.6400000000001 Td
-(S5   ·   Charte et libellés   ·   CR-3, CR-6   ·   TC-27) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 378.1400000000001 Td
-( S 6       ·       C o h é r e n c e   i n t e r f a c e   /   b a s e       ·       C R - 1 ,   C R - 4       ·       T C - 2 2  !’   T C - 2 6) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 358.6400000000001 Td
-(S7   ·   Limites : 500 caractères, accents, 0 et 100 tâches   ·   CR-1, CR-2   ·   TC-07, 08, 18, 28) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 339.1400000000001 Td
-(S8   ·   Performance : 200 GET, 200 POST   ·   —   ·   TC-28, 29) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 319.6400000000001 Td
-( S 9       ·       S é c u r i t é   :   N o S Q L ,   X S S ,   c o r p s   v o l u m i n e u x       ·       C R - 2 ,   C R - 4       ·       T C - 3 0  !’   3 3) Tj
+56. 662.0149999999999864 Td
+( X S S ,   c o r p s   v o l u m i n e u x   \( T C - 3 0  !’   3 3 \) .) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 286.6400000000001 Td
+56. 628.5650000000000546 Td
 (5.5 Cas de test détaillés et conditions de réussite) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 261.0150000000001 Td
-(Chaque cas est reproductible seul. Résultats : §6.3 à §6.7 ; synthèse : §7.1.) Tj
+56. 602.9400000000000546 Td
+(Chaque cas est reproductible seul. Résultats : §6.3 à §6.7 ; synthèse : §7.1. L'attendu de chaque) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 235.0650000000000546 Td
+56. 586.9900000000000091 Td
+(cas est la colonne « Attendu » ; un cas n'est réussi que si code HTTP, corps et état de la base) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 571.0399999999999636 Td
+(concordent.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 545.0900000000000318 Td
 (Tests unitaires — sans base.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 210.1150000000000091 Td
+56. 520.1400000000001 Td
 (ID   ·   Exig. / risque   ·   Données   ·   Attendu   ·   Anomalie) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 190.6150000000000091 Td
+56. 500.6400000000000432 Td
 (TC-01   ·   CR-2 / R2   ·   validateTaskPayload\({priority:"medium"}\)   ·   refus : titre obligatoire   ·   B-02) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 171.1150000000000091 Td
+56. 481.1400000000000432 Td
 (TC-02   ·   CR-2 / R2   ·   {title:"T", priority:"urgent"}   ·   refus : priorité hors liste   ·   B-03) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 151.6150000000000091 Td
+56. 461.6400000000000432 Td
 (TC-03   ·   CR-2   ·   {title:"T", priority:"medium"}   ·   accepté ; valeur renvoyée medium   ·   B-01) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 132.1150000000000091 Td
+56. 442.1400000000000432 Td
 (TC-04   ·   CR-5 / R3   ·   new Task\({…, createdAt:"2000-01-01"}\)   ·   date serveur   ·   B-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 112.6150000000000091 Td
+56. 422.6400000000000432 Td
 (TC-05   ·   CR-5 / R3   ·   document existant   ·   updatedAt > createdAt   ·   B-06) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 93.1150000000000091 Td
+56. 403.1400000000000432 Td
 (TC-06   ·   CR-2   ·   {title:12345, priority:"medium"}   ·   refus : titre non textuel   ·   B-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 73.6150000000000091 Td
+56. 383.6400000000000432 Td
 (TC-07   ·   CR-2   ·   {title:"T"} sans description   ·   description = ""   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 364.1400000000000432 Td
+(TC-08   ·   CR-4   ·   {title:"", priority:"urgent"}   ·   message nommant title et priority   ·   B-21) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 338.6400000000000432 Td
+(Tests d'intégration API — base vide avant chaque cas, application importée de server.js.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 313.6900000000000546 Td
+(ID   ·   Exig. / risque   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 294.1900000000000546 Td
+(TC-09   ·   CR-1 / R1   ·   {"title":"Acheter du pain","priority":"medium"}   ·   POST /api/tasks   ·   201, _id, 1) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 279.6900000000000546 Td
+(doc, priorité medium   ·   B-01) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 260.1900000000000546 Td
+(TC-10   ·   CR-2 / R2   ·   base vide   ·   POST sans corps   ·   400 + error, 0 doc   ·   B-02) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 240.6900000000000546 Td
+(TC-11   ·   CR-2 / R2   ·   {"title":"T","priority":999}   ·   POST   ·   400, 0 doc   ·   B-03) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 221.1900000000000546 Td
+(TC-12   ·   CR-5 / R3   ·   1 doc ; {"title":"Acheter du lait","priority":"high"}   ·   PUT /:id puis GET   ·   200 ; titre) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 206.6900000000000546 Td
+(modifié ; createdAt inchangé ; updatedAt postérieur   ·   B-05, B-06, B-07) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 187.1900000000000546 Td
+(TC-13   ·   CR-2 / R2   ·   1 doc ; {"title":"","priority":"medium"}   ·   PUT /:id   ·   400, document inchangé   ·  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 172.6900000000000546 Td
+(B-08) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 153.1900000000000546 Td
+(TC-14   ·   CR-4 / R4   ·   id inconnu 0123…4567   ·   PUT puis DELETE   ·   404, 0 doc supprimé   ·   B-09,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 138.6900000000000546 Td
+(B-10) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 119.1900000000000546 Td
+(TC-15   ·   CR-1 / R4   ·   1 doc connu   ·   DELETE /:id   ·   204 sans corps, 0 doc   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 99.6900000000000546 Td
+(TC-16   ·   CR-4 / R5   ·   corps tronqué {"title":   ·   POST   ·   400 JSON, 0 doc, processus vivant   ·   B-12,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 85.1900000000000546 Td
+(B-13) Tj
 ET
 BT
 /F1 8 Tf
@@ -4464,7 +4401,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(14 / 25) Tj
+(14 / 23) Tj
 ET
 endstream
 endobj
@@ -4478,7 +4415,7 @@ endobj
 endobj
 32 0 obj
 <<
-/Length 6154
+/Length 5857
 >>
 stream
 0.200025 w
@@ -4488,273 +4425,266 @@ BT
 11.5 TL
 0. g
 56. 775.8899999999999864 Td
-(TC-08   ·   CR-4   ·   {title:"", priority:"urgent"}   ·   message nommant title et priority   ·   B-21) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 750.3899999999999864 Td
-(Tests d'intégration API — base vide avant chaque cas, application importée de server.js.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 725.4399999999999409 Td
-(ID   ·   Exig. / risque   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 705.9400000000000546 Td
-(TC-09   ·   CR-1 / R1   ·   {"title":"Acheter du pain","priority":"medium"}   ·   POST /api/tasks   ·   201, _id, 1) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 691.4400000000000546 Td
-(doc, priorité medium   ·   B-01) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 671.9400000000000546 Td
-(TC-10   ·   CR-2 / R2   ·   base vide   ·   POST sans corps   ·   400 + error, 0 doc   ·   B-02) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 652.4400000000000546 Td
-(TC-11   ·   CR-2 / R2   ·   {"title":"T","priority":999}   ·   POST   ·   400, 0 doc   ·   B-03) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 632.9400000000000546 Td
-(TC-12   ·   CR-5 / R3   ·   1 doc ; {"title":"Acheter du lait","priority":"high"}   ·   PUT /:id puis GET   ·   200 ; titre) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 618.4400000000000546 Td
-(modifié ; createdAt inchangé ; updatedAt postérieur   ·   B-05, B-06, B-07) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 598.9400000000000546 Td
-(TC-13   ·   CR-2 / R2   ·   1 doc ; {"title":"","priority":"medium"}   ·   PUT /:id   ·   400, document inchangé   ·  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 584.4400000000000546 Td
-(B-08) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 564.9400000000000546 Td
-(TC-14   ·   CR-4 / R4   ·   id inconnu 0123…4567   ·   PUT puis DELETE   ·   404, 0 doc supprimé   ·   B-09,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 550.4400000000000546 Td
-(B-10) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 530.9400000000000546 Td
-(TC-15   ·   CR-1 / R4   ·   1 doc connu   ·   DELETE /:id   ·   204 sans corps, 0 doc   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 511.4399999999999977 Td
-(TC-16   ·   CR-4 / R5   ·   corps tronqué {"title":   ·   POST   ·   400 JSON, 0 doc, processus vivant   ·   B-12,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 496.9399999999999977 Td
-(B-13) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 477.4399999999999977 Td
 (TC-17   ·   CR-4 / R5   ·   —   ·   GET /api/route-inconnue   ·   404 JSON + error   ·   B-14) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 457.9399999999999977 Td
+56. 756.3899999999999864 Td
 (TC-18   ·   CR-1   ·   3 tâches préparées   ·   GET /api/tasks   ·   200, exactement les 3 _id, quel que soit) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 443.4399999999999977 Td
+56. 741.8899999999999864 Td
 (l'ordre   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 423.9399999999999977 Td
+56. 722.3899999999999864 Td
 (TC-19   ·   CR-5 / R3   ·   {…,"createdAt":"2000-01-01"}   ·   POST puis GET   ·   createdAt = date serveur   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 409.4399999999999977 Td
+56. 707.8899999999999864 Td
 (B-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 389.9399999999999977 Td
+56. 688.3899999999999864 Td
 (TC-20   ·   CR-2 / R2   ·   {"title":" ","priority":"medium"}   ·   POST   ·   400 \(vide après trim\), 0 doc   ·   B-02) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 370.4399999999999977 Td
+56. 668.8899999999999864 Td
 (TC-21   ·   CR-4   ·   —   ·   PUT /abc   ·   400 JSON error   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 350.9399999999999977 Td
+56. 649.3899999999999864 Td
 (TC-34   ·   CR-4 / R4   ·   1 doc ; panne simulée de findByIdAndDelete   ·   DELETE /:id   ·   500 + error,) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 336.4399999999999977 Td
+56. 634.8899999999999864 Td
 (document en base   ·   B-11) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 310.9399999999999409 Td
+56. 609.3899999999999864 Td
 (Tests end-to-end — Chrome, base amorcée, pile 27017 / 3000 / 5173.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 285.9899999999998954 Td
+56. 584.4400000000000546 Td
 (ID   ·   Exig. / risque   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 266.4899999999998954 Td
+56. 564.9400000000000546 Td
 (TC-22   ·   CR-1 / R1   ·   base avec 1 tâche medium   ·   ouvrir /   ·   ligne visible sans clic, « Moyenne »   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 251.9899999999998954 Td
+56. 550.4400000000000546 Td
 (B-35, B-27) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 232.4899999999998954 Td
+56. 530.9400000000000546 Td
 (TC-23   ·   CR-1 / R1   ·   base vide, titre « Acheter du lait »   ·   saisir, « + Ajouter une tâche », F5   ·   ligne) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 217.9899999999998954 Td
+56. 516.4400000000000546 Td
 (visible, 1 doc, visible après F5   ·   B-28) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 198.4899999999998954 Td
+56. 496.9399999999999977 Td
 (TC-24   ·   CR-2 / R2   ·   titre vide   ·   cliquer le bouton d'ajout   ·   erreur visible, saisie conservée, 0 ligne, 0) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 183.9899999999998954 Td
+56. 482.4399999999999977 Td
 (doc   ·   B-31) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 164.4899999999998954 Td
+56. 462.9399999999999977 Td
 (TC-25   ·   CR-1 / R1   ·   1 tâche   ·   « Modifier », nouveau titre, « Enregistrer », F5   ·   PUT sur _id, titre) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 149.9899999999998954 Td
+56. 448.4399999999999977 Td
 (persistant   ·   B-29) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 130.4899999999998954 Td
+56. 428.9399999999999977 Td
 (TC-26   ·   CR-1 / R4   ·   1 tâche   ·   « Supprimer », F5   ·   DELETE émis, ligne absente après F5   ·   B-30) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 110.9899999999998954 Td
+56. 409.4399999999999977 Td
 (TC-27   ·   CR-3, CR-6 / R6   ·   interface chargée   ·   mesurer libellés et getComputedStyle   ·   libellés FR ;) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 96.4899999999998954 Td
+56. 394.9399999999999977 Td
 ( # 0 0 7 B F F   \( s u r v o l   # 0 0 5 6 b 3 \)   ;   A r i a l / R o b o t o   1 4   p x   ;   e r r e u r   # c 1 1 2 1 f   s u r   # f f e e f 0       ·       B - 2 2  !’   B - 2 7) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 76.9899999999998954 Td
+56. 375.4399999999999977 Td
 (TC-35   ·   CR-4 / R5   ·   liste chargée ; GET forcé en 500   ·   recharger la liste   ·   erreur visible, liste) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 360.9399999999999977 Td
+(conservée   ·   B-32) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 341.4399999999999977 Td
+(TC-36   ·   CR-4   ·   liste chargée ; GET en échec puis rétabli   ·   provoquer l'échec, recharger   ·   erreur) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 326.9399999999999409 Td
+(effacée après succès   ·   B-33) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 301.4399999999999409 Td
+(Performance — protocole figé avant mesure.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 276.4899999999998954 Td
+(ID   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 256.9899999999998954 Td
+(TC-28   ·   100 tâches \(J6\), 200 requêtes, 10 connexions   ·   npm run perf   ·   p95 < 200 ms, 0 réponse 5xx  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 242.4899999999998954 Td
+(·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 222.9899999999998954 Td
+(TC-29   ·   base vide, 200 corps J1 uniques   ·   200 POST puis comptage   ·   p95 < 300 ms, exactement 200) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 208.4899999999998954 Td
+(docs   ·   B-01) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 182.9899999999998954 Td
+(Seuils justifiés avant mesure : la liste doit s'afficher en moins d'une seconde. Avec 100 tâches et 10) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 167.0399999999998499 Td
+(requêtes simultanées, un p95 de 200 ms garde une marge de 5× et reste très au-dessus du temps) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 151.0899999999998045 Td
+(observé sur base mémoire \(2 à 3 ms, P-02 à P-09\). 300 ms pour l'écriture, plus large car chaque) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 135.139999999999759 Td
+(POST écrit. Toute réponse 5xx invalide la série.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 109.1899999999997135 Td
+(Sécurité — refus et absence d'écriture.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 84.239999999999668 Td
+(ID   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
 ET
 BT
 /F1 8 Tf
@@ -4787,7 +4717,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(15 / 25) Tj
+(15 / 23) Tj
 ET
 endstream
 endobj
@@ -4801,7 +4731,7 @@ endobj
 endobj
 34 0 obj
 <<
-/Length 5897
+/Length 5893
 >>
 stream
 0.200025 w
@@ -4811,256 +4741,249 @@ BT
 11.5 TL
 0. g
 56. 775.8899999999999864 Td
-(conservée   ·   B-32) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(TC-36   ·   CR-4   ·   liste chargée ; GET en échec puis rétabli   ·   provoquer l'échec, recharger   ·   erreur) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 741.8899999999999864 Td
-(effacée après succès   ·   B-33) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 716.3899999999999864 Td
-(Performance — protocole figé avant mesure.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 691.4400000000000546 Td
-(ID   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 671.9400000000000546 Td
-(TC-28   ·   100 tâches \(J6\), 200 requêtes, 10 connexions   ·   npm run perf   ·   p95 < 200 ms, 0 réponse 5xx  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 657.4400000000000546 Td
-(·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 637.9400000000000546 Td
-(TC-29   ·   base vide, 200 corps J1 uniques   ·   200 POST puis comptage   ·   p95 < 300 ms, exactement 200) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 623.4400000000000546 Td
-(docs   ·   B-01) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 597.9400000000000546 Td
-(Seuils justifiés avant mesure : la liste doit s'afficher en moins d'une seconde. Avec 100 tâches et 10) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 581.9900000000000091 Td
-(requêtes simultanées, un p95 de 200 ms garde une marge de 5× et reste très au-dessus du temps) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 566.0399999999999636 Td
-(observé sur base mémoire \(2 à 3 ms, P-02 à P-09\). 300 ms pour l'écriture, plus large car chaque) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 550.0900000000000318 Td
-(POST écrit. Toute réponse 5xx invalide la série.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 524.1400000000001 Td
-(Sécurité — refus et absence d'écriture.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 499.1900000000000546 Td
-(ID   ·   Données   ·   Étapes   ·   Attendu   ·   Anomalie) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 479.6900000000000546 Td
 (TC-30   ·   {"title":{"$ne":null},"priority":"medium"}   ·   POST puis comptage   ·   400, 0 doc, sans 500   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 460.1900000000000546 Td
+56. 756.3899999999999864 Td
 (TC-31   ·   {"title":"<script>alert\(1\)</script>"}   ·   POST puis affichage   ·   stocké en texte, affiché échappé   ·  ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 445.6900000000000546 Td
+56. 741.8899999999999864 Td
 (—) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 426.1900000000000546 Td
+56. 722.3899999999999864 Td
 (TC-32   ·   corps JSON de 200 ko   ·   POST   ·   413 ou 400, processus vivant, 0 doc   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 406.6900000000000546 Td
+56. 702.8899999999999864 Td
 (TC-33   ·   id inconnu   ·   DELETE   ·   404, aucune suppression   ·   B-10) Tj
 ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 381.1900000000000546 Td
-(Un cas n'est réussi que si code HTTP, corps et état de la base concordent.) Tj
-ET
 0.75 G
-56. 362.2400000000000659 m
-539.2799999999999727 362.2400000000000659 l
+56. 684.3899999999999864 m
+539.2799999999999727 684.3899999999999864 l
 S
 BT
 /F2 14 Tf
 16.0999999999999979 TL
 0. g
-56. 321.2400000000001228 Td
+56. 643.3899999999999864 Td
 (6. Implémentation et exécution des tests) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 287.4400000000000546 Td
+56. 609.5899999999999181 Td
 (6.1 Architecture et fichiers des tests) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 257.8150000000000546 Td
+56. 579.9649999999999181 Td
 (TaskTimer_Bugged/backend/) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 245.6650000000000773 Td
+56. 567.8150000000000546 Td
 (%% %    t e s t s /) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 233.5150000000001 Td
+56. 555.6649999999999636 Td
 (%      %% %    u n i t / v a l i d a t i o n . t e s t . j s                 T C - 0 1   à   T C - 0 8   \( 8   c a s   +   1   c o n t r ô l e \)) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 221.3650000000001228 Td
+56. 543.5150000000001 Td
 (%      %% %    i n t e g r a t i o n / a p i . t e s t . j s                 T C - 0 9   à   T C - 2 1 ,   T C - 3 0   à   T C - 3 4   \( 1 9   c a s \)) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 209.2150000000001455 Td
+56. 531.3650000000000091 Td
 (%      %% %    e 2 e / e 2 e . m j s                                         T C - 2 2   à   T C - 2 7 ,   T C - 3 5 ,   T C - 3 6   \( 8   c a s \)) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 197.0650000000001683 Td
+56. 519.2150000000001455 Td
 (%% %    s c r i p t s /) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 184.915000000000191 Td
+56. 507.0650000000001114 Td
 (        %% %    p r o b e - a p i . m j s                                     p r e u v e s   P - 0 2   à   P - 0 9) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 172.7650000000002137 Td
+56. 494.9150000000001342 Td
 (        %% %    d e v - m e m o r y - d b . m j s                             b a s e   m é m o i r e   p o u r   l a   d é m o n s t r a t i o n) Tj
 ET
 BT
 /F9 9 Tf
 10.3499999999999996 TL
 0. g
-56. 160.6150000000002365 Td
+56. 482.7650000000001569 Td
 (        %% %    p e r f . m j s                                               T C - 2 8   e t   T C - 2 9) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 135.4650000000002592 Td
+56. 457.6150000000001796 Td
 (Runner node --test, assertions node:assert/strict, HTTP par supertest, base) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 119.5150000000002137 Td
+56. 441.665000000000191 Td
 (mongodb-memory-server, navigateur playwright-core + Chrome du poste, charge par fetch natif.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 93.5650000000001683 Td
+56. 415.7150000000002024 Td
 (Aucun double de test sur l'application : seuls la base et les temps d'attente sont maîtrisés. Une) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 77.6150000000001228 Td
+56. 399.7650000000002137 Td
 (erreur observée est donc une erreur du produit.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 373.8150000000002251 Td
+(Ajustement documenté : le plan prévoyait autocannon, dont l'histogramme n'expose pas le p95. Le) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 357.8650000000002365 Td
+(protocole — 200 requêtes, 10 simultanées, p95 < 200 / 300 ms — est conservé ; seule la mesure) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 341.9150000000002478 Td
+(change. Le seuil n'a pas bougé après la mesure.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 308.4650000000002592 Td
+(6.2 Commandes, configuration et préparation des données) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 283.8400000000002592 Td
+(Commande \(depuis backend/\)   ·   Effet   ·   Durée) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 264.3400000000002592 Td
+(npm test   ·   unitaires + intégration   ·   11 s) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 244.8400000000002592 Td
+(npm run test:unit   ·   unitaires seuls   ·   0,3 s) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 225.3400000000002592 Td
+(npm run test:integration   ·   intégration \(démarre la base mémoire\)   ·   10 s) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 205.8400000000002592 Td
+(npm run test:e2e   ·   end-to-end \(pile démarrée\)   ·   22 s) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 186.3400000000002592 Td
+(npm run perf   ·   TC-28 et TC-29   ·   6 s) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 160.8400000000002592 Td
+(Aucune variable n'est nécessaire pour les tests unitaires et d'intégration, MongoMemoryServer) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 144.8900000000002137 Td
+(fournissant l'URI. Les tests E2E réutilisent l'environnement du §2.2 et refusent de démarrer si la pile) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 128.9400000000001683 Td
+(ne répond pas \(code 2\).) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 102.9900000000001228 Td
+(Données : deleteMany\({}\) avant chaque cas, base séparée de la démonstration, jeux J1 à J6. Les) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 87.0400000000000773 Td
+(tests E2E créent des tâches préfixées E2E et les suppriment dans un finally. Traces brutes :) Tj
 ET
 BT
 /F1 8 Tf
@@ -5093,7 +5016,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(16 / 25) Tj
+(16 / 23) Tj
 ET
 endstream
 endobj
@@ -5107,7 +5030,7 @@ endobj
 endobj
 36 0 obj
 <<
-/Length 5366
+/Length 5103
 >>
 stream
 0.200025 w
@@ -5117,231 +5040,238 @@ BT
 12.6499999999999986 TL
 0. g
 56. 774.8899999999999864 Td
-(Ajustement documenté : le plan prévoyait autocannon, dont l'histogramme n'expose pas le p95) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 758.9399999999999409 Td
-(\(p50, p90, p97,5, p99\). Le protocole — 200 requêtes, 10 simultanées, p95 < 200 / 300 ms — est) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 742.9900000000000091 Td
-(conservé ; seule la mesure change. Le seuil n'a pas bougé après la mesure.) Tj
+(doc/tracetestsunitaires.txt, doc/tracetestsintegration.txt, doc/tracetestse2e.txt, doc/trace_perf.txt.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 709.5399999999999636 Td
-(6.2 Commandes, configuration et préparation des données) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 684.9149999999999636 Td
-(Commande \(depuis backend/\)   ·   Effet   ·   Durée) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 665.4149999999999636 Td
-(npm test   ·   unitaires + intégration   ·   11 s) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 645.9149999999999636 Td
-(npm run test:unit   ·   unitaires seuls   ·   0,3 s) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 626.4149999999999636 Td
-(npm run test:integration   ·   intégration \(démarre la base mémoire\)   ·   10 s) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 606.9149999999999636 Td
-(npm run test:e2e   ·   end-to-end \(pile démarrée\)   ·   22 s) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 587.4149999999999636 Td
-(npm run perf   ·   TC-28 et TC-29   ·   6 s) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 561.9149999999999636 Td
-(Aucune variable n'est nécessaire pour les tests unitaires et d'intégration, MongoMemoryServer) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 545.9649999999999181 Td
-(fournissant l'URI. Les tests E2E réutilisent l'environnement du §2.2 et refusent de démarrer si la pile) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 530.0149999999999864 Td
-(ne répond pas \(code 2\).) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 504.0649999999999977 Td
-(Données : deleteMany\({}\) avant chaque cas, base séparée de la démonstration, jeux J1 à J6. Les) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 488.1150000000000091 Td
-(tests E2E créent des tâches préfixées E2E et les suppriment dans un finally : la base est rendue) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 472.1650000000000205 Td
-(dans son état initial.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 446.2150000000000318 Td
-(Traces brutes : doc/tracetestsunitaires.txt, doc/tracetestsintegration.txt, doc/tracetestse2e.txt,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 430.2650000000000432 Td
-(doc/trace_perf.txt.) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 396.8150000000000546 Td
+56. 741.4399999999999409 Td
 (6.3 Tests unitaires) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 371.1900000000000546 Td
+56. 715.8149999999999409 Td
 ( n p m   r u n   t e s t : u n i t  !’   9   e x é c u t i o n s ,   2   r é u s s i e s ,   7   é c h o u é e s   \( c o d e   d e   s o r t i e   1 \) .) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 346.2400000000000659 Td
-(Cas   ·   Attendu   ·   Observé   ·   Verdict   ·   Anomalie) Tj
+56. 690.8650000000000091 Td
+(Cas   ·   Observé \(l'attendu est au §5.5\)   ·   Verdict   ·   Anomalie) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 326.7400000000001228 Td
-(TC-01   ·   corps sans titre refusé   ·   validateTaskPayload renvoie true   ·   Échec   ·   B-02) Tj
+56. 671.3650000000000091 Td
+(TC-01   ·   validateTaskPayload renvoie true   ·   Échec   ·   B-02) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 307.2400000000001228 Td
-(TC-02   ·   priorité urgent refusée   ·   true   ·   Échec   ·   B-03) Tj
+56. 651.8650000000000091 Td
+(TC-02   ·   true pour une priorité urgent   ·   Échec   ·   B-03) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 287.7400000000001228 Td
-( T C - 0 3       ·       " m e d i u m "   s u r v i t   à   l a   c o n v e r s i o n       ·       P a t h . c a s t \( ' m e d i u m ' \)  !’   N a N       ·       É c h e c       ·       B - 0 1) Tj
+56. 632.3650000000000091 Td
+( T C - 0 3       ·       P a t h . c a s t \( ' m e d i u m ' \)  !’   N a N       ·       É c h e c       ·       B - 0 1) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 268.2400000000001228 Td
-(TC-04   ·   createdAt client ignoré   ·   document daté 2000-01-01   ·   Échec   ·   B-04) Tj
+56. 612.8650000000000091 Td
+(TC-04   ·   document daté 2000-01-01   ·   Échec   ·   B-04) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 248.7400000000001228 Td
-(TC-05   ·   hook réécrivant updatedAt   ·   aucun hook déclaré   ·   Échec   ·   B-06) Tj
+56. 593.3650000000000091 Td
+(TC-05   ·   aucun hook updatedAt déclaré   ·   Échec   ·   B-06) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 229.2400000000001228 Td
-(TC-06   ·   titre 12345 refusé   ·   true   ·   Échec   ·   B-15) Tj
+56. 573.8650000000000091 Td
+(TC-06   ·   true pour un titre 12345   ·   Échec   ·   B-15) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 209.7400000000001228 Td
-(TC-07   ·   description par défaut ""   ·   ""   ·   Réussi   ·   —) Tj
+56. 554.3650000000000091 Td
+(TC-07   ·   description = ""   ·   Réussi   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 190.2400000000001228 Td
-(TC-08   ·   message nommant title et priority   ·   aucun message   ·   Échec   ·   B-21) Tj
+56. 534.8650000000000091 Td
+(TC-08   ·   aucun message d'erreur   ·   Échec   ·   B-21) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 170.7400000000001228 Td
-(contrôle   ·   corps conforme accepté   ·   accepté   ·   Réussi   ·   —) Tj
+56. 515.3650000000000091 Td
+(contrôle   ·   corps conforme accepté   ·   Réussi   ·   —) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 145.2400000000001228 Td
+56. 489.8650000000000091 Td
 (Les trois premiers échecs ont la même cause : validateTaskPayload\(\) renvoie true en dur) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 129.2900000000000773 Td
+56. 473.9150000000000205 Td
 (\(utils/validation.js:2\). TC-03 isole B-01 : ce n'est pas la route qui perd la priorité, c'est le schéma qui) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 113.3400000000000318 Td
+56. 457.9650000000000318 Td
 (convertit "medium" en NaN.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 424.5150000000000432 Td
+(6.4 Tests d'intégration API) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 398.8900000000000432 Td
+( n p m   r u n   t e s t : i n t e g r a t i o n  !’   1 9   e x é c u t i o n s ,   5   r é u s s i e s ,   1 4   é c h o u é e s .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 373.9400000000000546 Td
+(Cas   ·   Observé \(l'attendu est au §5.5\)   ·   Verdict   ·   Anomalie) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 354.4400000000000546 Td
+(TC-09   ·   500 create failed, 0 doc   ·   Échec   ·   B-01, B-21) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 334.9400000000000546 Td
+(TC-10, TC-20   ·   201, 1 doc sans titre \(titre vide accepté\)   ·   Échec   ·   B-02) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 315.4400000000000546 Td
+(TC-11   ·   201 pour priority:999   ·   Échec   ·   B-03) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 295.9400000000000546 Td
+(TC-12   ·   createdAt écrasé, updatedAt inchangé   ·   Échec   ·   B-05, B-06) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 276.4400000000000546 Td
+(TC-13   ·   200, titre écrasé par ""   ·   Échec   ·   B-08) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 256.9400000000000546 Td
+(TC-14   ·   200 null sur id inconnu   ·   Échec   ·   B-09) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 237.4400000000000546 Td
+(TC-14b   ·   400 JSON sur id mal formé   ·   Réussi   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 217.9400000000000546 Td
+(TC-15   ·   204, 0 doc   ·   Réussi   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 198.4400000000000546 Td
+(TC-16   ·   200 Something went wrong   ·   Échec   ·   B-12, B-13) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 178.9400000000000546 Td
+(TC-17   ·   404 HTML   ·   Échec   ·   B-14) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 159.4400000000000546 Td
+(TC-18   ·   exactement les 3 _id   ·   Réussi   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 139.9400000000000546 Td
+(TC-19   ·   createdAt client stocké 2000-01-01   ·   Échec   ·   B-04) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 120.4400000000000546 Td
+(TC-21   ·   400 JSON sur id mal formé   ·   Réussi   ·   —) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 100.9400000000000546 Td
+(TC-30   ·   500, 0 doc   ·   Échec   ·   B-02, B-12) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 81.4400000000000546 Td
+(TC-31   ·   titre stocké à l'identique   ·   Réussi   ·   —) Tj
 ET
 BT
 /F1 8 Tf
@@ -5374,7 +5304,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(17 / 25) Tj
+(17 / 23) Tj
 ET
 endstream
 endobj
@@ -5388,255 +5318,248 @@ endobj
 endobj
 38 0 obj
 <<
-/Length 5722
+/Length 5671
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F2 12.5 Tf
-14.3749999999999982 TL
+/F1 10 Tf
+11.5 TL
 0. g
-56. 767.3899999999999864 Td
-(6.4 Tests d'intégration API) Tj
+56. 775.8899999999999864 Td
+(TC-32   ·   200 Something went wrong sur 200 ko   ·   Échec   ·   B-12) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 756.3899999999999864 Td
+(TC-33   ·   204, aucune suppression   ·   Échec   ·   B-10) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 736.8899999999999864 Td
+(TC-34   ·   204 \(succès mensonger\), document intact   ·   Échec   ·   B-11) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 741.7649999999999864 Td
-( n p m   r u n   t e s t : i n t e g r a t i o n  !’   1 9   e x é c u t i o n s ,   5   r é u s s i e s ,   1 4   é c h o u é e s .) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 716.8149999999999409 Td
-(Cas   ·   Attendu   ·   Observé   ·   Verdict   ·   Anomalie) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 697.3150000000000546 Td
-(TC-09   ·   201, medium, 1 doc   ·   500 create failed, 0 doc   ·   Échec   ·   B-01, B-21) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 677.8150000000000546 Td
-(TC-10   ·   400, 0 doc   ·   201, 1 doc sans titre   ·   Échec   ·   B-02) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 658.3150000000000546 Td
-(TC-20   ·   400, 0 doc   ·   201   ·   Échec   ·   B-02) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 638.8150000000000546 Td
-(TC-11   ·   400, 0 doc   ·   201   ·   Échec   ·   B-03) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 619.3150000000000546 Td
-(TC-12   ·   titre modifié, dates correctes   ·   createdAt écrasé, updatedAt inchangé   ·   Échec   ·   B-05, B-06) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 599.8150000000000546 Td
-(TC-13   ·   400, document intact   ·   200, titre écrasé par ""   ·   Échec   ·   B-08) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 580.3150000000000546 Td
-(TC-14   ·   404   ·   200 null   ·   Échec   ·   B-09) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 560.8150000000000546 Td
-(TC-14b   ·   400 JSON   ·   400 JSON   ·   Réussi   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 541.3150000000000546 Td
-(TC-15   ·   204, 0 doc   ·   204, 0 doc   ·   Réussi   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 521.8150000000000546 Td
-(TC-16   ·   400 JSON, 0 doc   ·   200 Something went wrong   ·   Échec   ·   B-12, B-13) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 502.3149999999999977 Td
-(TC-17   ·   404 JSON   ·   404 HTML   ·   Échec   ·   B-14) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 482.8149999999999977 Td
-(TC-18   ·   3 _id renvoyés   ·   conforme   ·   Réussi   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 463.3149999999999977 Td
-(TC-19   ·   createdAt ignoré   ·   stocké 2000-01-01   ·   Échec   ·   B-04) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 443.8149999999999977 Td
-(TC-21   ·   400 JSON   ·   400 JSON   ·   Réussi   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 424.3149999999999977 Td
-(TC-30   ·   400, 0 doc   ·   500, 0 doc   ·   Échec   ·   B-02, B-12) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 404.8149999999999977 Td
-(TC-31   ·   titre stocké tel quel   ·   stocké à l'identique   ·   Réussi   ·   —) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 385.3149999999999977 Td
-(TC-32   ·   413 ou 400   ·   200 Something went wrong   ·   Échec   ·   B-12) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 365.8149999999999977 Td
-(TC-33   ·   404, aucune suppression   ·   204, aucune suppression   ·   Échec   ·   B-10) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 346.3149999999999977 Td
-(TC-34   ·   500, document intact   ·   204 \(succès mensonger\)   ·   Échec   ·   B-11) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 320.8149999999999409 Td
+56. 711.3899999999999864 Td
 (Trois constats pour la correction : les erreurs d'entrée sont traitées comme des pannes serveur \(500) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 304.8650000000000091 Td
+56. 695.4400000000000546 Td
 (ou 200 au lieu de 400/413\) ; les routes ne distinguent pas « rien à faire » de « fait » \(200 null, 204) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 288.9149999999999636 Td
+56. 679.4900000000000091 Td
 (sur id inconnu\) ; une panne de suppression est présentée comme un succès.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 255.4649999999999181 Td
+56. 646.0399999999999636 Td
 (6.5 Tests end-to-end) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 229.8399999999999181 Td
+56. 620.4149999999999636 Td
 ( n p m   r u n   t e s t : e 2 e  !’   8   e x é c u t i o n s ,   0   r é u s s i e .   T r o i s   p l a n s   v é r i f i é s   :   i n t e r f a c e ,   b a s e ,   p e r s i s t a n c e   a p r è s) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 213.8899999999998727 Td
+56. 604.4650000000000318 Td
 (F5.) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 188.9399999999998272 Td
-(Cas   ·   Attendu   ·   Observé mesuré   ·   Verdict   ·   Anomalie) Tj
+56. 579.5150000000001 Td
+(Cas   ·   Observé mesuré \(l'attendu est au §5.5\)   ·   Verdict   ·   Anomalie) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 169.4399999999998272 Td
-(TC-22   ·   tâche en base affichée au chargement   ·   0 ligne pour 1 document   ·   Échec   ·   B-35) Tj
+56. 560.0150000000001 Td
+(TC-22   ·   0 ligne pour 1 document en base   ·   Échec   ·   B-35) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 149.9399999999998272 Td
-( T C - 2 3       ·       c r é a t i o n   v i s i b l e   e t   p e r s i s t a n t e       ·       l i g n e   a f f i c h é e ,   1  !’   1   d o c ,   0   l i g n e   a p r è s   F 5       ·       É c h e c       ·       B - 2 8 ,) Tj
+56. 540.5150000000001 Td
+( T C - 2 3       ·       l i g n e   a f f i c h é e ,   1  !’   1   d o c ,   0   l i g n e   a p r è s   F 5       ·       É c h e c       ·       B - 2 8 ,   B - 0 1 ,   B - 3 5) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 135.4399999999998272 Td
-(B-01, B-35) Tj
+56. 521.0150000000001 Td
+( T C - 2 4       ·       a u c u n e   e r r e u r ,   l i g n e s   1  !’   2 ,   d o c s   1  !’   1       ·       É c h e c       ·       B - 3 1 ,   B - 2 8) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 115.9399999999998272 Td
-( T C - 2 4       ·       e r r e u r ,   a u c u n e   l i g n e ,   a u c u n   d o c       ·       a u c u n e   e r r e u r ,   l i g n e s   1  !’   2 ,   d o c s   1  !’   1       ·       É c h e c       ·       B - 3 1 ,) Tj
+56. 501.5150000000000432 Td
+(TC-25   ·   base inchangée, 0 ligne après F5   ·   Échec   ·   B-29) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 101.4399999999998272 Td
-(B-28) Tj
+56. 482.0150000000000432 Td
+(TC-26   ·   document toujours en base, 1 ligne après F5   ·   Échec   ·   B-30) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 81.9399999999998272 Td
-(TC-25   ·   modification en base, visible après F5   ·   base inchangée, 0 ligne après F5   ·   Échec   ·   B-29) Tj
+56. 462.5150000000000432 Td
+(TC-27   ·   "Times New Roman", serif 12 px, rgb\(46,204,113\), libellés anglais   ·   Échec   ·   B-23, B-25, B-26,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 448.0150000000000432 Td
+(B-27) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 428.5150000000000432 Td
+( T C - 3 5       ·       l i g n e s   3  !’   0 ,   a u c u n   m e s s a g e       ·       É c h e c       ·       B - 3 2) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 409.0150000000000432 Td
+(TC-36   ·   Load failed toujours visible   ·   Échec   ·   B-33) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 383.5150000000000432 Td
+(TC-25 et TC-26 font passer B-29 et B-30 de « à confirmer » à reproduites : PUT /:index \(refusé,) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 367.5650000000000546 Td
+(400\) et GET sur l'_id — la ligne disparaît de l'écran, pas de la base. TC-35 et TC-36 font de même) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 351.6150000000000659 Td
+(pour B-32 et B-33 par interception réseau \(page.route\).) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 318.1650000000000773 Td
+(6.6 Performance) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 292.5400000000000773 Td
+(Protocole figé avant mesure \(§5.5\) : 200 requêtes, 10 simultanées, p95 < 200 ms en lecture, < 300) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 276.5900000000000318 Td
+(ms en écriture, taux d'erreur nul.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 251.6399999999999864 Td
+(Cas   ·   Jeu   ·   p50   ·   p95   ·   p99   ·   non-2xx   ·   Seuil   ·   Verdict) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 232.1399999999999864 Td
+(TC-28 GET   ·   100 tâches   ·   18,1 ms   ·   41,3 ms   ·   57,8 ms   ·   0 / 200   ·   < 200 ms   ·   Réussi \(4,8×\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 212.6399999999999864 Td
+(TC-29 POST   ·   200 créations   ·   12,8 ms   ·   19,7 ms   ·   40,2 ms   ·   0 / 200   ·   < 300 ms   ·   Réussi) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 198.1399999999999864 Td
+(\(15×\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 178.6399999999999864 Td
+(TC-29 état   ·   —   ·   —   ·   —   ·   —   ·   —   ·   200 docs   ·   Réussi : 200 / 200) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 153.1399999999999864 Td
+(Aucun défaut de performance : temps d'une lecture ou d'une écriture unique, sans amplification ; 41) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 137.1899999999999409 Td
+(ms de p95 reste très en dessous du budget d'affichage d'une seconde. La base étant en mémoire,) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 121.2399999999998954 Td
+(la mesure valide l'algorithme et le coût applicatif, pas les entrées-sorties disque d'un MongoDB réel) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 105.2899999999998499 Td
+(\(§7.5\).) Tj
 ET
 BT
 /F1 8 Tf
@@ -5669,7 +5592,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(18 / 25) Tj
+(18 / 23) Tj
 ET
 endstream
 endobj
@@ -5683,255 +5606,224 @@ endobj
 endobj
 40 0 obj
 <<
-/Length 5714
+/Length 4826
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 775.8899999999999864 Td
-(TC-26   ·   suppression effective   ·   document toujours en base, 1 ligne après F5   ·   Échec   ·   B-30) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(TC-27   ·   Arial 14 px, #007BFF, libellés FR   ·   "Times New Roman", serif 12 px, rgb\(46,204,113\), libellés) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 741.8899999999999864 Td
-(anglais   ·   Échec   ·   B-23, B-25, B-26, B-27) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 722.3899999999999864 Td
-( T C - 3 5       ·       e r r e u r   :   m e s s a g e   v i s i b l e ,   l i s t e   c o n s e r v é e       ·       l i g n e s   3  !’   0 ,   a u c u n   m e s s a g e       ·       É c h e c       ·       B - 3 2) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 702.8899999999999864 Td
-(TC-36   ·   erreur effacée après succès   ·   Load failed toujours visible   ·   Échec   ·   B-33) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 677.3899999999999864 Td
-(TC-25 et TC-26 font passer B-29 et B-30 de « à confirmer » à reproduites : PUT /:index \(refusé,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 661.4400000000000546 Td
-(400\) et GET sur l'_id — la ligne disparaît de l'écran, pas de la base. TC-35 et TC-36 font de même) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 645.4900000000000091 Td
-(pour B-32 et B-33 par interception réseau \(page.route\) : le corps d'erreur devient la liste, et error) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 629.5399999999999636 Td
-(n'est jamais remis à vide.) Tj
-ET
-BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 596.0900000000000318 Td
-(6.6 Performance) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 570.4650000000000318 Td
-(Protocole figé avant mesure \(§5.5\) : 200 requêtes, 10 simultanées, p95 < 200 ms en lecture, < 300) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 554.5150000000001 Td
-(ms en écriture, taux d'erreur nul.) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 529.5650000000000546 Td
-(Cas   ·   Jeu   ·   p50   ·   p95   ·   p99   ·   non-2xx   ·   Seuil   ·   Verdict) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 510.0650000000000546 Td
-(TC-28 GET   ·   100 tâches   ·   18,1 ms   ·   41,3 ms   ·   57,8 ms   ·   0 / 200   ·   < 200 ms   ·   Réussi \(4,8×\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 490.5650000000000546 Td
-(TC-29 POST   ·   200 créations   ·   12,8 ms   ·   19,7 ms   ·   40,2 ms   ·   0 / 200   ·   < 300 ms   ·   Réussi) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 476.0650000000000546 Td
-(\(15×\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 456.5650000000000546 Td
-(TC-29 état   ·   —   ·   —   ·   —   ·   —   ·   —   ·   200 docs   ·   Réussi : 200 / 200) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 431.0650000000000546 Td
-(Aucun défaut de performance : temps d'une lecture ou d'une écriture unique, sans amplification ; 41) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 415.1150000000000659 Td
-(ms de p95 reste très en dessous du budget d'affichage d'une seconde. La base étant en mémoire,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 399.1650000000000773 Td
-(la mesure valide l'algorithme et le coût applicatif, pas les entrées-sorties disque d'un MongoDB réel) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 383.2150000000000887 Td
-(\(§7.5\).) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 349.7650000000001 Td
+56. 767.3899999999999864 Td
 (6.7 Sécurité) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 325.1400000000001 Td
+56. 742.7649999999999864 Td
 (Cas   ·   Entrée   ·   Attendu   ·   Observé   ·   Verdict   ·   Anomalie) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 305.6400000000001 Td
+56. 723.2649999999999864 Td
 (TC-30   ·   title: {"$ne": null}   ·   400, 0 doc   ·   500, 0 doc   ·   Échec   ·   B-02, B-12) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 286.1400000000001 Td
+56. 703.7649999999999864 Td
 (TC-31   ·   title: "<script>alert\(1\)</script>"   ·   stocké en texte   ·   stocké à l'identique, rendu échappé par Vue ) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 271.6400000000001 Td
+56. 689.2649999999999864 Td
 ( ·   Réussi   ·   —) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 252.1400000000001 Td
+56. 669.7649999999999864 Td
 (TC-32   ·   corps de 200 ko   ·   413 ou 400   ·   200 Something went wrong   ·   Échec   ·   B-12) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 232.6400000000001 Td
+56. 650.2649999999999864 Td
 (TC-33   ·   DELETE id inconnu   ·   404, aucune suppression   ·   204, aucune suppression   ·   Échec   ·   B-10) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 207.1400000000001 Td
+56. 624.7649999999999864 Td
 (Aucune injection n'aboutit : le $ne est refusé par le transtypage Mongoose, le HTML est stocké et) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 191.1900000000000546 Td
+56. 608.8150000000000546 Td
 (affiché comme texte. La faiblesse est le contrat d'erreur : 500 ou 200 au lieu de 400, sans champ) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 175.2400000000000091 Td
+56. 592.8650000000000091 Td
 (fautif. Le refus de TC-30 est un effet du transtypage, pas d'une validation : il ne compte pas comme) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 159.2899999999999636 Td
+56. 576.9149999999999636 Td
 (une protection.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 125.8399999999999181 Td
+56. 543.4650000000000318 Td
 (6.8 Preuves) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 101.2149999999999181 Td
+56. 518.8400000000000318 Td
 (Preuve   ·   Fichier   ·   Contenu) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 81.7149999999999181 Td
+56. 499.3400000000000318 Td
 (P-16   ·   doc/e2e/TC-22listesans_clic.png   ·   liste vide alors qu'une tâche existe) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 479.8400000000000318 Td
+(P-17   ·   doc/e2e/TC-23tachefantome.png   ·   ligne affichée sans document en base) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 460.3400000000000318 Td
+(P-18   ·   doc/e2e/TC-24titrevide.png   ·   titre vide accepté, une ligne de plus) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 440.8400000000000318 Td
+(P-19   ·   doc/e2e/TC-27_styles.png   ·   boutons verts, police à empattements, [2], libellés anglais) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 421.3400000000000318 Td
+(P-20   ·   doc/e2e/TC-35erreurchargement.png   ·   liste vidée, aucun message) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 401.8400000000000318 Td
+(P-21   ·   doc/e2e/TC-36erreurpersistante.png   ·   Load failed encore affiché après succès) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 382.3400000000000318 Td
+(T-01   ·   doc/tracetestsunitaires.txt   ·   sortie brute des 9 tests unitaires) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 362.8400000000000318 Td
+(T-02   ·   doc/tracetestsintegration.txt   ·   sortie brute des 19 tests d'intégration) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 343.3400000000000318 Td
+(T-03   ·   doc/tracetestse2e.txt   ·   sortie brute des 8 scénarios E2E) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 323.8400000000000318 Td
+(T-04   ·   doc/trace_perf.txt   ·   protocole et percentiles) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 298.3400000000000318 Td
+(P-20 — un chargement en erreur vide la liste sans le dire) Tj
+ET
+BT
+/F3 9.5 Tf
+10.9249999999999989 TL
+0.353 0.376 0.42 rg
+139.4174999999999045 267.8899999999999864 Td
+(Figure 4 – Liste vidée après un GET en 500 : aucune ligne, aucun message) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 237.6150000000000091 Td
+(P-21 — le message d'erreur survit à un chargement réussi) Tj
+ET
+BT
+/F3 9.5 Tf
+10.9249999999999989 TL
+0.353 0.376 0.42 rg
+136.3299999999999557 207.1649999999999636 Td
+(Figure 5 – « Erreur : Load failed » encore affiché après un chargement réussi) Tj
+ET
+0.75 G
+56. 183.8899999999999864 m
+539.2799999999999727 183.8899999999999864 l
+S
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0. g
+56. 142.8899999999999864 Td
+(7. Résultats et analyse) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 109.0900000000000318 Td
+(7.1 Synthèse chiffrée) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 84.4650000000000318 Td
+(Niveau   ·   Exécutions   ·   Réussies   ·   Échouées   ·   Taux) Tj
 ET
 BT
 /F1 8 Tf
@@ -5964,7 +5856,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(19 / 25) Tj
+(19 / 23) Tj
 ET
 endstream
 endobj
@@ -5978,7 +5870,7 @@ endobj
 endobj
 42 0 obj
 <<
-/Length 4788
+/Length 5344
 >>
 stream
 0.200025 w
@@ -5988,214 +5880,245 @@ BT
 11.5 TL
 0. g
 56. 775.8899999999999864 Td
-(P-17   ·   doc/e2e/TC-23tachefantome.png   ·   ligne affichée sans document en base) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 756.3899999999999864 Td
-(P-18   ·   doc/e2e/TC-24titrevide.png   ·   titre vide accepté, une ligne de plus) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 736.8899999999999864 Td
-(P-19   ·   doc/e2e/TC-27_styles.png   ·   boutons verts, police à empattements, [2], libellés anglais) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 717.3899999999999864 Td
-(P-20   ·   doc/e2e/TC-35erreurchargement.png   ·   liste vidée, aucun message) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 697.8899999999999864 Td
-(P-21   ·   doc/e2e/TC-36erreurpersistante.png   ·   Load failed encore affiché après succès) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 678.3899999999999864 Td
-(T-01   ·   doc/tracetestsunitaires.txt   ·   sortie brute des 9 tests unitaires) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 658.8899999999999864 Td
-(T-02   ·   doc/tracetestsintegration.txt   ·   sortie brute des 19 tests d'intégration) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 639.3899999999999864 Td
-(T-03   ·   doc/tracetestse2e.txt   ·   sortie brute des 8 scénarios E2E) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 619.8899999999999864 Td
-(T-04   ·   doc/trace_perf.txt   ·   protocole et percentiles) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 594.3899999999999864 Td
-(P-20 — un chargement en erreur vide la liste sans le dire) Tj
-ET
-BT
-/F3 9.5 Tf
-10.9249999999999989 TL
-0.353 0.376 0.42 rg
-139.4174999999999045 563.9400000000000546 Td
-(Figure 4 – Liste vidée après un GET en 500 : aucune ligne, aucun message) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 533.6649999999999636 Td
-(P-21 — le message d'erreur survit à un chargement réussi) Tj
-ET
-BT
-/F3 9.5 Tf
-10.9249999999999989 TL
-0.353 0.376 0.42 rg
-136.3299999999999557 503.2150000000000318 Td
-(Figure 5 – « Erreur : Load failed » encore affiché après un chargement réussi) Tj
-ET
-0.75 G
-56. 479.9400000000000546 m
-539.2799999999999727 479.9400000000000546 l
-S
-BT
-/F2 14 Tf
-16.0999999999999979 TL
-0. g
-56. 438.9400000000000546 Td
-(7. Résultats et analyse) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 405.1400000000000432 Td
-(7.1 Synthèse chiffrée) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 380.5150000000000432 Td
-(Niveau   ·   Exécutions   ·   Réussies   ·   Échouées   ·   Taux) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 361.0150000000000432 Td
 (Unitaires   ·   9   ·   2   ·   7   ·   22 %) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 341.5150000000000432 Td
+56. 756.3899999999999864 Td
 (Intégration API   ·   19   ·   5   ·   14   ·   26 %) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 322.0149999999999864 Td
+56. 736.8899999999999864 Td
 (End-to-end   ·   8   ·   0   ·   8   ·   0 %) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 302.5149999999999864 Td
+56. 717.3899999999999864 Td
 (Performance   ·   2   ·   2   ·   0   ·   100 %) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 283.0149999999999864 Td
+56. 697.8899999999999864 Td
 (Total   ·   38   ·   9   ·   29   ·   24 %) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 257.5149999999999864 Td
+56. 672.3899999999999864 Td
 (Les 38 exécutions couvrent les 36 cas du plan ; deux sont rejoués en variante \(TC-03, TC-14b\)) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 241.5649999999999409 Td
+56. 656.4400000000000546 Td
 (pour distinguer une règle absente d'une règle mal appliquée.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 208.1149999999998954 Td
+56. 622.9900000000000091 Td
 (7.2 Anomalies confirmées par l'exécution) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 182.4899999999998954 Td
-(29 anomalies sur 30 sont reproduites, dont 28 par un test automatisé. Deux constats restent hors) Tj
+56. 597.3650000000000091 Td
+(29 anomalies sur 30 sont reproduites, dont 28 par un test automatisé. Les échecs se répartissent) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 166.5399999999998499 Td
-(exécution : B-34 \(repli sur l'index jamais atteint\) et le survol #0056b3 de B-23, lu dans le CSS.) Tj
+56. 581.4149999999999636 Td
+(ainsi : CR-1 par B-01, B-07, B-28 à B-30, B-35 ; CR-2 par B-02, B-03, B-08, B-15, B-31 ; CR-3 et) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 565.4650000000000318 Td
+(CR-6 par B-22 à B-27 ; CR-4 par B-05, B-09 à B-14, B-21, B-32 ; CR-5 par B-04 à B-06.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 539.5150000000001 Td
+(Deux constats restent hors exécution : B-34 \(repli sur l'index jamais atteint\) et le survol #0056b3 de) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 523.5650000000000546 Td
+(B-23, lu dans le CSS.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 490.1150000000000659 Td
+(7.3 Ce qui fonctionne) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 464.4900000000000659 Td
+(1.  la lecture — GET /api/tasks renvoie exactement les documents présents, quel que soit l'ordre) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 448.5400000000000773 Td
+(\(TC-18\), p95 41 ms sur 100 tâches ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 427.5900000000000887 Td
+(2.  la suppression nominale — 204 et document réellement retiré \(TC-15\) ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 406.6400000000001 Td
+( 3 .     l e   r e f u s   d ' u n   i d e n t i f i a n t   m a l   f o r m é   —   P U T / D E L E T E   / a b c  !’   4 0 0   J S O N   \( T C - 1 4 b ,   T C - 2 1 \)   ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 385.6900000000001114 Td
+(4.  le stockage d'un titre HTML — conservé en texte, rendu échappé : pas de XSS stockée) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 369.7400000000001228 Td
+(\(TC-31\).) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 336.2900000000001342 Td
+(7.4 Analyse par exigence) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 141.5899999999998045 Td
-(Exigence   ·   Anomalies   ·   Cas en échec) Tj
+56. 311.6650000000000773 Td
+(Exigence   ·   Verdict   ·   Justification mesurée) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 122.0899999999998045 Td
-( C R - 1   C R U D       ·       B - 0 1 ,   B - 0 7 ,   B - 2 8 ,   B - 2 9 ,   B - 3 0 ,   B - 3 5       ·       T C - 0 9 ,   1 2 ,   2 2  !’   2 6) Tj
+56. 292.1650000000000773 Td
+(CR-1 — CRUD complet   ·   Non satisfaite   ·   aucune création avec les données du contrat \(TC-09 : 500\) ;) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 102.5899999999998045 Td
-(CR-2 validation   ·   B-02, B-03, B-08, B-15, B-31   ·   TC-01, 02, 06, 10, 11, 13, 20, 24, 30) Tj
+56. 277.6650000000000773 Td
+(liste vide sans clic \(TC-22\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 83.0899999999998045 Td
-(CR-3 libellés   ·   B-26, B-27   ·   TC-27) Tj
+56. 258.1650000000000773 Td
+(CR-2 — validation   ·   Non satisfaite   ·   4 entrées invalides acceptées \(TC-10, 11, 13, 20\), validation) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 243.6650000000000773 Td
+(inopérante \(TC-01\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 224.1650000000000773 Td
+(CR-3 — interface en français   ·   Non satisfaite   ·   libellés anglais, priorité [2] \(TC-27\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 204.6650000000000773 Td
+(CR-4 — erreurs et statuts   ·   Non satisfaite   ·   200 sur JSON cassé, 404 HTML, 200 null et 204 sur id) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 190.1650000000000773 Td
+(inconnu \(TC-16, 17, 14, 33\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 170.6650000000000773 Td
+(CR-5 — dates serveur   ·   Non satisfaite   ·   createdAt accepté du client puis écrasé, updatedAt jamais) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 156.1650000000000773 Td
+(actualisé \(TC-19, 12\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 136.6650000000000773 Td
+(CR-6 — charte   ·   Non satisfaite   ·   police 12 px à empattements, boutons #2ecc71, erreurs sans fond) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 122.1650000000000773 Td
+(\(TC-27, P-13\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 96.6650000000000773 Td
+(Le produit n'est pas livrable : aucune exigence n'est satisfaite dans son ensemble. CR-1, CR-2 et) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 80.7150000000000318 Td
+(CR-5 en sont pourtant proches : il manque une validation, un schéma cohérent et un service qui) Tj
 ET
 BT
 /F1 8 Tf
@@ -6228,7 +6151,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(20 / 25) Tj
+(20 / 23) Tj
 ET
 endstream
 endobj
@@ -6242,255 +6165,238 @@ endobj
 endobj
 44 0 obj
 <<
-/Length 5315
+/Length 5265
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 775.8899999999999864 Td
-(CR-4 erreurs et statuts   ·   B-05, B-09, B-10, B-11, B-12, B-13, B-14, B-21, B-32   ·   TC-12, 14, 16, 17, 30,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 761.3899999999999864 Td
-(32, 33) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 741.8899999999999864 Td
-(CR-5 dates serveur   ·   B-04, B-05, B-06   ·   TC-04, 12, 19) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 722.3899999999999864 Td
-( C R - 6   c h a r t e       ·       B - 2 2  !’   B - 2 7       ·       T C - 2 7) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 689.3899999999999864 Td
-(7.3 Ce qui fonctionne) Tj
-ET
-BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 663.7649999999999864 Td
-(Quatre comportements résistent et ne demandent aucune correction :) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 637.8150000000000546 Td
-(1.  la lecture — GET /api/tasks renvoie exactement les documents présents, quel que soit l'ordre) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 621.8650000000000091 Td
-(\(TC-18\), p95 41 ms sur 100 tâches ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 600.9149999999999636 Td
-(2.  la suppression nominale — 204 et document réellement retiré \(TC-15\) ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 579.9650000000000318 Td
-( 3 .     l e   r e f u s   d ' u n   i d e n t i f i a n t   m a l   f o r m é   —   P U T / D E L E T E   / a b c  !’   4 0 0   J S O N   \( T C - 1 4 b ,   T C - 2 1 \)   ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 559.0150000000001 Td
-(4.  le stockage d'un titre HTML — conservé en texte, rendu échappé : pas de XSS stockée) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 543.0650000000000546 Td
-(\(TC-31\).) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 509.6150000000000659 Td
-(7.4 Analyse par exigence) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 484.9900000000000659 Td
-(Exigence   ·   Verdict   ·   Justification mesurée) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 465.4900000000000659 Td
-(CR-1 — CRUD complet   ·   Non satisfaite   ·   aucune création avec les données du contrat \(TC-09 : 500\) ;) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 450.9900000000000659 Td
-(liste vide sans clic \(TC-22\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 431.4900000000000659 Td
-(CR-2 — validation   ·   Non satisfaite   ·   4 entrées invalides acceptées \(TC-10, 11, 13, 20\), validation) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 416.9900000000000659 Td
-(inopérante \(TC-01\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 397.4900000000000659 Td
-(CR-3 — interface en français   ·   Non satisfaite   ·   libellés anglais, priorité [2] \(TC-27\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 377.9900000000000659 Td
-(CR-4 — erreurs et statuts   ·   Non satisfaite   ·   200 sur JSON cassé, 404 HTML, 200 null et 204 sur id) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 363.4900000000000659 Td
-(inconnu \(TC-16, 17, 14, 33\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 343.9900000000000659 Td
-(CR-5 — dates serveur   ·   Non satisfaite   ·   createdAt accepté du client puis écrasé, updatedAt jamais) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 329.4900000000001228 Td
-(actualisé \(TC-19, 12\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 309.9900000000001228 Td
-(CR-6 — charte   ·   Non satisfaite   ·   police 12 px à empattements, boutons #2ecc71, erreurs sans fond) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 295.4900000000001228 Td
-(\(TC-27, P-13\)) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 269.9900000000001228 Td
-(Le produit n'est pas livrable : aucune exigence n'est satisfaite dans son ensemble. CR-1, CR-2 et) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 254.0400000000000773 Td
-(CR-5 en sont pourtant proches : il manque une validation, un schéma cohérent et un service qui) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 238.0900000000000318 Td
+56. 774.8899999999999864 Td
 (respecte les dates \(§8\).) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 204.6399999999999864 Td
+56. 741.4399999999999409 Td
 (7.5 Limites des résultats) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 179.0149999999999864 Td
+70. 715.8149999999999409 Td
 (•  Base en mémoire : les mesures valident le coût applicatif, pas les entrées-sorties disque d'un) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 163.0649999999999409 Td
+70. 699.8650000000000091 Td
 (MongoDB réel.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 142.1149999999998954 Td
+70. 678.9149999999999636 Td
 (•  Navigateur unique : Chrome du poste, 1100 × 800 ; aucun test multi-navigateur ni mobile.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 121.1649999999998499 Td
+70. 657.9650000000000318 Td
 (•  Une anomalie non exécutée \(B-34\) : le repli sur l'index n'est jamais atteint.) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 100.2149999999998045 Td
+70. 637.0149999999999864 Td
 (•  Pas de non-régression possible tant que les corrections ne sont pas appliquées : la suite est) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 84.264999999999759 Td
+70. 621.0650000000000546 Td
 (rouge par construction.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 600.1150000000000091 Td
+(•  Pas d'intégration continue : commandes manuelles, reproductibilité liée au poste.) Tj
+ET
+0.75 G
+56. 581.1650000000000773 m
+539.2799999999999727 581.1650000000000773 l
+S
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0. g
+56. 540.1650000000000773 Td
+(8. Corrections et vérification) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 506.3650000000000659 Td
+(8.1 Principe) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 480.7400000000000659 Td
+(Les corrections sont proposées, non appliquées : l'application doit rester dans l'état défectueux du) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 464.7900000000000773 Td
+(§3 pour l'évaluation. Chaque correction est écrite au fichier et à la ligne, et la suite du §6 sert de) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 448.8400000000000887 Td
+(dispositif de vérification : une correction est acceptée quand ses cas passent au vert sans en faire) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 432.8900000000001 Td
+(échouer d'autres.) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 399.4400000000001114 Td
+(8.2 Corrections proposées) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 373.8150000000001114 Td
+(Lot 1 — données et contrat \(débloque CR-1, CR-2, CR-5\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 348.8650000000001228 Td
+(#   ·   Fichier   ·   Correction   ·   Cas vérifiés) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 329.3650000000001228 Td
+(C-01   ·   utils/validation.js   ·   retourner {ok:false, errors:[{field,message}]} : title texte non vide après trim,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 314.8650000000001228 Td
+( p r i o r i t y  "   l o w / m e d i u m / h i g h ,   r e f u s   d e s   t y p e s   n o n   t e x t u e l s       ·       T C - 0 1 ,   0 2 ,   0 6 ,   0 8) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 295.3650000000001228 Td
+(C-02   ·   models/task.js   ·   title requis et trim, priority en String avec enum, createdAt immutable   ·   TC-03,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 280.8650000000001228 Td
+(04, 09, 19) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 261.3650000000001228 Td
+(C-03   ·   models/task.js   ·   hooks pre\('save'\) et pre\('findOneAndUpdate'\) posant updatedAt   ·   TC-05, 12) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 241.8650000000001228 Td
+(C-04   ·   services/taskService.js   ·   retirer data.createdAt = new Date\(\)   ·   TC-12) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 222.3650000000001228 Td
+(C-05   ·   routes/tasks.js   ·   tester la validation et répondre 400 avec les champs fautifs ; PUT/DELETE sur id) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 207.8650000000001228 Td
+( i n c o n n u  !’   4 0 4       ·       T C - 0 9  !’   1 1 ,   1 3 ,   1 4 ,   2 0 ,   3 3) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 182.3650000000001228 Td
+(Lot 2 — contrat d'erreur \(débloque CR-4\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 157.4150000000000773 Td
+(#   ·   Fichier   ·   Correction   ·   Cas vérifiés) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 137.9150000000000773 Td
+(C-06   ·   server.js   ·   `res.status\(err.status \\   ·   \\   ·   500\)`, message générique côté client, détail en journal  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 123.4150000000000773 Td
+(·   TC-16, 30, 32) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 103.9150000000000773 Td
+( C - 0 7       ·       s e r v e r . j s       ·       e x p r e s s . j s o n \( { l i m i t : ' 1 0 0 k b ' } \)   +   h a n d l e r   e n t i t y . t o o . l a r g e  !’   4 1 3       ·       T C - 3 2) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 84.4150000000000773 Td
+(C-08   ·   server.js   ·   route finale 404 JSON après le routeur   ·   TC-17) Tj
 ET
 BT
 /F1 8 Tf
@@ -6523,7 +6429,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(21 / 25) Tj
+(21 / 23) Tj
 ET
 endstream
 endobj
@@ -6537,245 +6443,249 @@ endobj
 endobj
 46 0 obj
 <<
-/Length 5593
+/Length 5356
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 774.8899999999999864 Td
-(•  Pas d'intégration continue : commandes manuelles, reproductibilité liée au poste.) Tj
-ET
-0.75 G
-56. 755.9399999999999409 m
-539.2799999999999727 755.9399999999999409 l
-S
-BT
-/F2 14 Tf
-16.0999999999999979 TL
-0. g
-56. 714.9399999999999409 Td
-(8. Corrections et vérification) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 681.1399999999999864 Td
-(8.1 Principe) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 655.5149999999999864 Td
-(Les corrections sont proposées, non appliquées : l'application doit rester dans l'état défectueux du) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 639.5650000000000546 Td
-(§3 pour l'évaluation. Chaque correction est écrite au fichier et à la ligne, et la suite du §6 sert de) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 623.6150000000000091 Td
-(dispositif de vérification : une correction est acceptée quand ses cas passent au vert sans en faire) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 607.6649999999999636 Td
-(échouer d'autres.) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 574.2150000000000318 Td
-(8.2 Corrections proposées) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 548.5900000000000318 Td
-(Lot 1 — données et contrat \(débloque CR-1, CR-2, CR-5\)) Tj
-ET
-BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 523.6400000000001 Td
-(#   ·   Fichier   ·   Correction   ·   Cas vérifiés) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 504.1400000000000432 Td
-(C-01   ·   utils/validation.js   ·   retourner {ok:false, errors:[{field,message}]} : title texte non vide après trim,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 489.6400000000000432 Td
-( p r i o r i t y  "   l o w / m e d i u m / h i g h ,   r e f u s   d e s   t y p e s   n o n   t e x t u e l s       ·       T C - 0 1 ,   0 2 ,   0 6 ,   0 8) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 470.1400000000000432 Td
-(C-02   ·   models/task.js   ·   title requis et trim, priority en String avec enum, createdAt immutable   ·   TC-03,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 455.6400000000000432 Td
-(04, 09, 19) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 436.1400000000000432 Td
-(C-03   ·   models/task.js   ·   hooks pre\('save'\) et pre\('findOneAndUpdate'\) posant updatedAt   ·   TC-05, 12) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 416.6400000000000432 Td
-(C-04   ·   services/taskService.js   ·   retirer data.createdAt = new Date\(\)   ·   TC-12) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 397.1400000000000432 Td
-(C-05   ·   routes/tasks.js   ·   tester la validation et répondre 400 avec les champs fautifs ; PUT/DELETE sur id) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 382.6400000000000432 Td
-( i n c o n n u  !’   4 0 4       ·       T C - 0 9  !’   1 1 ,   1 3 ,   1 4 ,   2 0 ,   3 3) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 357.1400000000000432 Td
-(Lot 2 — contrat d'erreur \(débloque CR-4\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 332.1900000000000546 Td
-(#   ·   Fichier   ·   Correction   ·   Cas vérifiés) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 312.6900000000000546 Td
-(C-06   ·   server.js   ·   `res.status\(err.status \\   ·   \\   ·   500\)`, message générique côté client, détail en journal  ) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 298.1900000000000546 Td
-(·   TC-16, 30, 32) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 278.6900000000000546 Td
-( C - 0 7       ·       s e r v e r . j s       ·       e x p r e s s . j s o n \( { l i m i t : ' 1 0 0 k b ' } \)   +   h a n d l e r   e n t i t y . t o o . l a r g e  !’   4 1 3       ·       T C - 3 2) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 259.1900000000000546 Td
-(C-08   ·   server.js   ·   route finale 404 JSON après le routeur   ·   TC-17) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 239.6900000000000546 Td
+56. 775.8899999999999864 Td
 (C-09   ·   routes/tasks.js   ·   supprimer les try/catch locaux qui masquent la cause \(next\(e\)\)   ·   TC-09, 12, 16) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 214.1900000000000546 Td
+56. 750.3899999999999864 Td
 (Lot 3 — interface \(débloque CR-1, CR-3, CR-6\)) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 189.2400000000000091 Td
+56. 725.4399999999999409 Td
 (#   ·   Fichier   ·   Correction   ·   Cas vérifiés) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 169.7400000000000091 Td
+56. 705.9400000000000546 Td
 (C-10   ·   App.vue   ·   onMounted\(loadTasks\) ; vérifier res.ok avant d'affecter tasks.value   ·   TC-22, 35) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 150.2400000000000091 Td
+56. 686.4400000000000546 Td
 (C-11   ·   App.vue   ·   création non optimiste : attendre le 201, puis insérer la tâche renvoyée ; en cas) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 135.7400000000000091 Td
+56. 671.9400000000000546 Td
 (d'échec, erreur visible et saisie conservée   ·   TC-23, 24) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 116.2400000000000091 Td
+56. 652.4400000000000546 Td
 (C-12   ·   App.vue   ·   PUT /:id et DELETE /:id avec t._id, rafraîchir depuis l'API après succès   ·   TC-25, 26) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 96.7400000000000091 Td
+56. 632.9400000000000546 Td
 (C-13   ·   App.vue   ·   libellés FR \(« + Ajouter une tâche », « Afficher les tâches », « Modifier », « Supprimer) Tj
 ET
 BT
 /F1 10 Tf
 11.5 TL
 0. g
-56. 82.2400000000000091 Td
+56. 618.4400000000000546 Td
 (», « Enregistrer », « Annuler », « Aucune tâche pour le moment. »\), priorité en toutes lettres   ·   TC-27) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 598.9400000000000546 Td
+(C-14   ·   App.vue   ·   font-family: Arial, Roboto, sans-serif; font-size:14px, boutons #007BFF \(survol) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+56. 584.4400000000000546 Td
+(#0056b3\), erreurs #c1121f sur #ffeef0   ·   TC-27, 36) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 551.4400000000000546 Td
+(8.3 Protocole de vérification) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 525.8150000000000546 Td
+( 1 .     a p p l i q u e r   l e s   l o t s   d a n s   l ' o r d r e   1  !’   2  !’   3   ;   r e l a n c e r   l a   s u i t e   c o m p l è t e   a p r è s   c h a q u e   l o t   ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 504.8650000000000091 Td
+(2.  critère d'acceptation : aucun cas ne passe de réussi à échoué, et les cas de la colonne « Cas) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 488.9150000000000205 Td
+(vérifiés » passent au vert ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 467.9650000000000318 Td
+( 3 .     à   l a   f i n   :   n p m   t e s t  !’   2 8 / 2 8 ,   n p m   r u n   t e s t : e 2 e  !’   8 / 8 ,   n p m   r u n   p e r f  !’   2 / 2 ,   s o i t   3 8 / 3 8   e x é c u t i o n s   ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 447.0150000000000432 Td
+(4.  vérifier la charte sur capture en complément de TC-27 \(survol #0056b3 non mesurable en) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 431.0650000000000546 Td
+(headless\) ;) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+70. 410.1150000000000659 Td
+(5.  conserver les traces avant/après : preuve de non-régression.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 384.1650000000000773 Td
+(Estimation : lot 1 = 1 h, lot 2 = 30 min, lot 3 = 1 h 30, vérification = 30 min.) Tj
+ET
+0.75 G
+56. 365.2150000000000887 m
+539.2799999999999727 365.2150000000000887 l
+S
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0. g
+56. 324.2150000000000318 Td
+(9. Conclusion et bilan) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0. g
+56. 297.9150000000000773 Td
+(pas encore) Tj
+ET
+0.75 G
+56. 278.9650000000000318 m
+539.2799999999999727 278.9650000000000318 l
+S
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0. g
+56. 237.9650000000000318 Td
+(10. Annexes et fichiers remis) Tj
+ET
+BT
+/F2 12.5 Tf
+14.3749999999999982 TL
+0. g
+56. 204.1650000000000773 Td
+(10.1 Commandes de reproduction) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 174.5400000000000773 Td
+(cd TaskTimer_Bugged/backend && npm install) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 162.3900000000001 Td
+(npm run test:unit           # 9 tests, sans base) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 150.2400000000001228 Td
+(npm run test:integration    # 19 tests, base mémoire) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 138.0900000000001455 Td
+(node scripts/probe-api.mjs  # preuves P-02 à P-09) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 125.9400000000001683 Td
+(# pile complète \(3 terminaux\)) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 113.790000000000191 Td
+(node scripts/dev-memory-db.mjs) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 101.6400000000002137 Td
+(PORT=3000 node src/index.js) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 89.4900000000002365 Td
+(cd ../frontend && npm run dev -- --host 127.0.0.1) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0. g
+56. 77.3400000000002592 Td
+(cd ../backend && npm run test:e2e   # 8 cas dans Chrome) Tj
 ET
 BT
 /F1 8 Tf
@@ -6808,7 +6718,7 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(22 / 25) Tj
+(22 / 23) Tj
 ET
 endstream
 endobj
@@ -6822,612 +6732,70 @@ endobj
 endobj
 48 0 obj
 <<
-/Length 5496
+/Length 1723
 >>
 stream
 0.200025 w
 0.75 G
 BT
-/F1 10 Tf
-11.5 TL
+/F9 9 Tf
+10.3499999999999996 TL
 0. g
-56. 775.8899999999999864 Td
-(C-14   ·   App.vue   ·   font-family: Arial, Roboto, sans-serif; font-size:14px, boutons #007BFF \(survol) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 761.3899999999999864 Td
-(#0056b3\), erreurs #c1121f sur #ffeef0   ·   TC-27, 36) Tj
+56. 776.8899999999999864 Td
+(npm run perf                        # TC-28 et TC-29) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 728.3899999999999864 Td
-(8.3 Protocole de vérification) Tj
+56. 744.2400000000000091 Td
+(10.2 Environnement de référence) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 702.7649999999999864 Td
-( 1 .     a p p l i q u e r   l e s   l o t s   d a n s   l ' o r d r e   1  !’   2  !’   3   ;   r e l a n c e r   l a   s u i t e   c o m p l è t e   a p r è s   c h a q u e   l o t   ;) Tj
+56. 718.6150000000000091 Td
+(Node.js 24.18.0, mongoose 8.24.11, Express 4.22.3, mongodb-memory-server 11.4.0, supertest) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-70. 681.8150000000000546 Td
-(2.  critère d'acceptation : aucun cas ne passe de réussi à échoué, et les cas de la colonne « Cas) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 665.8650000000000091 Td
-(vérifiés » passent au vert ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 644.9149999999999636 Td
-( 3 .     à   l a   f i n   :   n p m   t e s t  !’   2 8 / 2 8 ,   n p m   r u n   t e s t : e 2 e  !’   8 / 8 ,   n p m   r u n   p e r f  !’   2 / 2 ,   s o i t   3 8 / 3 8   e x é c u t i o n s   ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 623.9650000000000318 Td
-(4.  vérifier la charte sur capture en complément de TC-27 \(survol #0056b3 non mesurable en) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 608.0150000000001 Td
-(headless\) ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 587.0650000000000546 Td
-(5.  conserver les traces avant/après : preuve de non-régression.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 561.1150000000000091 Td
-(Estimation : lot 1 = 1 h, lot 2 = 30 min, lot 3 = 1 h 30, vérification = 30 min.) Tj
-ET
-0.75 G
-56. 542.1650000000000773 m
-539.2799999999999727 542.1650000000000773 l
-S
-BT
-/F2 14 Tf
-16.0999999999999979 TL
-0. g
-56. 501.1650000000000773 Td
-(9. Conclusion et bilan) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 474.8650000000000659 Td
-(TaskTimer n'est pas livrable en l'état. Sur 30 anomalies, 2 sont bloquantes : avec les données du) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 458.9150000000000773 Td
-(contrat, aucune création ni modification n'aboutit \(500\). Autour, la validation est inopérante, les) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 442.9650000000000887 Td
-(dates serveur ne sont pas respectées, les statuts d'erreur sont faux et l'interface ne reflète ni la) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 427.0150000000001 Td
-(base ni la charte.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 401.0650000000001114 Td
-(Les tests du §6 confirment 29 anomalies sur 30 ; une seule reste à confirmer. Le bilan n'est pas) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 385.1150000000001228 Td
-(exhaustif, il est traçable : chaque verdict renvoie à un cas, une trace et un fichier.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 359.1650000000001342 Td
-(Ce qui fonctionne : la lecture est correcte et rapide \(p95 41 ms sur 100 tâches\), la suppression) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 343.2150000000001455 Td
-(nominale est effective, les identifiants mal formés sont refusés en 400, aucune injection ni XSS n'a) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 327.2650000000002137 Td
-(abouti. Les défauts sont concentrés : un schéma, une fonction de validation, un service et quelques) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 311.3150000000001683 Td
-(gestionnaires d'erreur expliquent la majorité des échecs.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 285.3650000000001228 Td
-(Trois enseignements :) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 259.4150000000000773 Td
-(1.  la preuve avant le verdict — B-29 et B-30 ne sont devenues des anomalies qu'après) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 243.4650000000000318 Td
-(exécution, et deux formulations ont dû être corrigées par la mesure \(B-12, B-15\) ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 222.5149999999999864 Td
-(2.  un test qui échoue doit échouer pour la bonne raison — TC-30 a d'abord échoué à cause de) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 206.5649999999999409 Td
-(B-01 ;) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 185.6149999999998954 Td
-(3.  un seuil se fixe avant la mesure — le protocole de performance n'a pas bougé, même quand) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-70. 169.6649999999998499 Td
-(l'outil prévu a dû être remplacé.) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 143.7149999999998045 Td
-(Perspectives : appliquer les trois lots du §8, brancher la suite dans une intégration continue,) Tj
-ET
-BT
-/F1 11 Tf
-12.6499999999999986 TL
-0. g
-56. 127.764999999999759 Td
-(trancher B-34 par un test de liste sans _id, ajouter un test de charge sur MongoDB réel.) Tj
-ET
-0.75 G
-56. 108.8149999999997135 m
-539.2799999999999727 108.8149999999997135 l
-S
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-56. 807.8899999999999864 Td
-(ETML) Tj
-ET
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-434.7999999999999545 807.8899999999999864 Td
-(Rapport de test — TaskTimer) Tj
-ET
-0.8 0.82 0.85 RG
-0.5 w
-56. 799.8899999999999864 m
-539.2799999999999727 799.8899999999999864 l
-S
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-56. 34. Td
-(Oleksandr Borodkin – Grp3d) Tj
-ET
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-514.9599999999999227 34. Td
-(23 / 25) Tj
-ET
-endstream
-endobj
-49 0 obj
-<</Type /Page
-/Parent 1 0 R
-/Resources 2 0 R
-/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
-/Contents 50 0 R
->>
-endobj
-50 0 obj
-<<
-/Length 4400
->>
-stream
-0.200025 w
-0.75 G
-BT
-/F2 14 Tf
-16.0999999999999979 TL
-0. g
-56. 761.8899999999999864 Td
-(10. Annexes et fichiers remis) Tj
+56. 702.6649999999999636 Td
+(7.3.2, playwright-core 1.65.2 ; Chrome du poste 1100 × 800 sous Windows 11, Git Bash.) Tj
 ET
 BT
 /F2 12.5 Tf
 14.3749999999999982 TL
 0. g
-56. 728.0900000000000318 Td
-(10.1 Livrables) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 703.4649999999999181 Td
-(Fichier   ·   Contenu) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 683.9649999999999181 Td
-(doc/rapport.md   ·   ce rapport \(sections 1 à 10\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 664.4649999999999181 Td
-(TESTING.md   ·   concept, stratégie et plan condensés) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 644.9649999999999181 Td
-(doc/traceapiP-02_P-09.txt   ·   trace brute des appels API P-02 à P-09) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 625.4649999999999181 Td
-(doc/tracetestsunitaires.txt   ·   sortie brute — 9 tests) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 605.9649999999999181 Td
-(doc/tracetestsintegration.txt   ·   sortie brute — 19 tests) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 586.4649999999999181 Td
-(doc/tracetestse2e.txt   ·   sortie brute — 8 cas E2E) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 566.9649999999999181 Td
-(doc/trace_perf.txt   ·   protocole et percentiles) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 547.4649999999999181 Td
-(doc/interface_fixed.png, doc/P-10…P-15*.png   ·   captures P-01 et P-10 à P-15) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 527.9649999999999181 Td
-(doc/e2e/TC-*.png   ·   captures E2E \(P-16 à P-21\)) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 508.464999999999975 Td
-(TaskTimer_Bugged/backend/tests/ et scripts/   ·   suite de tests et scripts \(probe-api.mjs, dev-memory-db.mjs,) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 493.964999999999975 Td
-(perf.mjs\)) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 460.964999999999975 Td
-(10.2 Commandes de reproduction) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 431.339999999999975 Td
-(cd TaskTimer_Bugged/backend) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 419.1899999999999977 Td
-(npm install) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 407.0400000000000205 Td
-(npm run test:unit           # 9 tests, sans base) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 394.8900000000000432 Td
-(npm run test:integration    # 19 tests, base mémoire) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 382.7400000000000659 Td
-(node scripts/probe-api.mjs  # preuves P-02 à P-09) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 370.5900000000000887 Td
-(# pile complète \(3 terminaux\)) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 358.4400000000001114 Td
-(node scripts/dev-memory-db.mjs) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 346.2900000000001342 Td
-(PORT=3000 node src/index.js) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 334.1400000000001569 Td
-(cd ../frontend && npm run dev -- --host 127.0.0.1) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 321.9900000000001228 Td
-(cd ../backend) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 309.8400000000001455 Td
-(npm run test:e2e            # 8 cas dans Chrome) Tj
-ET
-BT
-/F9 9 Tf
-10.3499999999999996 TL
-0. g
-56. 297.6900000000001683 Td
-(npm run perf                # TC-28 et TC-29) Tj
-ET
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 265.040000000000191 Td
-(10.3 Environnement de référence) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 240.415000000000191 Td
-(Élément   ·   Version) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 220.915000000000191 Td
-(Node.js   ·   24.18.0) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 201.415000000000191 Td
-(mongoose / Express   ·   8.24.11 / 4.22.3) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 181.915000000000191 Td
-(mongodb-memory-server   ·   11.4.0) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 162.415000000000191 Td
-(supertest / playwright-core   ·   7.3.2 / 1.65.2) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 142.915000000000191 Td
-(Navigateur   ·   Chrome du poste, 1100 × 800) Tj
-ET
-BT
-/F1 10 Tf
-11.5 TL
-0. g
-56. 123.415000000000191 Td
-(Système   ·   Windows 11, Git Bash) Tj
-ET
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-56. 807.8899999999999864 Td
-(ETML) Tj
-ET
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-434.7999999999999545 807.8899999999999864 Td
-(Rapport de test — TaskTimer) Tj
-ET
-0.8 0.82 0.85 RG
-0.5 w
-56. 799.8899999999999864 m
-539.2799999999999727 799.8899999999999864 l
-S
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-56. 34. Td
-(Oleksandr Borodkin – Grp3d) Tj
-ET
-BT
-/F1 8 Tf
-9.1999999999999993 TL
-0.51 0.533 0.58 rg
-514.9599999999999227 34. Td
-(24 / 25) Tj
-ET
-endstream
-endobj
-51 0 obj
-<</Type /Page
-/Parent 1 0 R
-/Resources 2 0 R
-/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
-/Contents 52 0 R
->>
-endobj
-52 0 obj
-<<
-/Length 1151
->>
-stream
-0.200025 w
-0.75 G
-BT
-/F2 12.5 Tf
-14.3749999999999982 TL
-0. g
-56. 767.3899999999999864 Td
-(10.4 Journal de travail) Tj
+56. 669.2150000000000318 Td
+(10.3 Journal de travail) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 741.7649999999999864 Td
+56. 643.5900000000000318 Td
 (Le détail des séances \(dates, durées, tâches, difficultés\) est tenu dans le journal de travail du) Tj
 ET
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 725.8149999999999409 Td
+56. 627.6399999999999864 Td
 (module ; ce rapport n'en reprend que les résultats.) Tj
 ET
 0.75 G
-56. 706.8650000000000091 m
-539.2799999999999727 706.8650000000000091 l
+56. 608.6900000000000546 m
+539.2799999999999727 608.6900000000000546 l
 S
 BT
 /F1 11 Tf
 12.6499999999999986 TL
 0. g
-56. 678.8650000000000091 Td
-(Fin du rapport — version v1.2, 2 décembre 2026.) Tj
+56. 580.6900000000000546 Td
+(Fin du rapport — version v1.4, 11 décembre 2026.) Tj
 ET
 BT
 /F1 8 Tf
@@ -7460,17 +6828,17 @@ BT
 9.1999999999999993 TL
 0.51 0.533 0.58 rg
 514.9599999999999227 34. Td
-(25 / 25) Tj
+(23 / 23) Tj
 ET
 endstream
 endobj
 1 0 obj
 <</Type /Pages
-/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R ]
-/Count 25
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R ]
+/Count 23
 >>
 endobj
-53 0 obj
+49 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica
@@ -7480,7 +6848,7 @@ endobj
 /LastChar 255
 >>
 endobj
-54 0 obj
+50 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-Bold
@@ -7490,7 +6858,7 @@ endobj
 /LastChar 255
 >>
 endobj
-55 0 obj
+51 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-Oblique
@@ -7500,7 +6868,7 @@ endobj
 /LastChar 255
 >>
 endobj
-56 0 obj
+52 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-BoldOblique
@@ -7510,7 +6878,7 @@ endobj
 /LastChar 255
 >>
 endobj
-57 0 obj
+53 0 obj
 <<
 /Type /Font
 /BaseFont /Courier
@@ -7520,7 +6888,7 @@ endobj
 /LastChar 255
 >>
 endobj
-58 0 obj
+54 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-Bold
@@ -7530,7 +6898,7 @@ endobj
 /LastChar 255
 >>
 endobj
-59 0 obj
+55 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-Oblique
@@ -7540,7 +6908,7 @@ endobj
 /LastChar 255
 >>
 endobj
-60 0 obj
+56 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-BoldOblique
@@ -7550,7 +6918,7 @@ endobj
 /LastChar 255
 >>
 endobj
-61 0 obj
+57 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Roman
@@ -7560,7 +6928,7 @@ endobj
 /LastChar 255
 >>
 endobj
-62 0 obj
+58 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Bold
@@ -7570,7 +6938,7 @@ endobj
 /LastChar 255
 >>
 endobj
-63 0 obj
+59 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Italic
@@ -7580,7 +6948,7 @@ endobj
 /LastChar 255
 >>
 endobj
-64 0 obj
+60 0 obj
 <<
 /Type /Font
 /BaseFont /Times-BoldItalic
@@ -7590,7 +6958,7 @@ endobj
 /LastChar 255
 >>
 endobj
-65 0 obj
+61 0 obj
 <<
 /Type /Font
 /BaseFont /ZapfDingbats
@@ -7599,7 +6967,7 @@ endobj
 /LastChar 255
 >>
 endobj
-66 0 obj
+62 0 obj
 <<
 /Type /Font
 /BaseFont /Symbol
@@ -7608,7 +6976,7 @@ endobj
 /LastChar 255
 >>
 endobj
-67 0 obj
+63 0 obj
 <<
 /Type /XObject
 /Subtype /Image
@@ -7682,33 +7050,33 @@ endobj
 <<
 /ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
 /Font <<
-/F1 53 0 R
-/F2 54 0 R
-/F3 55 0 R
-/F4 56 0 R
-/F5 57 0 R
-/F6 58 0 R
-/F7 59 0 R
-/F8 60 0 R
-/F9 61 0 R
-/F10 62 0 R
-/F11 63 0 R
-/F12 64 0 R
-/F13 65 0 R
-/F14 66 0 R
+/F1 49 0 R
+/F2 50 0 R
+/F3 51 0 R
+/F4 52 0 R
+/F5 53 0 R
+/F6 54 0 R
+/F7 55 0 R
+/F8 56 0 R
+/F9 57 0 R
+/F10 58 0 R
+/F11 59 0 R
+/F12 60 0 R
+/F13 61 0 R
+/F14 62 0 R
 >>
 /XObject <<
-/I0 67 0 R
+/I0 63 0 R
 >>
 >>
 endobj
-68 0 obj
+64 0 obj
 <<
 /Producer (jsPDF 2.5.2)
-/CreationDate (D:20261209114754+01'00')
+/CreationDate (D:20261211151851+01'00')
 >>
 endobj
-69 0 obj
+65 0 obj
 <<
 /Type /Catalog
 /Pages 1 0 R
@@ -7717,84 +7085,80 @@ endobj
 >>
 endobj
 xref
-0 70
+0 66
 0000000000 65535 f 
-0000146787 00000 n 
-0000164442 00000 n 
+0000134998 00000 n 
+0000152639 00000 n 
 0000000015 00000 n 
 0000000152 00000 n 
 0000000771 00000 n 
 0000000908 00000 n 
-0000020143 00000 n 
-0000020280 00000 n 
-0000025282 00000 n 
-0000025420 00000 n 
-0000030209 00000 n 
-0000030348 00000 n 
-0000035644 00000 n 
-0000035783 00000 n 
-0000041066 00000 n 
-0000041205 00000 n 
-0000046631 00000 n 
-0000046770 00000 n 
-0000054034 00000 n 
-0000054173 00000 n 
-0000060200 00000 n 
-0000060339 00000 n 
-0000066281 00000 n 
-0000066420 00000 n 
-0000071458 00000 n 
-0000071597 00000 n 
-0000077776 00000 n 
-0000077915 00000 n 
-0000083407 00000 n 
-0000083546 00000 n 
-0000089079 00000 n 
-0000089218 00000 n 
-0000095425 00000 n 
-0000095564 00000 n 
-0000101514 00000 n 
-0000101653 00000 n 
-0000107072 00000 n 
-0000107211 00000 n 
-0000112986 00000 n 
-0000113125 00000 n 
-0000118892 00000 n 
-0000119031 00000 n 
-0000123872 00000 n 
-0000124011 00000 n 
-0000129379 00000 n 
-0000129518 00000 n 
-0000135164 00000 n 
-0000135303 00000 n 
-0000140852 00000 n 
-0000140991 00000 n 
-0000145444 00000 n 
-0000145583 00000 n 
-0000147010 00000 n 
-0000147136 00000 n 
-0000147267 00000 n 
-0000147401 00000 n 
-0000147539 00000 n 
-0000147663 00000 n 
-0000147792 00000 n 
-0000147924 00000 n 
-0000148060 00000 n 
-0000148188 00000 n 
-0000148315 00000 n 
-0000148444 00000 n 
-0000148577 00000 n 
-0000148679 00000 n 
-0000148775 00000 n 
-0000164706 00000 n 
-0000164792 00000 n 
+0000020144 00000 n 
+0000020281 00000 n 
+0000024837 00000 n 
+0000024975 00000 n 
+0000029667 00000 n 
+0000029806 00000 n 
+0000034740 00000 n 
+0000034879 00000 n 
+0000039759 00000 n 
+0000039898 00000 n 
+0000046041 00000 n 
+0000046180 00000 n 
+0000053269 00000 n 
+0000053408 00000 n 
+0000059289 00000 n 
+0000059428 00000 n 
+0000065536 00000 n 
+0000065675 00000 n 
+0000070945 00000 n 
+0000071084 00000 n 
+0000076607 00000 n 
+0000076746 00000 n 
+0000081942 00000 n 
+0000082081 00000 n 
+0000088232 00000 n 
+0000088371 00000 n 
+0000094281 00000 n 
+0000094420 00000 n 
+0000100366 00000 n 
+0000100505 00000 n 
+0000105661 00000 n 
+0000105800 00000 n 
+0000111524 00000 n 
+0000111663 00000 n 
+0000116542 00000 n 
+0000116681 00000 n 
+0000122078 00000 n 
+0000122217 00000 n 
+0000127535 00000 n 
+0000127674 00000 n 
+0000133083 00000 n 
+0000133222 00000 n 
+0000135207 00000 n 
+0000135333 00000 n 
+0000135464 00000 n 
+0000135598 00000 n 
+0000135736 00000 n 
+0000135860 00000 n 
+0000135989 00000 n 
+0000136121 00000 n 
+0000136257 00000 n 
+0000136385 00000 n 
+0000136512 00000 n 
+0000136641 00000 n 
+0000136774 00000 n 
+0000136876 00000 n 
+0000136972 00000 n 
+0000152903 00000 n 
+0000152989 00000 n 
 trailer
 <<
-/Size 70
-/Root 69 0 R
-/Info 68 0 R
-/ID [ <A096C567844DA9ACD057F8494D74B911> <A096C567844DA9ACD057F8494D74B911> ]
+/Size 66
+/Root 65 0 R
+/Info 64 0 R
+/ID [ <A481CCA00D81087EE5446FFA087C9756> <A481CCA00D81087EE5446FFA087C9756> ]
 >>
 startxref
-164896
+153093
 %%EOF
