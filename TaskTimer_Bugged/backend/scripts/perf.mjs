@@ -69,7 +69,7 @@ function resume(nom, { latences, non2xx }, seuil) {
 // --- TC-28 : lecture d'une liste de 100 tâches ---
 await Task.deleteMany({});
 await Task.insertMany(
-  Array.from({ length: 100 }, (_, i) => ({ title: `Tâche ${i + 1}`, priority: 1 + (i % 3), description: '' }))
+  Array.from({ length: 100 }, (_, i) => ({ title: `Tâche ${i + 1}`, priority: ['low', 'medium', 'high'][i % 3], description: '' }))
 );
 console.log(`jeu de données : ${await Task.countDocuments()} tâches en base`);
 const okLecture = resume('TC-28 GET /api/tasks (100 tâches)', await charge('GET', '/api/tasks'), SEUIL_LECTURE);
@@ -78,7 +78,7 @@ const okLecture = resume('TC-28 GET /api/tasks (100 tâches)', await charge('GET
 await Task.deleteMany({});
 const okEcriture = resume(
   'TC-29 POST /api/tasks (200 créations)',
-  await charge('POST', '/api/tasks', (i) => JSON.stringify({ title: `Perf ${i}`, priority: 2 })),
+  await charge('POST', '/api/tasks', (i) => JSON.stringify({ title: `Perf ${i}`, priority: 'medium' })),
   SEUIL_ECRITURE
 );
 const crees = await Task.countDocuments();

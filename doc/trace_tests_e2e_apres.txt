@@ -1,0 +1,10 @@
+OK    TC-22 — liste affichée au chargement, sans clic :: 1 ligne(s) affichée(s) pour 1 document(s) en base
+OK    TC-23 — création visible, persistée en base et après F5 :: ligne affichée 1, documents 1→2, après F5 1 (lignes UI avant 1)
+OK    TC-24 — titre vide : message d’erreur, aucune ligne, aucun document :: erreur visible true, lignes 2→2, documents 2→2
+OK    TC-25 — modification enregistrée en base et affichée après F5 :: titre en base « [E2E] modifié », ligne après F5 1
+OK    TC-26 — suppression effective en base et après F5 :: document encore en base false, ligne après F5 0
+OK    TC-27 — charte : famille Arial/Roboto 14 px, bouton #007BFF :: police Arial, Roboto, sans-serif 14px, fond bouton rgb(0, 123, 255), libellés ["Afficher les tâches","+ Ajouter une tâche","Modifier","Supprimer","Modifier","Supprimer","Modifier","Supprimer"]
+OK    TC-35 — erreur de chargement : message visible, liste conservée :: lignes 4→4, message d’erreur visible true
+OK    TC-36 — message d’erreur effacé après un chargement réussi :: message après échec « Erreur : serveur injoignable », encore visible après succès false
+
+E2E : 8/8 réussi(s) — captures dans C:\Users\pi41dcg\Documents\GitHub\450-tests\doc\e2e_apres

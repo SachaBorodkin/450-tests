@@ -19,7 +19,6 @@
 **Fin :** 2026-12-23
 
 <!-- /page de garde -->
-
 ## Sommaire
 
 | Section |
@@ -583,6 +582,10 @@ Protocole figé avant mesure (§5.5) : 200 requêtes, 10 simultanées, p95 < 200
 | T-02 | `doc/trace_tests_integration.txt` | sortie brute des 19 tests d'intégration |
 | T-03 | `doc/trace_tests_e2e.txt` | sortie brute des 8 scénarios E2E |
 | T-04 | `doc/trace_perf.txt` | protocole et percentiles |
+| T-05 | `doc/trace_tests_unitaires_apres.txt` | sortie brute après correction — 9 tests |
+| T-06 | `doc/trace_tests_integration_apres.txt` | sortie brute après correction — 19 tests |
+| T-07 | `doc/trace_tests_e2e_apres.txt` | sortie brute après correction — 8 cas E2E |
+| T-08 | `doc/trace_perf_apres.txt` | protocole et percentiles après correction |
 
 **P-20 — un chargement en erreur vide la liste sans le dire**
 
@@ -648,9 +651,9 @@ Le produit **n'est pas livrable** : aucune exigence n'est satisfaite dans son en
 
 ### 8.1 Principe
 
-Les corrections sont **proposées, non appliquées** : l'application doit rester dans l'état défectueux du §3 pour l'évaluation. Chaque correction est écrite au fichier et à la ligne, et la suite du §6 sert de **dispositif de vérification** : une correction est acceptée quand ses cas passent au vert sans en faire échouer d'autres.
+Les corrections sont **appliquées et vérifiées** : les trois lots ci-dessous sont dans le code, et la suite du §6 sert de **dispositif de vérification**. Une correction est acceptée quand ses cas passent au vert sans en faire échouer d'autres. Les résultats avant correction restent ceux du §6 et du §7 ; les preuves après correction sont les traces `*_apres.txt` et les captures `doc/e2e_apres/`.
 
-### 8.2 Corrections proposées
+### 8.2 Corrections appliquées
 
 **Lot 1 — données et contrat (débloque CR-1, CR-2, CR-5)**
 
@@ -681,27 +684,62 @@ Les corrections sont **proposées, non appliquées** : l'application doit rester
 | C-13 | `App.vue` | libellés FR (« + Ajouter une tâche », « Afficher les tâches », « Modifier », « Supprimer », « Enregistrer », « Annuler », « Aucune tâche pour le moment. »), priorité en toutes lettres | TC-27 |
 | C-14 | `App.vue` | `font-family: Arial, Roboto, sans-serif; font-size:14px`, boutons `#007BFF` (survol `#0056b3`), erreurs `#c1121f` sur `#ffeef0` | TC-27, 36 |
 
-### 8.3 Protocole de vérification
+### 8.3 Résultats après correction
 
-1. appliquer les lots dans l'ordre 1 → 2 → 3 ; relancer la suite complète après chaque lot ;
+| Niveau | Avant | Après | Trace après |
+|---|---|---|---|
+| Unitaires (9) | 2/9 | **9/9** | `doc/trace_tests_unitaires_apres.txt` |
+| Intégration API (19) | 5/19 | **19/19** | `doc/trace_tests_integration_apres.txt` |
+| End-to-end (8) | 0/8 | **8/8** | `doc/trace_tests_e2e_apres.txt`, captures `doc/e2e_apres/` |
+| Performance (2) | 2/2 | **2/2** | `doc/trace_perf_apres.txt` |
+| **Total (38)** | **9/38** | **38/38** | |
+
+Aucun cas ne passe de réussi à échoué. Détails : `createdAt` porte `immutable: true` et un setter serveur qui ignore la valeur du client (TC-04, TC-19) ; `updatedAt` est posé par les hooks `save` et `findOneAndUpdate` (TC-05, TC-12) ; la suppression attend la promesse avant `.toObject()` (TC-34). Trois ajustements de test, sans changer aucun attendu : les jeux de données d'intégration et E2E utilisent la priorité texte du contrat, les sélecteurs E2E utilisent les libellés français, TC-22 crée une tâche avant la mesure et TC-27 mesure le bouton sans survol. Le survol `#0056b3` reste lu dans le CSS, non mesuré en headless.
+
+### 8.4 Protocole de vérification
+
+1. appliquer les lots dans l'ordre 1 → 2 → 3 ;
 2. critère d'acceptation : **aucun cas ne passe de réussi à échoué**, et les cas de la colonne « Cas vérifiés » passent au vert ;
-3. à la fin : `npm test` → **28/28**, `npm run test:e2e` → **8/8**, `npm run perf` → **2/2**, soit **38/38** exécutions ;
-4. vérifier la charte sur capture en complément de TC-27 (survol `#0056b3` non mesurable en headless) ;
+3. relancer `npm test`, `npm run test:e2e` (pile démarrée) et `npm run perf` ;
+4. vérifier la charte sur capture en complément de TC-27 ;
 5. conserver les traces avant/après : preuve de non-régression.
-
-Estimation : lot 1 = 1 h, lot 2 = 30 min, lot 3 = 1 h 30, vérification = 30 min.
 
 ---
 
 ## 9. Conclusion et bilan
 
-pas encore
+TaskTimer **n'est pas livrable en l'état**. Sur 30 anomalies, 2 sont bloquantes : avec les données du contrat, **aucune création ni modification n'aboutit** (`500`). Autour, la validation est inopérante, les dates serveur ne sont pas respectées, les statuts d'erreur sont faux et l'interface ne reflète ni la base ni la charte.
+
+Les tests du §6 confirment **29 anomalies sur 30** ; une seule reste à confirmer. Le bilan n'est pas exhaustif, il est **traçable** : chaque verdict renvoie à un cas, une trace et un fichier.
+
+Ce qui fonctionne : la lecture est correcte et rapide (p95 41 ms sur 100 tâches), la suppression nominale est effective, les identifiants mal formés sont refusés en `400`, aucune injection ni XSS n'a abouti. Les défauts sont **concentrés** : un schéma, une fonction de validation, un service et quelques gestionnaires d'erreur expliquent la majorité des échecs.
+
+Trois enseignements : **la preuve avant le verdict** (B-29 et B-30 ne sont devenues des anomalies qu'après exécution ; B-12 et B-15 ont dû être reformulées par la mesure) ; **un test qui échoue doit échouer pour la bonne raison** (TC-30 a d'abord échoué à cause de B-01) ; **un seuil se fixe avant la mesure** (le protocole de performance n'a pas bougé malgré le remplacement de l'outil).
+
+**Après correction (§8)**, les **38 exécutions réussissent** : les anomalies reproduites sont corrigées ; B-34 reste à confirmer. L'application satisfait alors le contrat du cahier des charges (CR-1 à CR-6). Perspectives : brancher la suite dans une intégration continue, trancher B-34 par un test de liste sans `_id`, ajouter un test de charge sur MongoDB réel.
 
 ---
 
 ## 10. Annexes et fichiers remis
 
-### 10.1 Commandes de reproduction
+### 10.1 Livrables
+
+| Fichier | Contenu |
+|---|---|
+| `doc/rapport.md` | ce rapport (sections 1 à 10) |
+| `TESTING.md` | concept, stratégie et plan condensés |
+| `doc/trace_api_P-02_P-09.txt` | trace brute des appels API P-02 à P-09 |
+| `doc/trace_tests_unitaires.txt` | sortie brute — 9 tests |
+| `doc/trace_tests_integration.txt` | sortie brute — 19 tests |
+| `doc/trace_tests_e2e.txt` | sortie brute — 8 cas E2E |
+| `doc/trace_perf.txt` | protocole et percentiles |
+| `doc/interface_fixed.png`, `doc/P-10…P-15*.png` | captures P-01 et P-10 à P-15 |
+| `doc/e2e/TC-*.png` | captures E2E avant correction (P-16 à P-21) |
+| `doc/e2e_apres/TC-*.png` | captures E2E après correction |
+| `doc/trace_tests_*_apres.txt` | sorties brutes après correction (T-05 à T-08) |
+| `TaskTimer_Bugged/backend/tests/`, `scripts/` | suite de tests et scripts (`probe-api.mjs`, `dev-memory-db.mjs`, `perf.mjs`) |
+
+### 10.2 Commandes de reproduction
 
 ```bash
 cd TaskTimer_Bugged/backend && npm install
@@ -718,14 +756,14 @@ cd ../backend && npm run test:e2e   # 8 cas dans Chrome
 npm run perf                        # TC-28 et TC-29
 ```
 
-### 10.2 Environnement de référence
+### 10.3 Environnement de référence
 
 Node.js 24.18.0, mongoose 8.24.11, Express 4.22.3, `mongodb-memory-server` 11.4.0, supertest 7.3.2, `playwright-core` 1.65.2 ; Chrome du poste 1100 × 800 sous Windows 11, Git Bash.
 
-### 10.3 Journal de travail
+### 10.4 Journal de travail
 
 Le détail des séances (dates, durées, tâches, difficultés) est tenu dans le journal de travail du module ; ce rapport n'en reprend que les résultats.
 
 ---
 
-*Fin du rapport — version v1.4, 11 décembre 2026.*
+*Fin du rapport — version v1.5, 16 décembre 2026.*

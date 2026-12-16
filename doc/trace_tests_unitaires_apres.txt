@@ -1,0 +1,25 @@
+
+> tasktimer-backend@0.1.0 test:unit
+> node --test "tests/unit/*.test.js"
+
+▶ Validation du corps de requête
+  ✔ TC-01 — refuse un corps sans titre (0.5406ms)
+  ✔ TC-02 — refuse une priorité hors low/medium/high (0.1101ms)
+  ✔ TC-06 — refuse un titre non textuel (0.0943ms)
+  ✔ TC-08 — le message d’erreur nomme title et priority (0.1364ms)
+  ✔ TC-03 (contrôle) — un corps conforme est accepté (0.1084ms)
+✔ Validation du corps de requête (1.7202ms)
+▶ Schéma et modèle
+  ✔ TC-03 — la priorité texte du contrat survit à la conversion du schéma (0.1302ms)
+  ✔ TC-04 — createdAt fourni par le client est ignoré (2.9676ms)
+  ✔ TC-05 — le modèle met à jour updatedAt à chaque modification (0.2156ms)
+  ✔ TC-07 — description par défaut vide (0.3011ms)
+✔ Schéma et modèle (3.8236ms)
+ℹ tests 9
+ℹ suites 2
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 345.2897

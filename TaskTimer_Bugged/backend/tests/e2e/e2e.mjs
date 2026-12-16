@@ -10,7 +10,9 @@ import path from 'node:path';
 
 const BASE = 'http://127.0.0.1:5173';
 const API = 'http://127.0.0.1:3000/api/tasks';
-const CAPTURES = path.resolve(import.meta.dirname, '../../../../doc/e2e');
+const CAPTURES = process.env.E2E_CAPTURES
+  ? path.resolve(process.env.E2E_CAPTURES)
+  : path.resolve(import.meta.dirname, '../../../../doc/e2e');
 const PREFIXE = 'E2E ';
 
 fs.mkdirSync(CAPTURES, { recursive: true });
@@ -21,7 +23,7 @@ const creer = (titre) =>
   fetch(API, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ title: titre, priority: 2 }),
+    body: JSON.stringify({ title: titre, priority: 'medium' }),
   });
 const supprimer = (id) => fetch(`${API}/${id}`, { method: 'DELETE' });
 
@@ -53,12 +55,13 @@ await nettoyer();
 const navigateur = await chromium.launch({ channel: 'chrome', headless: true });
 const page = await navigateur.newPage({ viewport: { width: 1100, height: 800 } });
 const ouvrirListe = async () => {
-  await page.getByRole('button', { name: 'Create task' }).click();
+  await page.getByRole('button', { name: 'Afficher les tâches' }).click();
   await pause(600);
 };
 
 try {
   // --- TC-22 : la liste doit s'afficher sans clic ---
+  await creer(`${PREFIXE}liste`); // au moins un document pour prouver l'affichage sans clic
   const docs0 = await lire();
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await pause(800);
@@ -76,7 +79,7 @@ try {
   const avantCreation = (await lire()).length;
   const lignesAvant = await page.locator('.item').count();
   await page.getByPlaceholder('Titre…').fill(`${PREFIXE}lait`);
-  await page.getByRole('button', { name: 'Create', exact: true }).click();
+  await page.getByRole('button', { name: '+ Ajouter une tâche', exact: true }).click();
   await pause(800);
   const ligneOptimiste = await page.locator('.item').filter({ hasText: `${PREFIXE}lait` }).count();
   const apresCreation = (await lire()).length;
@@ -98,7 +101,7 @@ try {
   const lignesAvantVide = await page.locator('.item').count();
   const docsAvantVide = (await lire()).length;
   await page.getByPlaceholder('Titre…').fill('');
-  await page.getByRole('button', { name: 'Create', exact: true }).click();
+  await page.getByRole('button', { name: '+ Ajouter une tâche', exact: true }).click();
   await pause(800);
   const erreurVisible = await page.locator('#errors').isVisible().catch(() => false);
   const lignesApresVide = await page.locator('.item').count();
@@ -119,10 +122,10 @@ try {
     .locator('.item .title')
     .evaluateAll((els, t) => els.findIndex((e) => e.textContent.includes(t)), `${PREFIXE}à modifier`);
   const ligneModif = page.locator('.item').nth(rangModif);
-  await ligneModif.getByRole('button', { name: 'Edit' }).click();
+  await ligneModif.getByRole('button', { name: 'Modifier' }).click();
   await pause(300);
   await ligneModif.locator('input').first().fill('[E2E] modifié');
-  await ligneModif.getByRole('button', { name: 'Save' }).click();
+  await ligneModif.getByRole('button', { name: 'Enregistrer' }).click();
   await pause(800);
   let docsModif = await lire();
   const enBase = docsModif.find((d) => d._id === creeModif._id);
@@ -141,7 +144,7 @@ try {
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await ouvrirListe();
   const ligneSupp = page.locator('.item').filter({ hasText: `${PREFIXE}à supprimer` }).first();
-  await ligneSupp.getByRole('button', { name: 'Delete' }).click();
+  await ligneSupp.getByRole('button', { name: 'Supprimer' }).click();
   await pause(800);
   const encoreEnBase = (await lire()).some((d) => d.title === `${PREFIXE}à supprimer`);
   await page.reload({ waitUntil: 'networkidle' });
@@ -157,9 +160,11 @@ try {
   // --- TC-27 : charte graphique mesurée ---
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await ouvrirListe();
+  await page.mouse.move(0, 0); // sortir le curseur : mesurer l'état normal, pas le survol
+  await pause(150);
   const mesures = await page.evaluate(() => {
     const conteneur = getComputedStyle(document.querySelector('.container'));
-    const bouton = getComputedStyle(document.querySelector('.btn-bad'));
+    const bouton = getComputedStyle(document.querySelector('.btn-primary'));
     const libelles = [...document.querySelectorAll('button')].map((b) => b.textContent.trim());
     return {
       police: conteneur.fontFamily,
@@ -207,7 +212,7 @@ try {
   await page.route(/\/api\/tasks$/, (route) =>
     route.request().method() === 'GET' ? route.abort('failed') : route.continue()
   );
-  await page.getByRole('button', { name: 'Create task' }).click(); // échec réseau simulé
+  await page.getByRole('button', { name: 'Afficher les tâches' }).click(); // échec réseau simulé
   await pause(600);
   const erreurReseau = await page.locator('#errors').isVisible().catch(() => false);
   const texteErreur = await page.locator('#errors').innerText().catch(() => '');
@@ -229,5 +234,5 @@ try {
 
 const reussis = resultats.filter((r) => r.ok).length;
 console.log('');
-console.log(`E2E : ${reussis}/${resultats.length} réussi(s) — captures dans doc/e2e/`);
+console.log(`E2E : ${reussis}/${resultats.length} réussi(s) — captures dans ${CAPTURES}`);
 process.exit(reussis === resultats.length ? 0 : 1);

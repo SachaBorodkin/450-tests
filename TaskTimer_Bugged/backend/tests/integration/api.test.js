@@ -33,9 +33,9 @@ beforeEach(async () => {
 
 const compter = () => Task.countDocuments();
 
-// Crée une tâche avec la priorité numérique, seul format accepté par le modèle actuel.
+// Crée une tâche de référence avec les données valides du contrat (priorité texte).
 async function creerReference(surcharge = {}) {
-  const res = await request(app).post('/api/tasks').send({ title: 'Référence', priority: 2, ...surcharge });
+  const res = await request(app).post('/api/tasks').send({ title: 'Référence', priority: 'medium', ...surcharge });
   return res.body;
 }
 
@@ -70,7 +70,7 @@ describe('Création — POST /api/tasks', () => {
   test('TC-19 — createdAt fourni par le client est ignoré', async () => {
     const res = await request(app)
       .post('/api/tasks')
-      .send({ title: 'Date client', priority: 2, createdAt: '2000-01-01' });
+      .send({ title: 'Date client', priority: 'medium', createdAt: '2000-01-01' });
     assert.equal(res.status, 201);
     const lue = await request(app).get('/api/tasks');
     const doc = lue.body.find((t) => t._id === res.body._id);
@@ -134,12 +134,12 @@ describe('Modification — PUT /api/tasks/:id', () => {
   });
 
   test('TC-14 — un id valide mais inconnu renvoie 404', async () => {
-    const res = await request(app).put(`/api/tasks/${ID_INCONNU}`).send({ title: 'T', priority: 2 });
+    const res = await request(app).put(`/api/tasks/${ID_INCONNU}`).send({ title: 'T', priority: 'medium' });
     assert.equal(res.status, 404, `attendu 404, obtenu ${res.status}`);
   });
 
   test('TC-21 — un id mal formé renvoie 400 en JSON', async () => {
-    const res = await request(app).put('/api/tasks/abc').send({ title: 'T', priority: 2 });
+    const res = await request(app).put('/api/tasks/abc').send({ title: 'T', priority: 'medium' });
     assert.equal(res.status, 400, `attendu 400, obtenu ${res.status}`);
     assert.ok(res.body.error, 'la réponse doit contenir error');
     assert.match(res.headers['content-type'] ?? '', /json/, 'réponse JSON attendue');
@@ -210,17 +210,17 @@ describe('Erreurs et robustesse', () => {
 
 describe('Sécurité — entrées hostiles', () => {
   test('TC-30 — injection NoSQL dans title : 400 et aucune écriture', async () => {
-    // priorité numérique : on isole l’injection de B-01 (priorité texte refusée par le modèle)
+    // priorité valide du contrat : seule l’injection dans title est testée
     const res = await request(app)
       .post('/api/tasks')
-      .send({ title: { $ne: null }, priority: 2 });
+      .send({ title: { $ne: null }, priority: 'medium' });
     assert.equal(res.status, 400, `attendu 400, obtenu ${res.status}`);
     assert.equal(await compter(), 0, 'aucune tâche ne doit être créée');
   });
 
   test('TC-31 — un titre HTML est stocké tel quel, sans interprétation côté API', async () => {
     const titre = '<script>alert(1)</script>';
-    const res = await request(app).post('/api/tasks').send({ title: titre, priority: 2 });
+    const res = await request(app).post('/api/tasks').send({ title: titre, priority: 'medium' });
     assert.equal(res.status, 201, `attendu 201, obtenu ${res.status}`);
     const lue = await request(app).get('/api/tasks');
     assert.equal(lue.body[0].title, titre, 'le titre doit être conservé à l’identique (échappement à l’affichage)');
