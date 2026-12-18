@@ -94,6 +94,35 @@
 
 **Total de la semaine : 6h45**
 
+## Semaine 4
+
+### Mercredi 16.12.2026
+
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| Application des corrections C-01 à C-14 | Implémentation | Terminé | 30 min |  | Succès |  |
+| Adaptation des tests  | Implémentation | Terminé | 20 min |  | Succès |  |
+|  Exécution des suites après correction (unitaire, intégration, E2E, perf) | Analyse | Terminé | 30 min |  | Succès |  |
+| Traces et captures "après correction" | Documentation | Terminé | 20 min |  | Succès |  |
+| Màj de rapport | Documentation | Terminé | 30 min |  | Succès |  |
+
+**Total du jour : 2h10**
+
+### Vendredi 18.12.2026
+
+| Tâche | Type | Statut | Durée | Artefact | Résultat | HS |
+|---|---|---|---|---|---|---|
+| amélioration de doc | Documentation | Terminé | 40 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/7d5b0646b83d477376a2f78cf4b85fa21123d730) | Succès |  |
+| Ajout de test coverage script | Implémentation | Terminé | 50 min | [commit](https://github.com/SachaBorodkin/450-tests/commit/00a76d20fec99ce441cdf79a82873b093effedc5) | Succès |  |
+| Écriture de la doc | Implémentation | Terminé | 1h30 |  | Succès |  |
+
+- **Ajout de test coverage script** (50 min) : Ajout de test coverage script
+- **Écriture de la doc** (1h30) : ajout du contenu dans le rapport
+
+**Total du jour : 3h00**
+
+**Total de la semaine : 5h10**
+
 ---
 
-## Total du projet : 16h05
+## Total du projet : 21h15
