@@ -43,6 +43,8 @@ Le sommaire donne les chapitres et l'étendue de leurs sous-chapitres.
 
 Ce chapitre présente l'application, le mandat et le périmètre. Les noms de fichiers sont abrégés : `task.js` = `models/task.js`, `tasks.js` = `routes/tasks.js`, `validation.js` = `utils/validation.js`, `taskService.js` = `services/taskService.js` ; les autres sont complets, et `App.vue` est dans `frontend/src/`.
 
+**Lecture des tableaux** : le **gras** marque le défaut ou le résultat qui s'écarte du contrat ; `→` entre deux identifiants est une plage (`B-28 → 30` = B-28, B-29 et B-30) ; `—` veut dire « sans objet ». Identifiants : `CR-x` exigence, `R-x` risque, `A-xx` hypothèse, `B-xx` anomalie, `TC-xx` cas de test, `P-xx` preuve, `T-xx` trace, `C-xx` correction. Dans les résultats, « doc » = document enregistré en base.
+
 ### 1.1 L'application
 
 **TaskTimer** gère des tâches : titre, priorité (faible, moyenne, élevée), description facultative. Trois composants : un **backend** Node/Express + MongoDB (quatre routes `/api/tasks`), un **frontend** Vue 3 + Vite (proxy `/api`) et une **base** `tasktimer`.
@@ -59,7 +61,7 @@ Permettre à un lecteur extérieur de **refaire le travail** : retrouver chaque 
 
 Le périmètre suit les six exigences du cahier des charges ; la dernière colonne donne ce qui reste hors périmètre.
 
-| Réf. | Exigence | Testé dans le rapport | Hors périmètre |
+| Référence | Exigence | Testé dans le rapport | Hors périmètre |
 |---|---|---|---|
 | CR-1 | CRUD fiable | quatre routes `/api/tasks`, persistance en base | `GET /api/tasks/:id` |
 | CR-2 | Validation | titre texte non vide, priorité `low/medium/high`, description texte | `dueDate` |
@@ -109,7 +111,7 @@ Deux variables dans `backend/.env.example`, **aucun secret versionné** : `MONGO
 
 Six vérifications valident le démarrage, avec commande et preuve.
 
-| Vérification | Commande ou mesure | Résultat | Preuve |
+| Vérification | Commande ou contrôle | Résultat | Preuve |
 |---|---|---|---|
 | `mongod` / Docker | `mongod`, Docker Desktop | **non** / **arrêté** | tableau 2.5 |
 | Base en mémoire | `node scripts/dev-memory-db.mjs` | **OK**, port 27017 | journal de la base |
@@ -126,10 +128,10 @@ Quatre incidents rencontrés puis résolus, chacun avec une cause et une solutio
 
 | Difficulté | Symptôme | Cause | Solution | Statut |
 |---|---|---|---|---|
-| MongoDB absent | `ECONNREFUSED 127.0.0.1:27017` | `mongod` introuvable | base **en mémoire** sur 27017 | résolu |
-| Docker arrêté | `open //./pipe/docker_engine` introuvable | Docker Desktop non démarré | solution écartée | contourné |
-| `PORT` prioritaire sur `.env` | `API http://localhost:0` | `PORT` déjà exportée | `PORT=3000` explicite | résolu |
-| Port 5173 occupé | Vite refuse le port | autre projet sur 5173 | port 5174 pour P-10 à P-13 | contourné |
+| MongoDB absent | `ECONNREFUSED 127.0.0.1:27017` | `mongod` introuvable | base **en mémoire** sur 27017 | Résolu |
+| Docker arrêté | `open //./pipe/docker_engine` introuvable | Docker Desktop non démarré | solution écartée | Contourné |
+| `PORT` prioritaire sur `.env` | `API http://localhost:0` | `PORT` déjà exportée | `PORT=3000` explicite | Résolu |
+| Port 5173 occupé | Vite refuse le port | autre projet sur 5173 | port 5174 pour P-10 à P-13 | Contourné |
 
 ---
 
@@ -153,7 +155,7 @@ L'interface est comparée à la référence (**P-01**) et capturée en marche (*
 
 Une hypothèse est une piste de lecture, pas une anomalie : elle n'entre dans le registre `B-xx` qu'une fois reproduite. La colonne « Code fautif » donne la ligne dans la version initiale.
 
-| ID | Hypothèse | Code fautif |
+| ID | Hypothèse | Code fautif (fichier:ligne) |
 |---|---|---|
 | A-01 | `validateTaskPayload()` retourne `true` en dur | `validation.js:2` |
 | A-02 | résultat de la validation jamais testé | `tasks.js:8` |
@@ -173,40 +175,40 @@ Vocabulaire : **hypothèse** (`A-xx`) = lecture non confrontée à l'exécution 
 
 ### 3.3 Anomalies reproduites
 
-Le tableau donne les 30 anomalies retenues avec leur ligne fautive ; la correction de chacune est au tableau 8.2. Toutes sont **reproduites** avec la preuve indiquée, sauf **B-34** (à confirmer).
+Le tableau donne les 30 anomalies retenues : ce que le contrat attend, ce que la version initiale fait, la ligne fautive, la gravité et la priorité. La correction de chacune est au tableau 8.2. Toutes sont **reproduites** avec la preuve indiquée, sauf **B-34** (à confirmer).
 
-| ID | Composant | Exig. | Attendu → Observé | Code fautif | Gravité / Priorité | Preuve |
-|---|---|---|---|---|---|---|
-| B-01 | POST | CR-1, 2 | 201 → **500** `create failed` si priorité texte : aucune création | `task.js:5`, `tasks.js:8` | Bloquante / Haute | P-02 |
-| B-07 | PUT | CR-1 | 200 → **500** `update failed`, même cause | `task.js:5`, `tasks.js:9` | Bloquante / Haute | P-04 |
-| B-02 | POST | CR-2 | 400 → **201** sans titre (même sans corps) | `validation.js:2`, `task.js:3` | Élevée / Haute | P-03 |
-| B-03 | POST | CR-2 | priorité `999` → 400, observé **201** | `validation.js:2`, `task.js:5` | Élevée / Haute | P-06 |
-| B-04 | POST | CR-5 | `createdAt` client ignoré, observé **stocké** (`2000-01-01`) | `task.js:6`, `taskService.js:4` | Élevée / Moyenne | P-07 |
-| B-05 | PUT | CR-5 | `createdAt` stable, observé **écrasé** | `taskService.js:5` | Élevée / Haute | P-04 |
-| B-06 | PUT | CR-5 | `updatedAt` actualisé, observé **inchangé** | `task.js:10`, `taskService.js:5` | Élevée / Haute | P-04 |
-| B-08 | PUT | CR-2 | titre vide → 400, observé **200** | `tasks.js:9`, `task.js:3` | Élevée / Moyenne | P-04 |
-| B-09 | PUT | CR-4 | id inconnu → 404, observé **200 `null`** | `tasks.js:9` | Élevée / Moyenne | P-09 |
-| B-10 | DELETE | CR-4 | id inconnu → 404, observé **204** | `tasks.js:10` | Élevée / Moyenne | P-05 |
-| B-11 | DELETE | CR-4 | erreur → 500, observé **204** (succès mensonger) | `tasks.js:10` | Élevée / Moyenne | TC-34 |
-| B-12 | erreurs | CR-4 | statut conservé, observé **200** par le middleware global | `server.js:14` | Élevée / Haute | P-08 |
-| B-13 | parsing | CR-4 | JSON mal formé → 400, observé **200** + `error` | `server.js:14` | Élevée / Haute | P-08 |
-| B-28 | création UI | CR-1, 4 | liste changée après succès ; observé **ligne fantôme** avant réponse, échec ignoré, formulaire vidé | `App.vue:67` | Élevée / Haute | P-11, 12 |
-| B-29 | édition UI | CR-1 | `PUT /:id` avec `_id` ; observé `PUT /:index` | `App.vue:70` | Élevée / Haute | TC-25 |
-| B-30 | suppression UI | CR-1 | `DELETE /:id` ; observé `GET /:id` | `App.vue:71` | Élevée / Haute | TC-26 |
-| B-35 | chargement UI | CR-1 | liste reflétant la base ; observé **aucun `GET`**, liste vide malgré 1 tâche | `App.vue:59, 66` | Élevée / Haute | P-14, 15 |
-| B-14 | routing | CR-4 | 404 **JSON**, observé 404 **HTML** | `server.js:11-15` | Moyenne / Basse | P-08 |
-| B-15 | POST | CR-2 | titre non textuel refusé ; observé `12345` accepté | `validation.js:2`, `task.js:3` | Moyenne / Basse | P-03 |
-| B-21 | erreurs | CR-4 | message désignant le champ ; observé `create failed` / `update failed` | `tasks.js:8, 9` | Moyenne / Moyenne | P-02, 04 |
-| B-22 | boutons | CR-6 | « Afficher les tâches », « + Ajouter une tâche » ; observé « Create task », « Create » | `App.vue:4, 18` | Moyenne / Moyenne | P-10 |
-| B-23 | charte | CR-6 | fond `#007BFF`, survol `#0056b3` ; mesuré `rgb(46,204,113)` | `App.vue:82` | Moyenne / Moyenne | P-10, 15 |
-| B-24 | erreurs UI | CR-4, 6 | `#c1121f` sur `#ffeef0` ; mesuré `#333` sur transparent | `App.vue:20` | Moyenne / Moyenne | P-13 |
-| B-25 | typographie | CR-6 | Arial ou Roboto 14 px ; mesuré `"Times New Roman", serif`, 12 px | `App.vue:76` | Moyenne / Moyenne | P-10, 15 |
-| B-26 | libellés | CR-3, 6 | libellés français ; observé `Create task`, `Create`, `Edit`, `Delete`, `Save`, `Cancel`, `No tasks yet.` | `App.vue:4, 18, 38, 39, 48, 49, 54` | Moyenne / Moyenne | P-10 |
-| B-27 | affichage | CR-3 | « Faible / Moyenne / Élevée » ; observé `[2]` ou `[medium]` | `App.vue:44` | Moyenne / Moyenne | P-11, 15 |
-| B-31 | formulaire UI | CR-2 | titre obligatoire ; observé aucune validation, clic accepté | `App.vue:67` | Moyenne / Haute | P-11 |
-| B-32 | chargement | CR-4 | `res.ok` vérifié ; observé non vérifié : une erreur devient la liste | `App.vue:66` | Moyenne / Moyenne | TC-35 |
-| B-33 | erreurs UI | CR-4 | message effacé après succès ; observé jamais effacé | `App.vue:66` | Faible / Basse | TC-36 |
-| B-34 | liste UI | CR-1 | clé stable `_id` ; observé `_id` **ou** index | `App.vue:24` | Faible / Basse | à confirmer |
+| ID | Route ou écran | Exigence | Attendu (contrat) | Observé (version initiale) | Code fautif | Gravité | Priorité | Preuve |
+|---|---|---|---|---|---|---|---|---|
+| B-01 | `POST /api/tasks` | CR-1, CR-2 | 201 et tâche créée | **500** `create failed` si priorité texte : aucune création | `task.js:5`, `tasks.js:8` | Bloquante | Haute | P-02 |
+| B-07 | `PUT /api/tasks/:id` | CR-1 | 200 et tâche modifiée | **500** `update failed`, même cause | `task.js:5`, `tasks.js:9` | Bloquante | Haute | P-04 |
+| B-02 | `POST /api/tasks` | CR-2 | 400 si titre absent | **201** sans titre (même sans corps) | `validation.js:2`, `task.js:3` | Élevée | Haute | P-03 |
+| B-03 | `POST /api/tasks` | CR-2 | 400 si priorité `999` | **201** avec `priority:999` | `validation.js:2`, `task.js:5` | Élevée | Haute | P-06 |
+| B-04 | `POST /api/tasks` | CR-5 | `createdAt` client ignoré, date serveur | **201**, date client stockée (`2000-01-01`) | `task.js:6`, `taskService.js:4` | Élevée | Moyenne | P-07 |
+| B-05 | `PUT /api/tasks/:id` | CR-5 | `createdAt` inchangé | **écrasé** | `taskService.js:5` | Élevée | Haute | P-04 |
+| B-06 | `PUT /api/tasks/:id` | CR-5 | `updatedAt` actualisé | **inchangé** | `task.js:10`, `taskService.js:5` | Élevée | Haute | P-04 |
+| B-08 | `PUT /api/tasks/:id` | CR-2 | 400 si titre vide | **200** avec `title:""` | `tasks.js:9`, `task.js:3` | Élevée | Moyenne | P-04 |
+| B-09 | `PUT /api/tasks/:id` | CR-4 | 404 si id inconnu | **200** `null` | `tasks.js:9` | Élevée | Moyenne | P-09 |
+| B-10 | `DELETE /api/tasks/:id` | CR-4 | 404 si id inconnu | **204** | `tasks.js:10` | Élevée | Moyenne | P-05 |
+| B-11 | `DELETE /api/tasks/:id` | CR-4 | 500 si erreur | **204** (succès mensonger) | `tasks.js:10` | Élevée | Moyenne | TC-34 |
+| B-12 | Erreurs globales | CR-4 | statut d'erreur conservé | **200** par le middleware global | `server.js:14` | Élevée | Haute | P-08 |
+| B-13 | JSON mal formé | CR-4 | 400 | **200** + `error` | `server.js:14` | Élevée | Haute | P-08 |
+| B-28 | Interface — création | CR-1, CR-4 | liste changée après succès | **ligne fantôme** avant réponse, échec ignoré, formulaire vidé | `App.vue:67` | Élevée | Haute | P-11, P-12 |
+| B-29 | Interface — édition | CR-1 | `PUT /:id` avec `_id` | `PUT /:index` | `App.vue:70` | Élevée | Haute | TC-25 |
+| B-30 | Interface — suppression | CR-1 | `DELETE /:id` | `GET /:id` | `App.vue:71` | Élevée | Haute | TC-26 |
+| B-35 | Interface — chargement | CR-1 | liste reflétant la base | **aucun `GET`**, liste vide malgré 1 tâche | `App.vue:59, 66` | Élevée | Haute | P-14, P-15 |
+| B-14 | Route inconnue | CR-4 | 404 **JSON** | 404 **HTML** | `server.js:11-15` | Moyenne | Basse | P-08b |
+| B-15 | `POST /api/tasks` | CR-2 | titre non textuel refusé | `12345` accepté | `validation.js:2`, `task.js:3` | Moyenne | Basse | P-03b |
+| B-21 | Messages d'erreur | CR-4 | message désignant le champ | `create failed` / `update failed` | `tasks.js:8, 9` | Moyenne | Moyenne | P-02, P-04 |
+| B-22 | Interface — boutons | CR-6 | « Afficher les tâches », « + Ajouter une tâche » | « Create task », « Create » | `App.vue:4, 18` | Moyenne | Moyenne | P-10 |
+| B-23 | Interface — couleur | CR-6 | fond `#007BFF`, survol `#0056b3` | mesuré `rgb(46,204,113)` | `App.vue:82` | Moyenne | Moyenne | P-10, P-15 |
+| B-24 | Interface — erreur | CR-4, CR-6 | `#c1121f` sur `#ffeef0` | mesuré `#333` sur transparent | `App.vue:20` | Moyenne | Moyenne | P-13 |
+| B-25 | Interface — police | CR-6 | Arial ou Roboto 14 px | mesuré `"Times New Roman", serif` 12 px | `App.vue:76` | Moyenne | Moyenne | P-10, P-15 |
+| B-26 | Interface — libellés | CR-3, CR-6 | libellés français | `Create task`, `Create`, `Edit`, `Delete`, `Save`, `Cancel`, `No tasks yet.` | `App.vue:4, 18, 38, 39, 48, 49, 54` | Moyenne | Moyenne | P-10 |
+| B-27 | Interface — priorité | CR-3 | « Faible / Moyenne / Élevée » | `[2]` ou `[medium]` | `App.vue:44` | Moyenne | Moyenne | P-11, P-15 |
+| B-31 | Interface — formulaire | CR-2 | titre obligatoire | aucune validation, clic accepté | `App.vue:67` | Moyenne | Haute | P-11 |
+| B-32 | Interface — chargement | CR-4 | `res.ok` vérifié | non vérifié : une erreur devient la liste | `App.vue:66` | Moyenne | Moyenne | TC-35 |
+| B-33 | Interface — erreurs | CR-4 | message effacé après succès | jamais effacé | `App.vue:66` | Faible | Basse | TC-36 |
+| B-34 | Interface — liste | CR-1 | clé stable `_id` | `_id` **ou** index | `App.vue:24` | Faible | Basse | à confirmer |
 
 **Bilan : 30 anomalies — 2 bloquantes, 15 élevées, 11 moyennes, 2 faibles ; 29 reproduites, 1 à confirmer.** B-01 et B-07 bloquent tout parcours ; B-02 pollue les données sans bloquer ; B-34 (index en repli d'`_id`, jamais atteint) n'est pas démontrable.
 
@@ -214,7 +216,7 @@ Le tableau donne les 30 anomalies retenues avec leur ligne fautive ; la correcti
 
 Cinq constats sans exigence identifiable dans le cahier des charges (ni CORS, ni tri, ni format de sérialisation ; `GET /:id` exclu) :
 
-| ID | Observation | Code concerné | Pourquoi hors contrat |
+| ID | Observation | Code concerné (fichier:ligne) | Raison : hors contrat |
 |---|---|---|---|
 | B-16 | `Access-Control-Allow-Origin: *` | `server.js:8` (`cors()`) | aucune restriction d'origine exigée |
 | B-17 | `GET /api/tasks/:id` → 200 `null` | `tasks.js:7` | route hors périmètre |
@@ -228,24 +230,24 @@ Trois séries de preuves : interface attendue (**P-01**), appels API réels (**P
 
 **P-01 — interface attendue** (référence des anomalies `B-22` à `B-27`) : libellés français, « + Ajouter une tâche » sur `#007BFF`, « Afficher les tâches », priorité en toutes lettres, Arial/Roboto 14 px, état vide rédigé.
 
-![Interface attendue : bandeau bleu « TaskTimer », bouton « Afficher les tâches », formulaire « Nouvelle tâche », bouton bleu « + Ajouter une tâche », « Aucune tâche pour le moment. »](https://fsabkdrovrhxehuqaehk.supabase.co/storage/v1/object/public/rapports/99a59a57-2b4e-4c6d-a47b-1b8b92de691e/figures/fig-1797416458506.png)
+![Interface attendue : bandeau bleu « TaskTimer », bouton « Afficher les tâches », formulaire « Nouvelle tâche », bouton bleu « + Ajouter une tâche », « Aucune tâche pour le moment. »](interface_fixed.png)
 
 **P-02 à P-09 — appels réels sur base isolée** (`tasktimer_test`, port aléatoire, base vide avant chaque scénario). Commande `node scripts/probe-api.mjs`, trace `doc/trace_api_P-02_P-09.txt`.
 
-| Preuve | Requête | Observé (attendu entre parenthèses) | Anomalies |
-|---|---|---|---|
-| P-02 | `POST` `{"title":"Acheter du pain","priority":"medium"}` | **500** `create failed`, 0 doc (201) | B-01, 21 |
-| P-03 | `POST` sans corps | **201**, 1 doc **sans `title`** (400) | B-02, 19 |
-| P-03b | `POST` `{"title":12345,"priority":2}` | **201** `title:"12345"` (400) | B-15 |
-| P-04 | `PUT /:id` `{"title":"Acheter du lait","priority":"high"}` | **500** `update failed` (200) | B-07, 21 |
-| P-04b | `PUT /:id` `{"title":"Acheter du lait","priority":3}` | **200** ; `createdAt` écrasé, `updatedAt` inchangé | B-05, 06 |
-| P-04c | `PUT /:id` `{"title":"","priority":3}` | **200** avec `title:""` (400) | B-08 |
-| P-05 | `DELETE` id inconnu puis id existant | **204** puis **204** (404 puis 204) | B-10 |
-| P-06 | `POST` `{"priority":999}` | **201**, `priority:999` en base (400) | B-03 |
-| P-07 | `POST` `{"createdAt":"2000-01-01"}` | **201**, date client stockée (date serveur) | B-04 |
-| P-08 | `POST` corps tronqué `{"title":` | **200** `Something went wrong` (400 JSON) | B-12, 13 |
-| P-08b | `GET /api/inconnue` | **404 HTML** (404 JSON) | B-14 |
-| P-09 | `PUT /0123…4567` | **200 `null`** (404) | B-09 |
+| Preuve | Requête | Attendu (contrat) | Observé (version initiale) | Anomalies |
+|---|---|---|---|---|
+| P-02 | `POST` `{"title":"Acheter du pain","priority":"medium"}` | 201, 1 doc | **500** `create failed`, 0 doc | B-01, B-21 |
+| P-03 | `POST` sans corps | 400, 0 doc | **201**, 1 doc **sans `title`** | B-02, B-19 |
+| P-03b | `POST` `{"title":12345,"priority":2}` | 400 | **201** `title:"12345"` | B-15 |
+| P-04 | `PUT /:id` `{"title":"Acheter du lait","priority":"high"}` | 200 et `updatedAt` actualisé | **500** `update failed` | B-07, B-21 |
+| P-04b | `PUT /:id` `{"title":"Acheter du lait","priority":3}` | `createdAt` stable, `updatedAt` actualisé | **200** ; `createdAt` écrasé, `updatedAt` inchangé | B-05, B-06 |
+| P-04c | `PUT /:id` `{"title":"","priority":3}` | 400 | **200** avec `title:""` | B-08 |
+| P-05 | `DELETE` id inconnu, puis id existant | 404 puis 204 | **204** puis **204** | B-10 |
+| P-06 | `POST` `{"priority":999}` | 400 | **201**, `priority:999` en base | B-03 |
+| P-07 | `POST` `{"createdAt":"2000-01-01"}` | date serveur | **201**, date client stockée | B-04 |
+| P-08 | `POST` corps tronqué `{"title":` | 400 JSON | **200** `Something went wrong` | B-12, B-13 |
+| P-08b | `GET /api/inconnue` | 404 JSON | **404 HTML** | B-14 |
+| P-09 | `PUT /0123…4567` | 404 | **200** `null` | B-09 |
 
 **B-12** ne vaut que pour le middleware global ; **B-15** est confirmée par `title:12345` ; la priorité numérique (`priority:2`) passe, seul format accepté par le modèle initial.
 
@@ -257,12 +259,11 @@ P-10 : anglais et police à empattements ; P-11 : ligne fantôme sans titre, for
 
 **P-14 — 1 tâche en base, interface affichant « No tasks yet. »**
 
-
-![Interface chargée alors que la base contient une tâche : la liste affiche « No tasks yet. »](https://fsabkdrovrhxehuqaehk.supabase.co/storage/v1/object/public/rapports/99a59a57-2b4e-4c6d-a47b-1b8b92de691e/figures/fig-1797416618124.png)
+![Interface chargée alors que la base contient une tâche : la liste affiche « No tasks yet. »](P-14_liste_non_chargee.png)
 
 Trace réseau : **aucun appel `/api/tasks`** au chargement ; un `fetch` manuel renvoie la tâche, qui apparaît après clic sur « Create task » (**P-15**) avec sa priorité brute. Mesures :
 
-| Élément | Mesuré (`getComputedStyle`) | Attendu | Anomalie |
+| Élément | Mesuré dans le navigateur (`getComputedStyle`) | Attendu (charte) | Anomalie liée |
 |---|---|---|---|
 | Police | `"Times New Roman", serif`, **12 px** | Arial/Roboto 14 px | B-25 |
 | Fond des boutons | `rgb(46, 204, 113)` | `#007BFF` | B-23 |
@@ -300,13 +301,13 @@ Le périmètre reprend les six exigences ; chaque exclusion est justifiée et ga
 
 Cinq niveaux couvrent le contrat : règle isolée, API, interface réelle, performance et sécurité. Chaque niveau a son angle de preuve.
 
-| Niveau | Objet | Base | Ce que le test prouve | Cas |
+| Niveau | Objet | Base de données | Ce que le test prouve | Cas de test |
 |---|---|---|---|---|
-| **Unitaire** | `validateTaskPayload`, conversion de priorité, dates | sans | la règle isolée respecte le contrat | TC-01 → 08 (8) |
-| **Intégration API** | quatre routes + Mongoose sur base jetable | relue | code, corps **et** base cohérents | TC-09 → 21 (13) |
-| **End-to-end** | UI + API + base dans un vrai navigateur | amorcée | ce qui est vu est enregistré | TC-22 → 27 (6) |
-| **Performance** | `GET` et `POST` sous charge modérée | amorcée | p95 sous un seuil fixé avant mesure | TC-28, 29 (2) |
-| **Sécurité** | entrées hostiles (NoSQL, XSS, corps volumineux) | vide | refus sans écriture ni exécution | TC-30 → 33 (4) |
+| **Unitaire** | `validateTaskPayload`, conversion de priorité, dates | aucune | la règle isolée respecte le contrat | TC-01 à 08 (8 cas) |
+| **Intégration API** | quatre routes + Mongoose sur base jetable | utilisée, puis relue | code, corps **et** base cohérents | TC-09 à 21 (13 cas) |
+| **End-to-end** | UI + API + base dans un vrai navigateur | préparée (1 tâche) | ce qui est vu est enregistré | TC-22 à 27 (6 cas) |
+| **Performance** | `GET` et `POST` sous charge modérée | vide ou préparée | p95 sous un seuil fixé avant mesure | TC-28, 29 (2 cas) |
+| **Sécurité** | entrées hostiles (NoSQL, XSS, corps volumineux) | vide | refus sans écriture ni exécution | TC-30 à 33 (4 cas) |
 
 **36 cas**, chacun lié à une exigence et à une anomalie ; les fichiers de test sont au tableau 6.1.
 
@@ -314,7 +315,7 @@ Cinq niveaux couvrent le contrat : règle isolée, API, interface réelle, perfo
 
 Six risques relient une anomalie à son effet pour l'utilisateur et pour les données ; les corrections sont au chapitre 8.
 
-| # | Risque | Impact utilisateur | Impact données | Anomalies | Cas |
+| ID | Risque | Impact utilisateur | Impact données | Anomalies liées | Cas de test |
 |---|---|---|---|---|---|
 | R1 | L'interface annonce un succès inexistant | perte de saisie, fausse confiance | rien n'est enregistré | B-01, 28 → 30, 35 | TC-22, 23, 25, 26 |
 | R2 | Données invalides acceptées | liste inutilisable | base polluée | B-02, 03, 08, 15, 31 | TC-01, 02, 10, 11, 13, 24 |
@@ -335,7 +336,7 @@ Les critères d'entrée vérifient que le banc est prêt ; les critères de sort
 
 **Entrée** : `npm install` fait ; `dev-memory-db.mjs` démarre ; base de test vide et accessible ; les quatre routes répondent ; preuves P-01 à P-15 disponibles.
 
-| Critère de sortie | Seuil |
+| Critère de sortie | Seuil ou valeur attendue |
 |---|---|
 | Cas exécutés | **36 / 36**, ou écart justifié pour chacun |
 | Traçabilité | chaque cas lie exigence, anomalie et preuve |
@@ -356,7 +357,7 @@ Ce chapitre donne l'ordre, les outils et le plan des 36 cas ; le tableau 5.5 ré
 
 La priorité suit la gravité et l'urgence de correction.
 
-| Priorité | Anomalies | Raison | Cas principaux |
+| Priorité | Anomalies | Raison | Cas de test principaux |
 |---|---|---|---|
 | **P1 — bloquantes** | B-01, 07 | aucun parcours nominal ne fonctionne | TC-09, 12 |
 | **P2 — élevées, données et erreurs** | B-02 → 06, 08 → 13 | intégrité, dates, visibilité des erreurs | TC-01 → 03, 10 → 14, 16, 17, 19, 20, 30, 32 → 34 |
@@ -396,7 +397,7 @@ L'ordre va du code vers l'utilisateur : un échec unitaire explique les échecs 
 
 Neuf scénarios regroupent les cas par intention.
 
-| Scénario | Objet | Cas |
+| Scénario | Objet | Cas de test |
 |---|---|---|
 | S1 | CRUD nominal | TC-09, 15, 18, 23, 25, 26 |
 | S2 | validation : titre vide, priorité hors liste, types faux | TC-01, 02, 06, 10, 11, 13, 20 |
@@ -410,11 +411,11 @@ Neuf scénarios regroupent les cas par intention.
 
 ### 5.5 Cas de test détaillés et conditions de réussite
 
-Chaque cas est reproductible seul ; il ne réussit que si **code HTTP**, **corps** et **base** concordent. « Observé » = résultat sur la version initiale.
+Chaque cas est reproductible seul ; il ne réussit que si **code HTTP**, **corps** et **base** concordent. « Attendu » = ce que le contrat demande ; « Observé » = ce que la version initiale fait. Verdict : **Réussi** = elle fait ce qui est attendu ; Échec = elle ne le fait pas.
 
 **Tests unitaires** — sans base, fichier `tests/unit/validation.test.js`.
 
-| ID | Exig. / risque | Données | Attendu | Observé initial | Verdict | Anomalie |
+| ID | Exigence / risque | Données | Attendu | Observé (version initiale) | Verdict | Anomalie liée |
 |---|---|---|---|---|---|---|
 | TC-01 | CR-2 / R2 | `validateTaskPayload({priority:"medium"})` | refus : titre obligatoire | renvoie `true` | Échec | B-02 |
 | TC-02 | CR-2 / R2 | `{title:"T", priority:"urgent"}` | refus : priorité hors liste | renvoie `true` | Échec | B-03 |
@@ -428,7 +429,7 @@ Chaque cas est reproductible seul ; il ne réussit que si **code HTTP**, **corps
 
 **Tests d'intégration API** — `tests/integration/api.test.js`, base vide avant chaque cas.
 
-| ID | Exig. / risque | Données et étapes | Attendu | Observé initial | Verdict | Anomalie |
+| ID | Exigence / risque | Données et étapes | Attendu | Observé (version initiale) | Verdict | Anomalie liée |
 |---|---|---|---|---|---|---|
 | TC-09 | CR-1 / R1 | `POST` J1 | 201, `_id`, 1 doc, `medium` | **500** `create failed`, 0 doc | Échec | B-01, 21 |
 | TC-10 | CR-2 / R2 | `POST` sans corps | 400 + `error`, 0 doc | **201**, 1 doc sans titre | Échec | B-02 |
@@ -448,7 +449,7 @@ Chaque cas est reproductible seul ; il ne réussit que si **code HTTP**, **corps
 
 **Tests end-to-end** — `tests/e2e/e2e.mjs`, Chrome, base amorcée, pile 27017 / 3000 / 5173.
 
-| ID | Exig. / risque | Données et étapes | Attendu | Observé initial | Verdict | Anomalie |
+| ID | Exigence / risque | Données et étapes | Attendu | Observé (version initiale) | Verdict | Anomalie liée |
 |---|---|---|---|---|---|---|
 | TC-22 | CR-1 / R1 | base avec 1 tâche `medium` ; ouvrir `/` | ligne visible **sans clic**, « Moyenne » | **0 ligne** pour 1 document en base | Échec | B-35 |
 | TC-23 | CR-1 / R1 | saisir « Acheter du lait », « + Ajouter une tâche », F5 | ligne visible, 1 doc, visible après F5 | ligne affichée, 1 → 1 doc, **0 ligne après F5** | Échec | B-28, 01, 35 |
@@ -461,7 +462,7 @@ Chaque cas est reproductible seul ; il ne réussit que si **code HTTP**, **corps
 
 **Performance** — `scripts/perf.mjs`, protocole figé avant mesure. Les quatre cas de sécurité TC-30 à TC-33 sont au tableau 6.7.
 
-| ID | Exig. / risque | Données et étapes | Attendu | Observé initial | Verdict | Anomalie |
+| ID | Exigence / risque | Données et étapes | Attendu | Observé (version initiale) | Verdict | Anomalie liée |
 |---|---|---|---|---|---|---|
 | TC-28 | — | 100 tâches (J6), 200 `GET`, 10 connexions | p95 **< 200 ms**, 0 `5xx` | p95 41,3 ms, 0 non-2xx | **Réussi** | — |
 | TC-29 | — | base vide, 200 `POST` J1 uniques, comptage | p95 **< 300 ms**, 200 docs | p95 19,7 ms, 200 / 200 docs | **Réussi** | B-01 |
@@ -493,12 +494,12 @@ Runner `node --test`, `node:assert/strict`, HTTP par **supertest**, base **mongo
 
 Cinq commandes ; les tests unitaires et d'intégration n'ont besoin d'aucune variable (`MongoMemoryServer` fournit l'URI). Les tests E2E exigent la pile du tableau 2.2 et sortent en code 2 sinon.
 
-| Commande (depuis `backend/`) | Effet | Pile requise | Durée |
+| Commande (depuis `backend/`) | Effet | Pile requise (base, API, interface) | Durée |
 |---|---|---|---|
 | `npm test` | unitaires + intégration | non | 11 s |
 | `npm run test:unit` | unitaires seuls | non | 0,3 s |
 | `npm run test:integration` | intégration (démarre la base mémoire) | non | 10 s |
-| `npm run test:e2e` | end-to-end | oui (27017, 3000, 5173) | 22 s |
+| `npm run test:e2e` | end-to-end | oui : 27017, 3000, 5173 | 22 s |
 | `npm run perf` | TC-28 et TC-29 | non | 6 s |
 
 **Données** : `deleteMany({})` avant chaque cas, jeux J1 à J6 ; E2E préfixe `E2E ` et nettoie dans `finally`. **Traces** : `doc/trace_tests_*.txt` et `doc/trace_perf.txt` (fichiers au tableau 10.1).
@@ -519,11 +520,11 @@ Cinq commandes ; les tests unitaires et d'intégration n'ont besoin d'aucune var
 
 Le protocole est figé avant la mesure : 200 requêtes, 10 simultanées, p95 < 200 ms en lecture, < 300 ms en écriture, taux d'erreur nul.
 
-| Cas | Jeu | p50 | p95 | p99 | non-2xx | Seuil | Verdict |
+| Cas | Jeu de données | p50 | p95 | p99 | Réponses en erreur (non-2xx) | Seuil p95 | Verdict |
 |---|---|---|---|---|---|---|---|
-| TC-28 `GET` | 100 tâches | 18,1 ms | **41,3 ms** | 57,8 ms | 0 / 200 | < 200 ms | **Réussi** (4,8×) |
-| TC-29 `POST` | 200 créations | 12,8 ms | **19,7 ms** | 40,2 ms | 0 / 200 | < 300 ms | **Réussi** (15×) |
-| TC-29 état | — | — | — | — | — | 200 docs | **Réussi** : 200 / 200 |
+| TC-28 `GET /api/tasks` | 100 tâches | 18,1 ms | **41,3 ms** | 57,8 ms | 0 / 200 | < 200 ms | **Réussi** — 4,8× sous le seuil |
+| TC-29 `POST /api/tasks` | 200 créations | 12,8 ms | **19,7 ms** | 40,2 ms | 0 / 200 | < 300 ms | **Réussi** — 15× sous le seuil |
+| TC-29 : documents en base | 200 créations | — | — | — | — | 200 docs attendus | **Réussi** — 200 / 200 |
 
 **Aucun défaut de performance** : 41 ms de p95 reste loin du budget d'une seconde. Base en mémoire : la mesure valide l'algorithme et le coût applicatif, pas les disques d'un MongoDB réel.
 
@@ -531,7 +532,7 @@ Le protocole est figé avant la mesure : 200 requêtes, 10 simultanées, p95 < 2
 
 Quatre entrées hostiles (fichier d'intégration, trace T-02) vérifient que le refus n'écrit rien et n'exécute rien.
 
-| Cas | Exig. / risque | Entrée et étapes | Attendu | Observé initial | Verdict | Anomalie |
+| Cas | Exigence / risque | Entrée et étapes | Attendu | Observé (version initiale) | Verdict | Anomalie liée |
 |---|---|---|---|---|---|---|
 | TC-30 | CR-2 / R2 | `POST` `{"title":{"$ne":null},"priority":"medium"}`, comptage | 400, 0 doc, sans `500` | **500**, 0 doc | Échec | B-02, 12 |
 | TC-31 | CR-2 | `POST` titre `<script>alert(1)</script>`, affichage | stocké en texte, affiché échappé | stocké à l'identique, rendu échappé par Vue | **Réussi** | — |
@@ -544,13 +545,13 @@ Quatre entrées hostiles (fichier d'intégration, trace T-02) vérifient que le 
 
 Chaque type de test a sa commande et sa trace brute ; les fichiers sont au tableau 10.1.
 
-| Preuve | Commande ou procédure | Date, version | Résultat |
+| Preuve | Commande ou procédure | Date et version | Résultat (réussis / total) |
 |---|---|---|---|
-| Unitaires | `npm run test:unit` | 09.12, initiale | 2/9 — T-01 |
-| Intégration et sécurité | `npm run test:integration` | 09.12, initiale | 5/19 — T-02, P-02 à P-09 |
-| End-to-end | pile complète, `npm run test:e2e` | 09.12, initiale | 0/8 — T-03, captures P-16 à P-21 |
-| Performance | `npm run perf` | 09.12, initiale | 2/2 — T-04 |
-| Après correction | mêmes commandes, lots 1 → 3 | 16.12, corrigée | 38/38 — T-05 à T-08, `doc/e2e_apres/` |
+| Unitaires | `npm run test:unit` | 09.12, version initiale | 2 / 9 — T-01 |
+| Intégration et sécurité | `npm run test:integration` | 09.12, version initiale | 5 / 19 — T-02, P-02 à P-09 |
+| End-to-end | pile complète, `npm run test:e2e` | 09.12, version initiale | 0 / 8 — T-03, captures P-16 à P-21 |
+| Performance | `npm run perf` | 09.12, version initiale | 2 / 2 — T-04 |
+| Après correction | mêmes commandes, lots 1 puis 2 puis 3 | 16.12, version corrigée | 38 / 38 — T-05 à T-08, `doc/e2e_apres/` |
 
 ---
 
@@ -562,7 +563,7 @@ Ce chapitre rassemble les résultats de la version initiale, explique les échec
 
 Sur 38 exécutions, **9 réussissent et 29 échouent** (24 %) : 36 cas du plan, plus 2 variantes (TC-03, TC-14b).
 
-| Niveau | Exécutions | Réussies | Échouées | Taux |
+| Niveau | Exécutions | Réussies | Échouées | Taux de réussite |
 |---|---|---|---|---|
 | Unitaires | 9 | 2 | 7 | 22 % |
 | Intégration API | 19 | 5 | 14 | 26 % |
@@ -582,7 +583,7 @@ Quatre fonctions respectent déjà le contrat : lecture (TC-18, p95 41,3 ms), su
 
 Aucune des six exigences n'est satisfaite dans son ensemble sur la version initiale.
 
-| Exigence | Verdict | Justification mesurée | Anomalies |
+| Exigence | Verdict | Preuve mesurée | Anomalies liées |
 |---|---|---|---|
 | CR-1 — CRUD complet | **Non satisfaite** | aucune création avec les données du contrat (TC-09 : 500) ; liste vide sans clic (TC-22) | B-01, 07, 28 → 30, 35 |
 | CR-2 — validation | **Non satisfaite** | 4 entrées invalides acceptées (TC-10, 11, 13, 20), validation inopérante (TC-01) | B-02, 03, 08, 15, 31 |
@@ -597,12 +598,12 @@ Le produit **n'est pas livrable** ; CR-1, CR-2 et CR-5 sont pourtant proches du 
 
 La table relie chaque exigence à son risque, à ses anomalies, à ses cas et aux résultats avant et après correction.
 
-| Exigence | Risque | Anomalies | Cas | Résultat initial | Corrections | Résultat après |
+| Exigence | Risque | Anomalies | Cas de test | Résultat avant correction | Corrections (C-xx) | Résultat après correction |
 |---|---|---|---|---|---|---|
-| CR-1 | R1, R4 | B-01, 07, 28 → 30, 35 | TC-09, 12, 15, 18, 22, 23, 25, 26 | **2 / 8** (TC-15, 18) | C-02, 04, 05, 09 → 12 | **8 / 8** — T-06, T-07 |
+| CR-1 | R1, R4 | B-01, 07, 28 → 30, 35 | TC-09, 12, 15, 18, 22, 23, 25, 26 | **2 réussis / 8** (TC-15, TC-18) | C-02, 04, 05, 09 → 12 | **8 / 8** — T-06, T-07 |
 | CR-2 | R2 | B-02, 03, 08, 15, 31 | TC-01, 02, 06, 10, 11, 13, 20, 24 | **0 / 8** | C-01, 02, 05, 11 | **8 / 8** — T-05, T-06, T-07 |
 | CR-3 | R6 | B-26, 27 | TC-22, TC-27 | **0 / 2** | C-13 | **2 / 2** — T-07 |
-| CR-4 | R5 | B-09 → 14, 21, 32, 33 | TC-08, 14, 16, 17, 21, 30, 32 → 36 | **1 / 12** (TC-21) | C-01, 05 → 10, 14 | **12 / 12** — T-05 à T-07 |
+| CR-4 | R5 | B-09 → 14, 21, 32, 33 | TC-08, 14, 16, 17, 21, 30, 32 → 36 | **1 réussi / 12** (TC-21) | C-01, 05 → 10, 14 | **12 / 12** — T-05 à T-07 |
 | CR-5 | R3 | B-04, 05, 06 | TC-04, 05, 12, 19 | **0 / 4** | C-02, 03, 04 | **4 / 4** — T-05, T-06 |
 | CR-6 | R6 | B-22 → 25 | TC-27 | **0 / 1** | C-13, 14 | **1 / 1** — T-07 |
 
@@ -632,7 +633,7 @@ Quatorze corrections en trois lots ; chaque ligne donne le code fautif, la corre
 
 **Lot 1 — données et contrat (débloque CR-1, CR-2, CR-5)**
 
-| # | Fichier | Code fautif (avant) | Correction appliquée | Anomalies | Cas vérifiés |
+| # | Fichier | Code fautif (avant correction) | Correction appliquée | Anomalies corrigées | Cas qui le vérifient |
 |---|---|---|---|---|---|
 | C-01 | `validation.js` | `return true;` (l.2) | retourne `{ok, errors:[{field,message}]}` : titre texte non vide après `trim`, priorité ∈ `low/medium/high`, description texte facultative | B-02, 03, 08, 15, 21 | TC-01, 02, 06, 08 |
 | C-02 | `task.js` | `title required:false` (l.3), `priority:Number` (l.5), `createdAt immutable:false` (l.6) | `title` requis et `trim`, `priority` en `String` avec `enum`, `createdAt` `immutable:true` et setter serveur | B-01 → 04, 07, 15 | TC-03, 04, 09, 11, 19 |
@@ -642,7 +643,7 @@ Quatorze corrections en trois lots ; chaque ligne donne le code fautif, la corre
 
 **Lot 2 — contrat d'erreur (débloque CR-4)**
 
-| # | Fichier | Code fautif (avant) | Correction appliquée | Anomalies | Cas vérifiés |
+| # | Fichier | Code fautif (avant correction) | Correction appliquée | Anomalies corrigées | Cas qui le vérifient |
 |---|---|---|---|---|---|
 | C-06 | `server.js` | middleware `res.status(200)` (l.14) | statut conservé (`err.status \|\| 500`), message générique côté client, détail en journal | B-12, 13 
 | C-07 | `server.js` | `express.json()` sans limite (l.9) | `express.json({limit:'100kb'})` + `entity.too.large → 413` | B-12 (TC-32) | TC-32 |
@@ -651,7 +652,7 @@ Quatorze corrections en trois lots ; chaque ligne donne le code fautif, la corre
 
 **Lot 3 — interface (débloque CR-1, CR-3, CR-6)**
 
-| # | Fichier | Code fautif (avant) | Correction appliquée | Anomalies | Cas vérifiés |
+| # | Fichier | Code fautif (avant correction) | Correction appliquée | Anomalies corrigées | Cas qui le vérifient |
 |---|---|---|---|---|---|
 | C-10 | `App.vue` | `loadTasks` sans `onMounted` (l.59, 66), `res.ok` non vérifié (l.66) | `onMounted(loadTasks)`, contrôle `res.ok` et `Array.isArray`, erreur effacée après succès | B-32, 33, 35 | TC-22, 35, 36 |
 | C-11 | `App.vue` | création optimiste (l.67), échec ignoré, formulaire vidé | attend le `201` puis recharge la liste ; en échec, erreur visible et saisie conservée ; titre vide refusé | B-28, 31 | TC-23, 24 |
@@ -665,19 +666,19 @@ B-16 à B-20 restent hors contrat ; B-34 est corrigée dans le code (clé `t._id
 
 Après correction, les **38 exécutions réussissent** et aucun cas ne passe de réussi à échoué (traces `*_apres.txt`, captures `doc/e2e_apres/`).
 
-| Niveau | Avant | Après | Trace après |
+| Niveau (nombre d'exécutions) | Avant correction : réussis | Après correction : réussis | Trace après correction |
 |---|---|---|---|
-| Unitaires (9) | 2/9 | **9/9** | `doc/trace_tests_unitaires_apres.txt` |
-| Intégration API (19) | 5/19 | **19/19** | `doc/trace_tests_integration_apres.txt` |
-| End-to-end (8) | 0/8 | **8/8** | `doc/trace_tests_e2e_apres.txt`, captures `doc/e2e_apres/` |
-| Performance (2) | 2/2 | **2/2** | `doc/trace_perf_apres.txt` |
-| **Total (38)** | **9/38** | **38/38** | |
+| Unitaires (9) | 2 / 9 | **9 / 9** | `doc/trace_tests_unitaires_apres.txt` |
+| Intégration API (19) | 5 / 19 | **19 / 19** | `doc/trace_tests_integration_apres.txt` |
+| End-to-end (8) | 0 / 8 | **8 / 8** | `doc/trace_tests_e2e_apres.txt`, captures `doc/e2e_apres/` |
+| Performance (2) | 2 / 2 | **2 / 2** | `doc/trace_perf_apres.txt` |
+| **Total (38)** | **9 / 38** | **38 / 38** | |
 
 Vérifications : `createdAt` = `immutable:true` + `set: () => new Date()` (TC-04, 19) ; `updatedAt` par les hooks `save` et `findOneAndUpdate` (TC-05, 12) ; `deleteTask` attend `findByIdAndDelete` pour que la panne TC-34 remonte en `500`.
 
 Les tests ont été ajustés au contrat, **sans changer aucun attendu**.
 
-| Fichier de test | Ajustement | Raison | Attendu modifié ? |
+| Fichier de test | Ajustement | Raison | Attendu modifié ? (oui / non) |
 |---|---|---|---|
 | `tests/integration/api.test.js` | priorité texte (`'medium'`) à la place de `2` ; TC-30, 31, 19, 14, 21 vérifient `{error, errors}` | contrat `low/medium/high` et nouveau corps d'erreur | non |
 | `tests/e2e/e2e.mjs` | sélecteurs français ; TC-22 crée « E2E liste » ; TC-27 déplace la souris hors du bouton ; captures via `E2E_CAPTURES` | libellés du contrat, liste non vide, mesure hors survol, garder les captures avant | non |
@@ -703,10 +704,10 @@ Ce chapitre résume la qualité observée, l'effet des corrections et les limite
 
 TaskTimer **n'est pas livrable en l'état** : 2 anomalies bloquantes (`500` à toute création ou modification conforme), validation inopérante, dates non respectées, statuts faux, interface hors charte ; **29 anomalies sur 30** sont confirmées.
 
-| État | Tests réussis | Exigences CR-1 à CR-6 | Anomalies |
+| État | Tests réussis | Exigences satisfaites (sur 6) | Anomalies |
 |---|---|---|---|
-| Version initiale | **9 / 38** (24 %) | 0 / 6 satisfaites | 29 reproduites, 1 à confirmer |
-| Après correction | **38 / 38** (100 %) | 6 / 6 satisfaites | B-34 à confirmer ; B-16 à B-20 hors contrat |
+| Version initiale | **9 / 38** (24 %) | 0 / 6 | 29 reproduites, 1 à confirmer |
+| Après correction | **38 / 38** (100 %) | 6 / 6 | B-34 à confirmer ; B-16 à B-20 hors contrat |
 
 Ce qui fonctionnait : lecture rapide (p95 41,3 ms), suppression effective, id mal formés refusés, aucune injection ni XSS ; les défauts étaient **concentrés** dans un schéma, une validation, un service et deux gestionnaires d'erreur.
 
