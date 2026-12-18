@@ -1,0 +1,105 @@
+
+> tasktimer-backend@0.1.0 test:coverage
+> node --test --experimental-test-coverage --test-coverage-include="src/**" "tests/**/*.test.js"
+
+[0mPOST /api/tasks [32m201[0m 13.774 ms - 183[0m
+▶ Création — POST /api/tasks
+  ✔ TC-09 — création nominale avec la priorité du contrat (58.0365ms)
+[0mPOST /api/tasks [33m400[0m 0.286 ms - 269[0m
+  ✔ TC-10 — un corps absent est refusé (400) sans écriture (6.4417ms)
+[0mPOST /api/tasks [33m400[0m 0.147 ms - 143[0m
+  ✔ TC-20 — un titre composé d’espaces est refusé (400) (5.7576ms)
+[0mPOST /api/tasks [33m400[0m 0.113 ms - 147[0m
+  ✔ TC-11 — une priorité hors liste est refusée (400) (6.9543ms)
+[0mPOST /api/tasks [32m201[0m 1.249 ms - 179[0m
+[0mGET /api/tasks [32m200[0m 2.900 ms - 181[0m
+  ✔ TC-19 — createdAt fourni par le client est ignoré (11.0077ms)
+✔ Création — POST /api/tasks (672.0079ms)
+[0mPOST /api/tasks [32m201[0m 1.320 ms - 169[0m
+[0mPOST /api/tasks [32m201[0m 1.047 ms - 169[0m
+[0mPOST /api/tasks [32m201[0m 1.276 ms - 169[0m
+[0mGET /api/tasks [32m200[0m 2.730 ms - 511[0m
+▶ Lecture — GET /api/tasks
+  ✔ TC-18 — la liste renvoie exactement les tâches existantes (18.9057ms)
+✔ Lecture — GET /api/tasks (19.1307ms)
+[0mPOST /api/tasks [32m201[0m 1.157 ms - 183[0m
+[0mPUT /api/tasks/6b254035479473d4ae5e28b5 [32m200[0m 5.183 ms - 181[0m
+▶ Modification — PUT /api/tasks/:id
+  ✔ TC-12 — mise à jour valide : titre modifié, createdAt stable, updatedAt actualisé (32.5263ms)
+[0mPOST /api/tasks [32m201[0m 1.652 ms - 174[0m
+[0mPUT /api/tasks/6b254035479473d4ae5e28bb [33m400[0m 0.148 ms - 143[0m
+  ✔ TC-13 — un titre vide est refusé (400) et le document reste intact (9.7465ms)
+[0mPUT /api/tasks/0123456789abcdef01234567 [33m404[0m 1.668 ms - 26[0m
+  ✔ TC-14 — un id valide mais inconnu renvoie 404 (8.9927ms)
+[0mPUT /api/tasks/abc [33m400[0m 0.123 ms - 27[0m
+  ✔ TC-21 — un id mal formé renvoie 400 en JSON (3.889ms)
+✔ Modification — PUT /api/tasks/:id (55.4899ms)
+[0mPOST /api/tasks [32m201[0m 1.392 ms - 179[0m
+[0mDELETE /api/tasks/6b254035479473d4ae5e28c2 [32m204[0m 3.309 ms - -[0m
+▶ Suppression — DELETE /api/tasks/:id
+  ✔ TC-15 — suppression d’une tâche connue : 204, plus aucun document (13.336ms)
+[0mPOST /api/tasks [32m201[0m 1.131 ms - 179[0m
+[0mDELETE /api/tasks/0123456789abcdef01234567 [33m404[0m 0.892 ms - 26[0m
+  ✔ TC-33 — suppression d’un id inconnu : 404 et aucune suppression (10.0876ms)
+[0mDELETE /api/tasks/abc [33m400[0m 0.130 ms - 27[0m
+  ✔ TC-14b — suppression d’un id mal formé : 400 (5.2192ms)
+[0mPOST /api/tasks [32m201[0m 1.330 ms - 173[0m
+[ERREUR] 500 panne simulée
+[0mDELETE /api/tasks/6b254035479473d4ae5e28ce [31m500[0m 0.671 ms - 37[0m
+  ✔ TC-34 — une erreur de suppression renvoie 500, pas un faux succès (10.6557ms)
+✔ Suppression — DELETE /api/tasks/:id (40.0209ms)
+[ERREUR] 400 Unexpected end of JSON input
+▶ Erreurs et robustesse
+  ✔ TC-16 — un JSON tronqué renvoie 400 en JSON sans écriture (7.2809ms)
+[0mGET /api/route-inconnue [33m404[0m 0.121 ms - 26[0m
+  ✔ TC-17 — une route inconnue renvoie 404 en JSON (2.9891ms)
+[ERREUR] 413 request entity too large
+[0mGET /api/tasks [32m200[0m 1.744 ms - 2[0m
+  ✔ TC-32 — un corps de 200 ko est refusé sans tuer le processus (10.4294ms)
+✔ Erreurs et robustesse (20.9646ms)
+[0mPOST /api/tasks [33m400[0m 0.096 ms - 143[0m
+▶ Sécurité — entrées hostiles
+  ✔ TC-30 — injection NoSQL dans title : 400 et aucune écriture (4.6223ms)
+[0mPOST /api/tasks [32m201[0m 1.121 ms - 193[0m
+[0mGET /api/tasks [32m200[0m 0.967 ms - 195[0m
+  ✔ TC-31 — un titre HTML est stocké tel quel, sans interprétation côté API (6.9609ms)
+✔ Sécurité — entrées hostiles (11.8583ms)
+▶ Validation du corps de requête
+  ✔ TC-01 — refuse un corps sans titre (0.6512ms)
+  ✔ TC-02 — refuse une priorité hors low/medium/high (0.1307ms)
+  ✔ TC-06 — refuse un titre non textuel (0.0725ms)
+  ✔ TC-08 — le message d’erreur nomme title et priority (0.1332ms)
+  ✔ TC-03 (contrôle) — un corps conforme est accepté (0.0851ms)
+✔ Validation du corps de requête (2.0058ms)
+▶ Schéma et modèle
+  ✔ TC-03 — la priorité texte du contrat survit à la conversion du schéma (0.153ms)
+  ✔ TC-04 — createdAt fourni par le client est ignoré (5.2761ms)
+  ✔ TC-05 — le modèle met à jour updatedAt à chaque modification (0.2534ms)
+  ✔ TC-07 — description par défaut vide (0.2793ms)
+✔ Schéma et modèle (6.1516ms)
+ℹ tests 28
+ℹ suites 8
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1718.3096
+ℹ start of coverage report
+ℹ -----------------------------------------------------------------
+ℹ file             | line % | branch % | funcs % | uncovered lines
+ℹ -----------------------------------------------------------------
+ℹ src              |        |          |         | 
+ℹ  models          |        |          |         | 
+ℹ   task.js        | 100.00 |   100.00 |  100.00 | 
+ℹ  routes          |        |          |         | 
+ℹ   tasks.js       |  91.07 |    85.71 |   85.71 | 20-24
+ℹ  server.js       | 100.00 |   100.00 |  100.00 | 
+ℹ  services        |        |          |         | 
+ℹ   taskService.js | 100.00 |    80.00 |   80.00 | 
+ℹ  utils           |        |          |         | 
+ℹ   validation.js  |  87.50 |    66.67 |  100.00 | 13-14
+ℹ -----------------------------------------------------------------
+ℹ all files        |  94.53 |    84.91 |   88.89 | 
+ℹ -----------------------------------------------------------------
+ℹ end of coverage report

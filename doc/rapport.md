@@ -12,8 +12,8 @@
 | **Nom(s)** | Borodkin Oleksandr |
 | **Classe** | Grp3d |
 | **Enseignant** | Dimitrios Lymberis |
-| **Date** | 16 décembre 2026 |
-| **Version du document** | v1.6 — sections 1 à 10, version courte |
+| **Date** | 18 décembre 2026 |
+| **Version du document** | v1.7 — sections 1 à 10, version courte |
 
 </div>
 
@@ -489,7 +489,7 @@ Runner `node --test`, `node:assert/strict`, HTTP par **supertest**, base **mongo
 
 ### 6.2 Commandes, configuration et préparation des données
 
-Cinq commandes ; les tests unitaires et d'intégration n'ont besoin d'aucune variable (`MongoMemoryServer` fournit l'URI). Les tests E2E exigent la pile du tableau 2.2 et sortent en code 2 sinon.
+Six commandes ; les tests unitaires et d'intégration n'ont besoin d'aucune variable (`MongoMemoryServer` fournit l'URI). Les tests E2E exigent la pile du tableau 2.2 et sortent en code 2 sinon.
 
 | Commande (depuis `backend/`) | Effet | Pile requise | Durée |
 |---|---|---|---|
@@ -498,6 +498,7 @@ Cinq commandes ; les tests unitaires et d'intégration n'ont besoin d'aucune var
 | `npm run test:integration` | intégration (démarre la base mémoire) | non | 10 s |
 | `npm run test:e2e` | end-to-end | oui (27017, 3000, 5173) | 22 s |
 | `npm run perf` | TC-28 et TC-29 | non | 6 s |
+| `npm run test:coverage` | unitaires + intégration, couverture de `src/` | non | 2 s |
 
 **Données** : `deleteMany({})` avant chaque cas, jeux J1 à J6 ; E2E préfixe `E2E ` et nettoie dans `finally`. **Traces** : `doc/trace_tests_*.txt` et `doc/trace_perf.txt` (fichiers au tableau 10.1).
 
@@ -549,6 +550,7 @@ Chaque type de test a sa commande et sa trace brute ; les fichiers sont au table
 | End-to-end | pile complète, `npm run test:e2e` | 09.12, initiale | 0/8 — T-03, captures P-16 à P-21 |
 | Performance | `npm run perf` | 09.12, initiale | 2/2 — T-04 |
 | Après correction | mêmes commandes, lots 1 → 3 | 16.12, corrigée | 38/38 — T-05 à T-08, `doc/e2e_apres/` |
+| Couverture | `npm run test:coverage` | 18.12, corrigée | 94,5 % lignes, 84,9 % branches, 88,9 % fonctions — `doc/trace_couverture.txt` |
 
 ---
 
@@ -608,11 +610,14 @@ Les cas se recoupent entre exigences ; réussites initiales hors tableau : TC-07
 
 ### 7.6 Limites des résultats
 
+La couverture de `src/` est mesurée sur la version corrigée avec `npm run test:coverage` : **94,5 % des lignes, 84,9 % des branches et 88,9 % des fonctions** (trace `doc/trace_couverture.txt`). Ce calcul ne porte que sur les tests unitaires et d'intégration ; les parcours E2E et la mesure de charge n'y entrent pas. Un taux élevé ne prouve pas la qualité des assertions : les limites ci-dessous restent valables.
+
 - **Base en mémoire** : pas de mesure des entrées-sorties disque d'un MongoDB réel.
 - **Navigateur unique** : Chrome du poste, 1100 × 800 ; ni multi-navigateur ni mobile.
 - **B-34 non exécutée** : repli sur l'index jamais atteint.
 - **Non-régression** vérifiée après correction seulement (chapitre 8).
 - **Pas d'intégration continue** : commandes manuelles, reproductibilité liée au poste.
+- **Lignes non couvertes** : `validation.js` l.13-14 (description non texte) et `tasks.js` l.20-24 (`GET /:id`, hors périmètre).
 
 ---
 
@@ -726,6 +731,7 @@ Le tableau donne chaque fichier remis et son contenu ; captures et traces sont d
 | `doc/trace_api_P-02_P-09.txt` | trace brute des appels API P-02 à P-09 |
 | `doc/trace_tests_unitaires.txt`, `_integration.txt`, `_e2e.txt`, `doc/trace_perf.txt` | sorties brutes avant correction (T-01 à T-04) |
 | `doc/trace_tests_*_apres.txt`, `doc/trace_perf_apres.txt` | sorties brutes après correction (T-05 à T-08) |
+| `doc/trace_couverture.txt` | sortie de `npm run test:coverage` (couverture de `src/`) |
 | `doc/interface_fixed.png`, `doc/P-10…P-15*.png`, `doc/e2e/TC-*.png`, `doc/e2e_apres/TC-*.png` | captures P-01, P-10 à P-15 ; avant (P-16 à P-21) et après correction |
 | `TaskTimer_Bugged/backend/tests/`, `scripts/` | suite de tests et scripts (`probe-api.mjs`, `dev-memory-db.mjs`, `perf.mjs`) |
 
@@ -737,6 +743,7 @@ Les commandes se lancent depuis `TaskTimer_Bugged/backend/`, sauf la dernière l
 cd TaskTimer_Bugged/backend && npm install
 npm run test:unit           # 9 tests, sans base
 npm run test:integration    # 19 tests, base mémoire
+npm run test:coverage       # couverture de src/
 node scripts/probe-api.mjs  # preuves P-02 à P-09
 
 # pile complète (3 terminaux)
@@ -758,4 +765,4 @@ Le détail des séances (dates, durées, tâches, aides, imprévus) est dans `do
 
 ---
 
-*Fin du rapport — version v1.6, 16 décembre 2026.*
+*Fin du rapport — version v1.7, 18 décembre 2026.*
